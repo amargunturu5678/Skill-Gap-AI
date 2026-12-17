@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Gap AI Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Skill Gap AI Prediction</h1>
+            <p class="subtitle">Predict employee skill gaps and get training recommendations</p>
+        </header>
+
+        {% if error %}
+        <div class="error-box">
+            <h2>❌ Error</h2>
+            <p>{{ error }}</p>
+        </div>
+        {% endif %}
+
+        {% if result %}
+        <div class="result-box">
+            <h2>✅ Prediction Result</h2>
+            
+            <div class="result-item">
+                <strong>Predicted Skill Gap:</strong>
+                <span class="skill-gap-label">{{ result.predicted_gap }}</span>
+            </div>
+
+            <div class="result-item">
+                <strong>Recommended Training:</strong>
+                <span>{{ result.recommended_training }}</span>
+            </div>
+
+            <div class="result-item">
+                <strong>Training Priority:</strong>
+                <span class="priority-{{ result.training_priority.lower() }}">{{ result.training_priority }}</span>
+            </div>
+
+            <div class="result-item">
+                <strong>Weakest Skill(s):</strong>
+                <span>
+                    {% for skill in result.weakest_skills %}
+                        <span class="badge">{{ skill.replace('_', ' ') }}</span>
+                    {% endfor %}
+                    (Rating: {{ result.weakest_skill_rating }}/10)
+                </span>
+            </div>
+
+            {% if result.probabilities %}
+            <div class="probabilities">
+                <strong>Prediction Confidence by Skill Gap:</strong>
+                <ul>
+                    {% for skill, prob in result.probabilities %}
+                        <li>{{ skill }}: {{ "%.1f%%" % (prob * 100) }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <div class="skill-scores">
+                <strong>Submitted Skill Ratings:</strong>
+                <div class="skill-grid">
+                    {% for score in result.skill_scores %}
+                    <div class="skill-card {% if score.is_weakest %}weakest{% endif %}">
+                        <div class="skill-name">{{ score.label }}</div>
+                        <div class="skill-rating">{{ score.value }}/10</div>
+                        {% if score.is_weakest %}<div class="weakest-tag">Weakest</div>{% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="/" class="btn btn-primary">Make Another Prediction</a>
+            </div>
+        </div>
+        {% endif %}
+
+        <form method="POST" class="prediction-form">
+            <fieldset>
+                <legend>Employee Skills (Rate 1-10)</legend>
+                <div class="form-grid">
+                    {% for input in skill_inputs %}
+                    <div class="form-group">
+                        <label for="{{ input.name }}">{{ input.label }}</label>
+                        <input 
+                            type="range" 
+                            id="{{ input.name }}-range" 
+                            name="{{ input.name }}_display"
+                            min="{{ input.min }}" 
+                            max="{{ input.max }}" 
+                            step="{{ input.step }}"
+                            value="{{ form_values[input.name] }}"
+                            class="skill-slider"
+                            onchange="updateValue('{{ input.name }}')"
+                        >
+                        <input 
+                            type="number" 
+                            id="{{ input.name }}" 
+                            name="{{ input.name }}"
+                            min="{{ input.min }}" 
+                            max="{{ input.max }}" 
+                            step="{{ input.step }}"
+                            value="{{ form_values[input.name] }}"
+                            class="skill-number"
+                            onchange="updateSlider('{{ input.name }}')"
+                        >
+                        <span class="input-value" id="{{ input.name }}-value">{{ form_values[input.name] }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Performance Metrics</legend>
+                <div class="form-grid">
+                    {% for input in performance_inputs %}
+                    <div class="form-group">
+                        <label for="{{ input.name }}">
+                            {{ input.label }}
+                            {% if input.help %}
+                            <span class="help-text" title="{{ input.help }}">ℹ️</span>
+                            {% endif %}
+                        </label>
+                        <input 
+                            type="number" 
+                            id="{{ input.name }}" 
+                            name="{{ input.name }}"
+                            min="{{ input.min }}" 
+                            max="{{ input.max }}" 
+                            step="{{ input.step }}"
+                            value="{{ form_values[input.name] }}"
+                            class="perf-number"
+                        >
+                        <span class="unit">
+                            {% if 'Percent' in input.name %}%{% endif %}
+                        </span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </fieldset>
+
+            <div class="action-buttons">
+                <button type="submit" class="btn btn-primary btn-large">Predict Skill Gap</button>
+                <button type="reset" class="btn btn-secondary">Reset Form</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function updateValue(name) {
+            const slider = document.getElementById(name + '-range');
+            const numberInput = document.getElementById(name);
+            const valueDisplay = document.getElementById(name + '-value');
+            numberInput.value = slider.value;
+            valueDisplay.textContent = slider.value;
+        }
+
+        function updateSlider(name) {
+            const slider = document.getElementById(name + '-range');
+            const numberInput = document.getElementById(name);
+            const valueDisplay = document.getElementById(name + '-value');
+            slider.value = numberInput.value;
+            valueDisplay.textContent = numberInput.value;
+        }
+    </script>
+</body>
+</html>

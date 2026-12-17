@@ -1,0 +1,2001 @@
+Employee_ID,Role,Python,SQL,Communication,Problem_Solving,Machine_Learning,Git,Cloud,JavaScript,Tasks_Completed,Tasks_Delayed,Projects_Completed,Attendance_Percent,Performance_Score,Skill_Gap,Training_Priority,Recommended_Training
+E0001,DevOps Engineer,5,7,7,9,4,6,2,5,45,3,3,91.1,64.9,Cloud,High,Cloud Computing Fundamentals
+E0002,Network Engineer,5,5,5,5,2,5,7,10,45,2,3,89.5,65.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0003,Web Developer,8,4,8,7,5,4,7,5,29,1,4,90.1,64.2,Git,High,Git and Version Control
+E0004,Database Administrator,8,6,8,4,3,8,5,3,34,3,6,95.4,66.3,Problem_Solving,High,Problem Solving and Algorithms
+E0005,Data Scientist,7,9,6,7,4,6,9,4,50,6,8,87.9,73.6,Machine_Learning,High,Machine Learning Fundamentals
+E0006,Mobile App Developer,7,3,8,8,6,5,3,4,48,2,6,92.6,71.1,JavaScript,High,JavaScript and Web Development
+E0007,Mobile App Developer,5,3,5,8,5,4,5,7,29,4,2,87.7,55.2,Git,High,Git and Version Control
+E0008,Cloud Engineer,5,4,9,6,3,4,4,6,38,2,4,92.5,63.5,Cloud,High,Cloud Computing Fundamentals
+E0009,Data Analyst,1,9,10,8,6,5,7,5,45,5,4,88.9,66.6,Python,High,Python Programming
+E0010,Web Developer,8,6,5,7,4,7,4,7,40,2,6,84.8,69.1,Cloud,High,Cloud Computing Fundamentals
+E0011,Database Administrator,6,7,6,7,6,6,8,4,42,10,5,90.3,61.9,Communication,High,Professional Communication
+E0012,Data Scientist,2,4,7,4,8,8,4,8,45,3,3,86.9,64.2,Python,High,Python Programming
+E0013,QA Engineer,6,7,6,8,9,3,8,7,41,4,1,94.0,63.9,Git,High,Git and Version Control
+E0014,Mobile App Developer,5,7,6,4,3,5,8,6,30,6,7,91.3,62.4,Problem_Solving,High,Problem Solving and Algorithms
+E0015,Software Developer,7,10,5,3,7,3,4,7,40,2,3,83.2,63.4,Problem_Solving,High,Problem Solving and Algorithms
+E0016,Network Engineer,10,6,5,2,7,5,6,4,38,4,5,87.7,64.0,Problem_Solving,High,Problem Solving and Algorithms
+E0017,Network Engineer,4,7,3,2,4,8,10,5,28,1,4,91.9,61.9,Problem_Solving,High,Problem Solving and Algorithms
+E0018,Business Analyst,7,7,9,3,10,5,3,6,58,3,1,84.5,67.4,Problem_Solving,High,Problem Solving and Algorithms
+E0019,Database Administrator,6,8,10,7,7,6,8,7,48,6,8,86.6,75.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E0020,System Administrator,5,5,6,8,5,5,5,8,55,6,4,91.6,67.6,Cloud,High,Cloud Computing Fundamentals
+E0021,Data Analyst,7,3,6,8,8,4,4,8,47,3,1,88.9,63.5,SQL,High,Advanced SQL and Database Management
+E0022,Mobile App Developer,8,10,8,2,5,8,4,8,48,3,1,99.9,67.7,Problem_Solving,High,Problem Solving and Algorithms
+E0023,DevOps Engineer,10,7,6,6,5,8,5,3,27,7,5,79.3,58.3,Cloud,High,Cloud Computing Fundamentals
+E0024,DevOps Engineer,5,8,6,6,4,6,5,7,34,6,5,95.9,62.8,Cloud,High,Cloud Computing Fundamentals
+E0025,UI/UX Designer,6,7,5,6,5,5,4,9,45,3,5,86.1,68.0,Communication,Medium,Professional Communication
+E0026,Web Developer,5,2,5,4,6,7,10,8,36,7,7,88.7,64.4,Problem_Solving,High,Problem Solving and Algorithms
+E0027,Network Engineer,7,4,7,6,7,7,1,4,41,10,4,91.6,57.2,Cloud,High,Cloud Computing Fundamentals
+E0028,System Administrator,7,7,7,6,5,9,6,8,36,5,6,97.1,69.6,Cloud,Medium,Cloud Computing Fundamentals
+E0029,UI/UX Designer,5,5,3,9,8,6,6,2,37,6,7,92.9,65.0,JavaScript,High,JavaScript and Web Development
+E0030,ML Engineer,6,4,5,2,8,2,10,2,55,5,5,92.8,66.8,Git,High,Git and Version Control
+E0031,Data Scientist,4,5,3,6,6,1,6,6,46,3,7,95.3,68.3,Python,High,Python Programming
+E0032,Software Developer,5,6,6,8,6,8,4,10,44,1,5,87.1,72.4,Cloud,Medium,Cloud Computing Fundamentals
+E0033,DevOps Engineer,10,8,6,4,3,6,4,3,36,5,2,91.4,58.0,Cloud,High,Cloud Computing Fundamentals
+E0034,Data Analyst,4,10,9,2,8,7,5,3,47,3,3,84.7,65.9,Problem_Solving,High,Problem Solving and Algorithms
+E0035,Web Developer,8,6,10,6,7,8,3,10,38,7,5,94.8,67.8,Cloud,High,Cloud Computing Fundamentals
+E0036,Business Analyst,6,5,6,4,5,8,5,8,31,8,5,91.4,59.1,Problem_Solving,High,Problem Solving and Algorithms
+E0037,Mobile App Developer,7,6,7,7,8,7,5,7,47,8,2,100.0,64.3,JavaScript,Medium,JavaScript and Web Development
+E0038,Software Developer,3,6,8,8,6,4,7,6,47,4,5,92.2,69.0,Python,High,Python Programming
+E0039,QA Engineer,8,8,5,7,7,4,9,6,42,5,3,98.1,66.8,Git,High,Git and Version Control
+E0040,UI/UX Designer,5,9,8,3,7,4,5,6,49,4,9,91.6,75.1,Problem_Solving,High,Problem Solving and Algorithms
+E0041,Network Engineer,7,9,8,7,5,6,5,5,38,4,4,98.0,67.1,Cloud,High,Cloud Computing Fundamentals
+E0042,Database Administrator,5,4,3,8,6,3,3,5,57,2,4,84.4,66.8,Cloud,High,Cloud Computing Fundamentals
+E0043,QA Engineer,5,8,5,5,7,6,10,3,42,2,7,84.2,71.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0044,Cloud Engineer,2,6,6,10,4,9,1,2,30,2,2,87.1,56.6,Cloud,High,Cloud Computing Fundamentals
+E0045,System Administrator,9,6,5,8,3,7,6,3,26,10,7,82.5,57.1,Cloud,High,Cloud Computing Fundamentals
+E0046,Data Analyst,4,7,3,8,6,5,8,5,29,5,5,90.5,60.9,Communication,High,Professional Communication
+E0047,QA Engineer,5,7,7,6,3,6,10,1,49,4,7,92.5,71.4,Python,Medium,Python Programming
+E0048,ML Engineer,7,6,4,7,3,8,7,7,50,5,3,91.1,66.3,Machine_Learning,High,Machine Learning Fundamentals
+E0049,Mobile App Developer,6,6,8,6,7,9,6,7,26,5,4,88.6,62.0,Python,Medium,Python Programming
+E0050,Cybersecurity Analyst,10,6,5,10,6,3,5,7,46,4,4,94.1,69.2,Communication,Medium,Professional Communication
+E0051,Network Engineer,7,9,8,8,6,6,7,7,39,2,5,81.2,71.1,Git,Medium,Git and Version Control
+E0052,Network Engineer,5,4,8,6,7,6,6,8,37,2,2,97.4,64.8,Cloud,Medium,Cloud Computing Fundamentals
+E0053,DevOps Engineer,9,2,6,9,8,8,1,7,40,2,6,88.8,70.5,Cloud,High,Cloud Computing Fundamentals
+E0054,Data Scientist,4,6,5,3,7,4,6,7,23,1,1,89.5,55.0,Problem_Solving,High,Problem Solving and Algorithms
+E0055,Data Analyst,4,4,6,6,9,4,8,6,41,5,6,92.4,67.1,SQL,High,Advanced SQL and Database Management
+E0056,Database Administrator,10,6,5,7,7,4,7,10,46,6,7,94.4,73.5,Communication,Medium,Professional Communication
+E0057,Cybersecurity Analyst,9,10,5,5,7,7,7,10,40,4,3,94.5,69.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0058,ML Engineer,4,6,8,6,8,7,10,7,47,3,4,86.2,71.1,Python,High,Python Programming
+E0059,Business Analyst,8,8,9,7,6,6,8,4,45,2,4,95.1,72.8,Problem_Solving,Low,Problem Solving and Algorithms
+E0060,Software Developer,3,4,6,6,6,8,6,4,38,5,6,95.9,64.9,Python,High,Python Programming
+E0061,QA Engineer,8,3,5,7,9,6,5,10,28,4,1,96.6,59.5,Communication,High,Professional Communication
+E0062,UI/UX Designer,9,2,5,8,4,4,7,7,48,4,8,78.6,70.9,Git,High,Git and Version Control
+E0063,DevOps Engineer,4,7,8,7,4,6,7,4,29,3,4,87.8,61.4,Python,High,Python Programming
+E0064,Business Analyst,8,6,4,4,9,8,7,8,49,1,4,91.2,73.6,Communication,Medium,Professional Communication
+E0065,QA Engineer,9,8,6,6,6,2,6,5,32,4,4,92.4,62.5,Git,High,Git and Version Control
+E0066,Data Scientist,4,6,8,9,9,7,6,6,46,8,4,84.9,65.1,Python,High,Python Programming
+E0067,Data Analyst,4,5,7,8,10,6,4,8,31,2,6,89.7,68.5,Python,High,Python Programming
+E0068,System Administrator,3,6,7,7,8,8,8,10,45,2,8,83.3,77.4,Python,High,Python Programming
+E0069,Network Engineer,6,8,7,3,9,9,5,7,46,3,5,90.9,72.1,Problem_Solving,High,Problem Solving and Algorithms
+E0070,System Administrator,8,6,4,9,10,5,7,3,51,2,8,98.7,79.6,Git,Medium,Git and Version Control
+E0071,Web Developer,6,7,6,3,8,5,3,5,55,2,6,95.2,73.4,Cloud,High,Cloud Computing Fundamentals
+E0072,ML Engineer,8,7,8,8,6,9,10,5,37,2,5,86.5,72.5,Machine_Learning,Medium,Machine Learning Fundamentals
+E0073,Mobile App Developer,6,7,6,8,2,10,4,7,33,4,6,90.0,66.4,Python,Medium,Python Programming
+E0074,Data Analyst,6,6,6,7,5,7,7,6,39,7,1,95.7,58.7,SQL,High,Advanced SQL and Database Management
+E0075,Software Developer,8,5,7,9,7,7,3,4,51,5,6,84.6,70.6,Cloud,High,Cloud Computing Fundamentals
+E0076,ML Engineer,3,8,2,8,10,5,6,4,44,8,5,85.1,62.1,Python,High,Python Programming
+E0077,Network Engineer,10,7,7,7,5,7,6,7,41,3,3,81.4,66.9,Cloud,Medium,Cloud Computing Fundamentals
+E0078,Web Developer,7,5,9,4,6,7,7,5,33,4,4,96.8,64.4,Problem_Solving,High,Problem Solving and Algorithms
+E0079,Business Analyst,7,6,8,7,5,7,7,3,52,4,4,89.5,69.6,SQL,Medium,Advanced SQL and Database Management
+E0080,Database Administrator,8,7,7,6,4,5,5,6,51,3,6,85.1,71.8,Cloud,Medium,Cloud Computing Fundamentals
+E0081,Cybersecurity Analyst,9,3,7,6,7,4,3,2,50,2,7,93.8,72.2,Cloud,High,Cloud Computing Fundamentals
+E0082,DevOps Engineer,9,5,8,8,9,3,3,8,28,3,2,95.1,61.8,Cloud,High,Cloud Computing Fundamentals
+E0083,Cloud Engineer,7,10,4,4,7,10,5,9,42,4,3,90.4,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E0084,Mobile App Developer,4,9,4,5,3,6,8,6,53,3,6,93.9,72.4,Python,High,Python Programming
+E0085,Data Analyst,5,4,3,4,6,3,5,8,46,5,3,98.4,61.2,Communication,High,Professional Communication
+E0086,Database Administrator,8,7,7,5,8,6,4,7,33,7,7,93.8,66.3,Cloud,High,Cloud Computing Fundamentals
+E0087,Business Analyst,7,6,7,8,6,4,3,6,44,4,3,91.2,64.4,SQL,Medium,Advanced SQL and Database Management
+E0088,DevOps Engineer,6,6,9,6,5,5,5,5,43,7,2,89.9,59.4,Cloud,High,Cloud Computing Fundamentals
+E0089,DevOps Engineer,2,10,5,4,6,4,7,9,33,5,6,90.4,64.1,Python,High,Python Programming
+E0090,Software Developer,5,2,10,4,6,8,4,1,37,8,6,88.6,59.1,Problem_Solving,High,Problem Solving and Algorithms
+E0091,Database Administrator,8,5,6,9,4,2,7,5,51,3,4,96.5,69.6,SQL,Medium,Advanced SQL and Database Management
+E0092,Data Scientist,7,4,9,4,3,7,8,5,38,3,6,97.6,68.9,Machine_Learning,High,Machine Learning Fundamentals
+E0093,Data Analyst,4,4,8,6,4,5,4,6,49,3,4,92.1,66.1,SQL,High,Advanced SQL and Database Management
+E0094,Cybersecurity Analyst,4,4,2,10,4,6,5,7,49,7,5,94.7,64.4,Communication,High,Professional Communication
+E0095,DevOps Engineer,8,4,7,3,5,7,5,7,41,3,6,94.3,68.9,Problem_Solving,High,Problem Solving and Algorithms
+E0096,QA Engineer,9,10,7,7,8,5,7,5,41,3,7,88.9,74.9,Git,Medium,Git and Version Control
+E0097,UI/UX Designer,8,4,7,8,4,9,9,10,44,1,5,95.1,76.2,Communication,Low,Professional Communication
+E0098,Web Developer,8,4,5,7,5,9,5,6,50,3,1,97.3,66.2,Cloud,Medium,Cloud Computing Fundamentals
+E0099,Cybersecurity Analyst,3,3,6,8,5,7,7,4,41,2,3,96.5,64.5,Python,High,Python Programming
+E0100,Data Scientist,3,6,5,7,8,6,9,4,40,2,5,84.2,67.5,Python,High,Python Programming
+E0101,UI/UX Designer,8,8,4,5,6,10,7,4,44,8,2,88.9,60.8,Communication,High,Professional Communication
+E0102,ML Engineer,7,5,7,6,9,4,6,6,38,5,5,88.1,65.3,Git,High,Git and Version Control
+E0103,Cloud Engineer,5,6,8,5,6,6,8,6,35,3,4,84.4,64.2,Python,High,Python Programming
+E0104,UI/UX Designer,4,7,5,6,7,3,5,8,30,5,3,86.9,57.2,Git,High,Git and Version Control
+E0105,DevOps Engineer,7,10,8,1,6,9,3,7,39,3,7,90.4,71.4,Problem_Solving,High,Problem Solving and Algorithms
+E0106,DevOps Engineer,8,5,6,9,6,5,6,5,47,2,5,99.1,72.9,Git,Medium,Git and Version Control
+E0107,Cloud Engineer,7,4,5,5,6,7,7,9,34,4,5,80.0,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E0108,UI/UX Designer,4,6,3,8,5,10,8,5,53,5,4,89.0,68.5,Communication,High,Professional Communication
+E0109,Cloud Engineer,7,8,6,4,5,6,6,6,46,6,5,96.9,67.4,Problem_Solving,High,Problem Solving and Algorithms
+E0110,Cybersecurity Analyst,10,5,7,7,6,3,4,7,48,5,3,99.2,66.8,Cloud,High,Cloud Computing Fundamentals
+E0111,Data Analyst,5,2,8,9,3,8,6,8,42,4,5,92.4,67.8,SQL,High,Advanced SQL and Database Management
+E0112,Mobile App Developer,5,6,5,5,7,5,6,5,54,4,5,94.7,70.0,JavaScript,Medium,JavaScript and Web Development
+E0113,QA Engineer,7,10,6,4,8,6,2,8,37,8,4,95.4,62.0,Problem_Solving,High,Problem Solving and Algorithms
+E0114,Mobile App Developer,5,4,10,5,5,6,6,6,36,2,6,86.6,67.6,Python,Medium,Python Programming
+E0115,Cybersecurity Analyst,7,8,8,6,7,5,6,5,35,3,5,92.3,67.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E0116,Software Developer,7,4,6,4,5,9,5,9,51,4,4,82.3,67.8,Problem_Solving,High,Problem Solving and Algorithms
+E0117,Cybersecurity Analyst,10,6,6,6,5,2,6,2,46,3,2,96.4,63.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0118,Software Developer,5,5,3,5,8,6,9,6,50,2,6,90.6,72.8,Python,Medium,Python Programming
+E0119,Business Analyst,3,2,8,6,8,9,8,5,43,3,3,86.6,65.3,SQL,High,Advanced SQL and Database Management
+E0120,Mobile App Developer,5,8,6,3,4,5,9,9,53,4,4,89.4,69.5,Problem_Solving,High,Problem Solving and Algorithms
+E0121,QA Engineer,6,5,3,5,10,5,2,7,49,5,7,89.7,69.1,Communication,High,Professional Communication
+E0122,Data Analyst,9,4,2,9,7,6,5,9,60,2,5,80.4,74.9,Communication,High,Professional Communication
+E0123,Data Analyst,3,8,6,5,8,4,3,9,59,2,4,93.7,72.8,Python,High,Python Programming
+E0124,Web Developer,6,6,6,6,7,3,4,6,31,3,1,84.9,55.8,Git,High,Git and Version Control
+E0125,Data Analyst,3,3,7,2,6,4,9,7,40,2,7,90.2,68.3,Problem_Solving,High,Problem Solving and Algorithms
+E0126,Mobile App Developer,5,7,5,4,6,7,5,7,36,6,5,94.8,62.8,Problem_Solving,High,Problem Solving and Algorithms
+E0127,QA Engineer,7,7,8,6,7,5,7,5,47,6,4,83.8,66.0,Git,High,Git and Version Control
+E0128,Software Developer,4,2,10,7,6,9,4,6,50,6,2,87.0,62.7,Python,High,Python Programming
+E0129,Network Engineer,6,8,10,6,10,6,8,8,38,3,3,88.3,69.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E0130,DevOps Engineer,8,6,5,5,6,7,7,7,48,3,5,81.7,70.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0131,System Administrator,2,6,6,4,7,8,3,4,35,6,3,91.4,56.4,Python,High,Python Programming
+E0132,ML Engineer,6,5,3,5,7,7,7,9,40,5,6,82.3,66.1,Python,Medium,Python Programming
+E0133,Web Developer,7,5,6,2,5,5,5,6,34,0,7,87.9,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E0134,QA Engineer,6,5,6,8,4,5,5,3,34,8,4,100.0,57.7,Git,High,Git and Version Control
+E0135,Software Developer,4,7,7,5,5,4,7,4,60,4,4,86.0,68.7,Python,High,Python Programming
+E0136,System Administrator,6,5,7,2,9,4,9,7,47,3,6,90.2,71.6,Problem_Solving,High,Problem Solving and Algorithms
+E0137,Web Developer,4,8,4,9,4,7,5,7,37,2,4,83.4,64.8,Cloud,Medium,Cloud Computing Fundamentals
+E0138,QA Engineer,4,6,6,7,5,8,4,9,37,3,5,96.5,67.7,Python,High,Python Programming
+E0139,Database Administrator,7,7,5,5,6,9,4,3,43,2,5,94.4,69.1,Cloud,High,Cloud Computing Fundamentals
+E0140,Cloud Engineer,7,5,5,7,7,6,7,5,41,7,3,94.1,61.7,Git,High,Git and Version Control
+E0141,Database Administrator,5,5,9,7,4,6,7,8,56,4,2,92.7,68.9,SQL,Medium,Advanced SQL and Database Management
+E0142,Data Analyst,7,7,6,3,6,6,5,8,34,7,9,83.2,66.3,Problem_Solving,High,Problem Solving and Algorithms
+E0143,QA Engineer,3,5,5,7,3,7,10,3,43,9,3,100.0,58.6,Python,High,Python Programming
+E0144,Network Engineer,6,6,3,7,7,8,7,5,53,3,5,84.4,71.3,Communication,High,Professional Communication
+E0145,UI/UX Designer,4,4,8,6,6,7,1,10,35,1,5,82.5,65.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E0146,Software Developer,5,5,8,2,8,4,7,6,33,1,4,94.4,64.8,Problem_Solving,High,Problem Solving and Algorithms
+E0147,Business Analyst,9,5,2,9,8,5,6,4,54,5,3,88.8,66.8,Communication,High,Professional Communication
+E0148,System Administrator,6,6,7,9,5,5,8,8,48,4,3,90.6,68.7,Git,Medium,Git and Version Control
+E0149,System Administrator,9,10,5,6,9,4,5,5,41,2,4,96.5,70.3,Git,High,Git and Version Control
+E0150,Web Developer,4,7,7,3,5,8,4,5,46,8,8,92.9,67.1,Problem_Solving,High,Problem Solving and Algorithms
+E0151,UI/UX Designer,6,3,8,3,2,5,6,7,43,5,2,89.6,58.3,Problem_Solving,High,Problem Solving and Algorithms
+E0152,Database Administrator,6,7,7,8,5,5,4,7,49,5,6,95.2,71.1,Cloud,High,Cloud Computing Fundamentals
+E0153,Data Analyst,7,5,8,7,6,4,10,6,60,3,8,91.9,81.0,SQL,Medium,Advanced SQL and Database Management
+E0154,Network Engineer,6,4,4,7,8,5,8,8,59,2,4,91.7,74.3,Communication,Medium,Professional Communication
+E0155,Software Developer,6,6,5,3,6,7,7,8,35,3,2,88.5,60.9,Problem_Solving,High,Problem Solving and Algorithms
+E0156,Software Developer,3,9,8,4,7,9,5,5,37,3,2,91.4,62.9,Python,High,Python Programming
+E0157,QA Engineer,7,6,3,6,3,7,4,6,45,5,9,90.4,70.4,Communication,High,Professional Communication
+E0158,Web Developer,5,9,9,3,8,8,4,8,55,5,6,92.7,74.9,Problem_Solving,High,Problem Solving and Algorithms
+E0159,UI/UX Designer,7,9,5,6,3,9,6,7,48,5,7,92.8,73.2,Communication,Medium,Professional Communication
+E0160,Web Developer,7,9,5,6,6,9,9,8,33,1,5,93.8,72.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E0161,Network Engineer,6,6,6,7,3,5,9,9,28,5,2,82.6,57.0,Git,High,Git and Version Control
+E0162,UI/UX Designer,6,4,6,7,6,8,10,4,29,7,8,87.2,65.1,JavaScript,High,JavaScript and Web Development
+E0163,ML Engineer,5,9,9,6,3,7,3,9,37,3,4,94.7,66.9,Machine_Learning,High,Machine Learning Fundamentals
+E0164,ML Engineer,6,7,4,6,6,5,7,4,31,4,5,93.7,62.6,Git,High,Git and Version Control
+E0165,DevOps Engineer,7,5,7,8,3,4,5,4,37,6,7,89.2,64.0,Git,High,Git and Version Control
+E0166,DevOps Engineer,2,7,4,5,5,8,8,4,42,1,3,84.7,64.0,Python,High,Python Programming
+E0167,Mobile App Developer,4,6,5,4,5,5,4,4,46,7,8,93.7,65.6,JavaScript,High,JavaScript and Web Development
+E0168,Software Developer,2,7,10,7,4,5,4,7,34,3,1,92.3,58.8,Python,High,Python Programming
+E0169,Software Developer,8,7,4,9,5,7,7,7,50,4,7,92.3,75.6,Git,Low,Git and Version Control
+E0170,Business Analyst,2,7,5,6,8,6,5,5,50,4,7,88.5,70.7,Python,High,Python Programming
+E0171,Network Engineer,6,5,6,5,9,8,3,3,40,6,4,82.7,60.4,Cloud,High,Cloud Computing Fundamentals
+E0172,Database Administrator,10,7,8,6,9,7,4,9,48,5,8,96.4,78.7,Cloud,High,Cloud Computing Fundamentals
+E0173,Web Developer,6,8,4,8,9,5,9,2,45,6,2,81.9,61.6,JavaScript,High,JavaScript and Web Development
+E0174,System Administrator,2,5,8,4,8,6,7,4,33,3,6,84.8,64.0,Python,High,Python Programming
+E0175,Network Engineer,6,9,7,8,5,5,3,5,50,6,4,88.8,66.0,Cloud,High,Cloud Computing Fundamentals
+E0176,Business Analyst,9,7,7,7,3,8,7,4,39,1,5,98.2,72.0,Communication,Low,Professional Communication
+E0177,Network Engineer,6,5,6,7,4,5,6,6,40,2,6,97.7,69.7,Git,Medium,Git and Version Control
+E0178,Data Analyst,8,4,9,7,3,7,2,7,49,2,7,96.9,74.9,SQL,Medium,Advanced SQL and Database Management
+E0179,Data Analyst,5,6,6,6,6,5,8,7,29,2,4,90.1,63.6,Python,High,Python Programming
+E0180,Cloud Engineer,3,4,10,4,5,3,7,6,48,2,4,88.7,66.7,Python,High,Python Programming
+E0181,System Administrator,6,7,8,4,6,10,8,5,36,6,3,80.9,61.3,Problem_Solving,High,Problem Solving and Algorithms
+E0182,Software Developer,3,6,5,6,3,5,5,5,39,7,4,89.2,57.0,Python,High,Python Programming
+E0183,DevOps Engineer,3,3,8,9,6,4,5,8,43,5,4,88.3,63.7,Python,High,Python Programming
+E0184,Data Analyst,4,8,7,5,8,8,6,4,37,7,3,81.2,58.9,Python,High,Python Programming
+E0185,Cybersecurity Analyst,8,6,9,6,8,6,7,6,42,3,5,90.8,71.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0186,QA Engineer,8,5,8,4,6,8,5,5,39,5,5,89.5,65.4,Problem_Solving,High,Problem Solving and Algorithms
+E0187,DevOps Engineer,9,7,9,9,6,5,4,4,29,7,5,95.3,62.6,Cloud,High,Cloud Computing Fundamentals
+E0188,QA Engineer,9,10,3,8,5,5,4,10,43,3,5,88.4,70.7,Communication,High,Professional Communication
+E0189,Web Developer,7,8,5,4,9,6,6,7,30,3,5,96.6,66.7,Problem_Solving,High,Problem Solving and Algorithms
+E0190,Cloud Engineer,6,6,7,6,9,5,7,6,41,7,3,95.8,63.3,Git,High,Git and Version Control
+E0191,UI/UX Designer,5,2,7,10,4,2,5,8,38,6,3,88.6,58.3,Git,High,Git and Version Control
+E0192,Network Engineer,5,7,4,6,1,6,3,8,48,5,3,99.7,63.0,Cloud,High,Cloud Computing Fundamentals
+E0193,Data Analyst,5,8,4,8,5,5,9,5,43,4,6,92.6,69.7,Communication,High,Professional Communication
+E0194,System Administrator,6,3,10,8,6,9,4,7,43,6,5,93.5,68.0,Cloud,High,Cloud Computing Fundamentals
+E0195,ML Engineer,5,6,3,7,6,7,8,9,38,7,5,87.5,63.6,Python,High,Python Programming
+E0196,Data Analyst,8,5,10,7,3,7,3,8,37,5,1,76.8,57.7,SQL,High,Advanced SQL and Database Management
+E0197,QA Engineer,3,7,6,4,8,7,4,5,40,5,3,93.7,61.1,Python,High,Python Programming
+E0198,System Administrator,6,6,5,7,4,6,7,6,36,6,4,87.1,60.6,Git,High,Git and Version Control
+E0199,Business Analyst,10,10,4,5,7,2,5,5,58,3,5,95.5,74.2,Communication,High,Professional Communication
+E0200,DevOps Engineer,5,9,9,9,5,10,7,9,37,6,4,92.5,68.8,Python,High,Python Programming
+E0201,Data Analyst,7,3,7,5,7,5,9,6,51,2,7,92.4,75.8,SQL,High,Advanced SQL and Database Management
+E0202,Data Scientist,7,6,7,5,8,9,8,5,45,4,1,97.3,66.2,Problem_Solving,High,Problem Solving and Algorithms
+E0203,Mobile App Developer,6,4,9,5,8,8,8,5,36,4,4,86.1,65.1,JavaScript,High,JavaScript and Web Development
+E0204,Cybersecurity Analyst,4,5,6,6,5,5,6,6,42,2,1,98.5,62.1,Python,High,Python Programming
+E0205,DevOps Engineer,10,9,5,7,3,6,6,4,37,2,3,91.7,65.5,Cloud,Medium,Cloud Computing Fundamentals
+E0206,ML Engineer,5,1,5,4,3,4,6,9,44,2,3,84.3,61.0,Machine_Learning,High,Machine Learning Fundamentals
+E0207,QA Engineer,6,6,7,8,8,5,3,4,35,4,4,86.2,62.2,Git,High,Git and Version Control
+E0208,ML Engineer,6,7,5,9,4,5,6,7,52,5,1,87.1,63.3,Machine_Learning,High,Machine Learning Fundamentals
+E0209,Software Developer,10,6,6,5,5,5,6,4,26,5,5,92.4,60.6,Problem_Solving,High,Problem Solving and Algorithms
+E0210,Data Scientist,10,8,7,8,4,9,9,7,58,4,6,84.4,79.1,Machine_Learning,Medium,Machine Learning Fundamentals
+E0211,Cybersecurity Analyst,3,8,4,7,7,5,7,4,33,1,4,93.2,64.7,Python,High,Python Programming
+E0212,DevOps Engineer,7,4,10,3,6,8,3,6,50,3,1,96.3,65.2,Cloud,High,Cloud Computing Fundamentals
+E0213,Database Administrator,4,5,4,8,10,6,6,6,52,2,7,86.6,75.3,Communication,Medium,Professional Communication
+E0214,Web Developer,5,4,5,5,6,7,7,6,39,6,6,89.4,64.1,Problem_Solving,High,Problem Solving and Algorithms
+E0215,ML Engineer,4,9,8,6,6,7,4,6,22,3,6,87.9,63.4,Python,High,Python Programming
+E0216,UI/UX Designer,5,4,6,2,5,2,5,8,41,5,1,93.4,55.4,Problem_Solving,High,Problem Solving and Algorithms
+E0217,DevOps Engineer,6,8,7,9,5,3,8,7,39,4,4,92.0,67.0,Git,High,Git and Version Control
+E0218,Network Engineer,4,7,6,2,6,9,3,4,45,4,7,94.7,68.6,Problem_Solving,High,Problem Solving and Algorithms
+E0219,Mobile App Developer,7,6,4,8,4,9,5,9,48,2,4,90.6,71.3,Python,Low,Python Programming
+E0220,QA Engineer,7,4,6,4,6,6,8,9,55,5,3,88.5,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E0221,Cybersecurity Analyst,9,10,3,4,5,4,7,5,60,5,7,95.3,75.4,Communication,High,Professional Communication
+E0222,Data Analyst,6,8,6,9,3,2,7,7,15,4,3,87.9,54.7,Python,High,Python Programming
+E0223,Business Analyst,7,1,7,6,6,10,5,5,59,2,3,89.8,71.2,SQL,High,Advanced SQL and Database Management
+E0224,ML Engineer,8,5,3,5,4,4,6,1,28,0,6,89.1,62.4,Machine_Learning,High,Machine Learning Fundamentals
+E0225,DevOps Engineer,3,7,8,10,9,7,3,6,36,2,5,88.6,69.0,Cloud,High,Cloud Computing Fundamentals
+E0226,QA Engineer,3,8,5,4,5,6,6,6,38,4,1,97.8,58.6,Python,High,Python Programming
+E0227,Database Administrator,5,6,6,6,6,4,5,3,50,1,1,96.8,64.6,Cloud,Medium,Cloud Computing Fundamentals
+E0228,UI/UX Designer,9,5,9,8,10,7,6,6,32,1,2,93.5,67.9,JavaScript,Medium,JavaScript and Web Development
+E0229,Database Administrator,3,10,4,3,7,5,5,7,28,5,1,97.0,54.6,Problem_Solving,High,Problem Solving and Algorithms
+E0230,UI/UX Designer,7,5,10,8,9,5,6,9,47,1,6,99.2,79.4,Git,Medium,Git and Version Control
+E0231,Database Administrator,5,4,6,10,2,4,9,10,41,4,2,97.0,64.1,SQL,High,Advanced SQL and Database Management
+E0232,Web Developer,5,4,8,5,9,6,3,6,32,2,3,93.8,62.4,Cloud,High,Cloud Computing Fundamentals
+E0233,Database Administrator,6,6,8,4,6,5,4,6,49,4,9,92.1,74.3,Cloud,High,Cloud Computing Fundamentals
+E0234,Cybersecurity Analyst,8,8,3,7,8,4,4,4,37,4,3,91.7,61.7,Communication,High,Professional Communication
+E0235,Cybersecurity Analyst,6,3,5,4,8,5,8,7,60,7,2,92.7,65.0,Problem_Solving,High,Problem Solving and Algorithms
+E0236,ML Engineer,6,2,4,10,6,6,7,3,29,3,4,93.4,60.9,Python,Medium,Python Programming
+E0237,Mobile App Developer,6,3,5,2,9,8,5,3,34,8,3,88.5,54.0,Problem_Solving,High,Problem Solving and Algorithms
+E0238,Network Engineer,6,8,5,6,4,10,4,5,49,4,2,94.6,65.5,Cloud,High,Cloud Computing Fundamentals
+E0239,Network Engineer,5,5,7,7,8,3,7,7,40,5,5,90.7,65.9,Git,High,Git and Version Control
+E0240,Cloud Engineer,6,6,6,7,5,8,9,9,25,8,3,88.9,57.7,Python,High,Python Programming
+E0241,Data Analyst,8,6,8,9,4,4,6,7,37,1,7,93.1,73.5,SQL,Medium,Advanced SQL and Database Management
+E0242,System Administrator,6,6,3,5,5,5,6,6,33,2,7,90.3,66.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E0243,System Administrator,3,2,5,7,7,8,4,1,49,6,3,84.0,58.6,Python,High,Python Programming
+E0244,Cybersecurity Analyst,5,7,10,8,5,8,8,7,47,3,5,89.9,74.0,Python,Medium,Python Programming
+E0245,Software Developer,5,7,9,5,5,2,6,10,44,7,4,86.1,63.0,Git,High,Git and Version Control
+E0246,UI/UX Designer,9,7,6,6,4,5,3,4,23,9,3,96.0,51.8,JavaScript,High,JavaScript and Web Development
+E0247,Cybersecurity Analyst,7,5,4,6,6,6,9,6,36,4,3,86.5,61.9,Communication,High,Professional Communication
+E0248,Business Analyst,7,9,6,4,10,4,7,9,38,3,6,96.3,72.6,Problem_Solving,High,Problem Solving and Algorithms
+E0249,DevOps Engineer,7,6,7,5,9,5,8,3,38,6,4,96.2,64.0,Git,High,Git and Version Control
+E0250,DevOps Engineer,3,8,7,7,10,5,3,6,43,6,1,79.5,58.2,Cloud,High,Cloud Computing Fundamentals
+E0251,Network Engineer,9,4,5,6,3,7,5,6,37,2,3,85.7,62.4,Cloud,High,Cloud Computing Fundamentals
+E0252,Cybersecurity Analyst,6,4,5,10,9,4,8,3,37,3,2,93.1,62.7,Communication,High,Professional Communication
+E0253,System Administrator,5,8,8,6,3,6,7,6,25,8,3,96.8,55.8,Python,High,Python Programming
+E0254,Data Scientist,6,3,8,5,6,5,9,9,25,5,4,100.0,61.6,SQL,High,Advanced SQL and Database Management
+E0255,Cybersecurity Analyst,3,6,6,7,8,6,10,6,38,2,1,94.8,64.1,Python,High,Python Programming
+E0256,System Administrator,4,7,5,10,6,5,8,7,40,3,5,96.4,70.0,Python,High,Python Programming
+E0257,ML Engineer,5,1,5,8,7,7,5,3,46,3,3,90.5,63.3,Python,High,Python Programming
+E0258,UI/UX Designer,6,7,6,4,8,8,4,9,43,4,6,86.7,70.1,Problem_Solving,High,Problem Solving and Algorithms
+E0259,ML Engineer,7,6,7,6,7,9,7,4,54,4,8,88.4,77.4,Python,Low,Python Programming
+E0260,Business Analyst,7,6,1,7,7,5,7,3,34,5,5,88.5,60.9,Communication,High,Professional Communication
+E0261,QA Engineer,4,6,6,7,3,7,1,5,37,3,6,86.1,63.3,Python,High,Python Programming
+E0262,Data Analyst,6,3,2,9,4,7,6,5,39,5,6,92.4,64.2,Communication,High,Professional Communication
+E0263,ML Engineer,6,5,7,8,4,8,5,10,56,3,4,95.4,74.2,Machine_Learning,High,Machine Learning Fundamentals
+E0264,ML Engineer,6,4,5,4,6,7,6,6,57,2,7,89.4,75.2,Python,Medium,Python Programming
+E0265,Mobile App Developer,6,4,5,9,7,8,7,8,38,5,3,90.2,64.3,Python,Medium,Python Programming
+E0266,UI/UX Designer,9,7,6,6,6,5,3,5,46,6,1,86.5,59.4,JavaScript,High,JavaScript and Web Development
+E0267,Software Developer,6,4,6,8,6,6,6,7,47,5,4,94.2,67.2,Python,Medium,Python Programming
+E0268,ML Engineer,8,3,5,4,3,7,3,8,45,6,3,86.0,59.3,Machine_Learning,High,Machine Learning Fundamentals
+E0269,Mobile App Developer,4,4,9,4,6,8,8,5,40,4,4,99.3,66.2,Python,High,Python Programming
+E0270,Data Scientist,6,8,6,2,5,10,7,7,41,7,4,93.1,63.9,Problem_Solving,High,Problem Solving and Algorithms
+E0271,QA Engineer,5,6,6,7,5,2,5,8,39,4,4,93.3,63.2,Git,High,Git and Version Control
+E0272,ML Engineer,6,6,6,5,6,3,5,9,33,5,4,84.6,59.8,Git,High,Git and Version Control
+E0273,Cloud Engineer,5,6,7,7,9,1,1,5,51,6,1,82.8,57.9,Cloud,High,Cloud Computing Fundamentals
+E0274,Business Analyst,7,7,8,8,7,4,2,4,54,1,8,89.8,78.0,SQL,Low,Advanced SQL and Database Management
+E0275,QA Engineer,8,2,6,7,10,5,7,2,20,5,6,100.0,61.2,Git,High,Git and Version Control
+E0276,Data Analyst,7,7,5,6,2,5,8,4,47,3,5,84.3,67.1,Communication,Medium,Professional Communication
+E0277,System Administrator,6,5,8,7,5,3,6,7,33,3,4,96.5,64.0,Git,High,Git and Version Control
+E0278,System Administrator,10,8,5,6,7,7,2,4,50,2,1,84.9,65.3,Cloud,High,Cloud Computing Fundamentals
+E0279,Cybersecurity Analyst,6,9,6,9,8,7,5,8,39,6,4,93.0,67.3,Cloud,High,Cloud Computing Fundamentals
+E0280,QA Engineer,6,5,4,8,10,5,5,5,35,4,3,94.7,62.4,Communication,High,Professional Communication
+E0281,Cloud Engineer,4,9,5,3,6,5,5,5,35,3,6,92.3,64.9,Problem_Solving,High,Problem Solving and Algorithms
+E0282,Mobile App Developer,7,8,8,8,9,7,9,6,26,6,4,83.1,63.3,JavaScript,Medium,JavaScript and Web Development
+E0283,Data Analyst,5,6,10,2,5,2,5,4,28,3,6,99.0,62.2,Problem_Solving,High,Problem Solving and Algorithms
+E0284,Software Developer,6,9,1,6,5,6,4,7,25,3,5,96.3,61.5,Cloud,High,Cloud Computing Fundamentals
+E0285,Cybersecurity Analyst,7,6,4,6,8,9,8,3,39,5,2,100.0,63.3,Communication,High,Professional Communication
+E0286,Business Analyst,7,6,6,3,1,7,9,3,32,1,6,92.8,66.0,Problem_Solving,High,Problem Solving and Algorithms
+E0287,Network Engineer,7,4,5,6,8,5,5,10,41,5,3,90.7,63.6,Cloud,High,Cloud Computing Fundamentals
+E0288,Database Administrator,6,8,7,8,8,5,6,9,31,1,5,87.4,69.9,Cloud,Medium,Cloud Computing Fundamentals
+E0289,Business Analyst,2,2,6,5,5,7,8,5,38,2,6,89.9,65.7,SQL,High,Advanced SQL and Database Management
+E0290,Cybersecurity Analyst,8,10,8,8,8,7,7,5,30,4,1,92.7,63.1,Cloud,Medium,Cloud Computing Fundamentals
+E0291,UI/UX Designer,7,9,9,7,4,7,4,5,45,4,3,92.6,67.1,JavaScript,High,JavaScript and Web Development
+E0292,QA Engineer,9,8,7,6,10,6,6,6,38,2,6,94.5,74.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0293,Cloud Engineer,6,3,7,5,8,6,7,4,36,5,4,86.2,61.1,Problem_Solving,High,Problem Solving and Algorithms
+E0294,DevOps Engineer,3,6,9,7,5,7,3,6,28,4,3,96.1,59.4,Cloud,High,Cloud Computing Fundamentals
+E0295,DevOps Engineer,6,4,5,7,7,4,5,8,46,4,9,95.9,74.3,Git,High,Git and Version Control
+E0296,Network Engineer,6,6,4,4,5,6,6,4,48,3,5,92.6,67.3,Problem_Solving,High,Problem Solving and Algorithms
+E0297,Web Developer,4,10,2,5,7,7,6,6,45,4,4,98.2,67.3,Problem_Solving,High,Problem Solving and Algorithms
+E0298,Cybersecurity Analyst,3,6,6,6,5,6,5,4,48,4,5,90.3,66.0,Python,High,Python Programming
+E0299,Data Scientist,5,5,5,8,5,5,6,6,31,3,4,94.6,62.2,Python,High,Python Programming
+E0300,Data Analyst,6,6,2,6,5,6,9,6,32,1,6,92.8,67.7,Communication,High,Professional Communication
+E0301,QA Engineer,7,9,6,8,9,9,4,5,38,4,5,89.7,69.6,Communication,Medium,Professional Communication
+E0302,Network Engineer,8,6,7,8,1,7,4,5,45,4,3,81.1,62.8,Cloud,High,Cloud Computing Fundamentals
+E0303,ML Engineer,5,8,7,5,5,10,3,6,28,9,7,90.2,60.8,Cloud,High,Cloud Computing Fundamentals
+E0304,Business Analyst,3,7,5,4,1,6,7,6,50,3,4,90.4,65.3,Python,High,Python Programming
+E0305,Web Developer,7,6,5,9,4,6,7,3,46,6,2,85.1,60.7,JavaScript,High,JavaScript and Web Development
+E0306,Cloud Engineer,4,9,5,4,7,4,4,3,37,1,4,92.2,63.7,Cloud,High,Cloud Computing Fundamentals
+E0307,Data Analyst,5,8,7,4,7,8,6,6,37,3,5,94.0,68.2,Problem_Solving,High,Problem Solving and Algorithms
+E0308,Data Analyst,5,7,5,5,8,6,4,10,50,0,6,91.6,76.3,Python,Medium,Python Programming
+E0309,DevOps Engineer,3,8,8,7,4,7,5,7,50,4,3,97.3,68.2,Python,High,Python Programming
+E0310,Data Analyst,7,3,7,7,7,6,7,9,39,3,7,89.7,72.1,SQL,High,Advanced SQL and Database Management
+E0311,DevOps Engineer,6,6,4,6,6,6,5,7,33,4,2,88.9,58.5,Cloud,High,Cloud Computing Fundamentals
+E0312,Database Administrator,2,8,8,6,4,7,6,1,49,7,10,89.5,71.1,Cloud,Medium,Cloud Computing Fundamentals
+E0313,UI/UX Designer,6,8,10,8,6,5,6,3,47,3,2,85.0,66.2,JavaScript,High,JavaScript and Web Development
+E0314,Software Developer,8,6,3,8,4,6,5,6,27,8,4,97.3,56.7,Cloud,High,Cloud Computing Fundamentals
+E0315,UI/UX Designer,6,3,7,6,3,7,8,9,38,1,5,91.3,69.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0316,DevOps Engineer,9,6,4,4,7,6,6,8,28,5,5,88.6,62.0,Problem_Solving,High,Problem Solving and Algorithms
+E0317,System Administrator,1,10,7,6,8,10,8,8,43,2,4,84.2,71.3,Python,High,Python Programming
+E0318,System Administrator,5,3,6,10,8,5,2,4,29,2,5,95.9,63.4,Cloud,High,Cloud Computing Fundamentals
+E0319,Data Analyst,8,3,5,6,7,7,5,5,46,5,3,88.9,63.3,SQL,High,Advanced SQL and Database Management
+E0320,Mobile App Developer,7,6,8,8,4,6,8,8,36,5,5,82.3,65.9,Git,Medium,Git and Version Control
+E0321,Network Engineer,4,5,7,8,5,4,7,4,37,5,7,97.8,66.8,Git,High,Git and Version Control
+E0322,Data Scientist,9,9,4,5,5,6,10,4,39,1,5,86.7,70.3,Machine_Learning,Medium,Machine Learning Fundamentals
+E0323,DevOps Engineer,5,4,6,6,10,8,8,7,38,6,4,95.9,65.7,Python,High,Python Programming
+E0324,System Administrator,3,8,8,8,6,9,9,6,52,3,2,90.1,70.8,Python,High,Python Programming
+E0325,Software Developer,7,6,4,6,7,6,8,5,39,3,6,87.4,68.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E0326,Software Developer,1,6,4,5,6,8,3,10,40,3,3,89.8,62.1,Python,High,Python Programming
+E0327,QA Engineer,6,10,2,7,6,7,5,6,48,3,10,82.0,76.7,Communication,High,Professional Communication
+E0328,Cloud Engineer,5,7,5,8,7,6,6,9,35,3,5,88.4,67.6,Python,Medium,Python Programming
+E0329,System Administrator,6,7,7,6,5,6,3,6,19,3,1,93.5,54.0,Cloud,High,Cloud Computing Fundamentals
+E0330,Cybersecurity Analyst,8,7,4,7,10,7,9,8,54,8,3,92.8,69.7,Communication,High,Professional Communication
+E0331,Mobile App Developer,6,2,5,2,7,8,6,7,39,3,6,95.7,67.2,Problem_Solving,High,Problem Solving and Algorithms
+E0332,Software Developer,5,5,5,7,7,8,7,7,39,3,3,98.3,66.6,Python,Medium,Python Programming
+E0333,Cybersecurity Analyst,7,3,6,6,6,8,7,9,33,2,5,91.4,68.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E0334,Data Analyst,5,3,5,5,6,10,6,6,39,9,3,94.6,57.8,SQL,High,Advanced SQL and Database Management
+E0335,UI/UX Designer,6,6,7,6,4,6,4,6,37,1,10,90.8,74.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0336,Data Analyst,3,9,6,5,4,6,5,5,29,4,5,93.2,61.0,Python,High,Python Programming
+E0337,DevOps Engineer,5,6,6,6,7,8,7,7,27,5,5,88.1,62.5,Python,High,Python Programming
+E0338,Business Analyst,7,7,7,5,6,8,5,5,39,5,6,98.3,68.6,Problem_Solving,High,Problem Solving and Algorithms
+E0339,QA Engineer,6,2,6,4,4,6,2,5,60,0,6,95.0,73.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0340,UI/UX Designer,8,7,5,9,9,9,4,7,37,4,2,90.1,65.2,Communication,High,Professional Communication
+E0341,Software Developer,6,5,6,7,8,2,5,6,33,2,8,89.9,69.2,Git,High,Git and Version Control
+E0342,Cloud Engineer,9,8,9,1,5,7,6,10,23,4,3,93.9,61.3,Problem_Solving,High,Problem Solving and Algorithms
+E0343,UI/UX Designer,4,8,4,7,6,1,5,7,38,6,1,85.7,54.4,Git,High,Git and Version Control
+E0344,Software Developer,5,6,4,3,7,9,4,7,29,3,3,94.0,60.0,Problem_Solving,High,Problem Solving and Algorithms
+E0345,Cybersecurity Analyst,5,8,5,5,3,5,4,5,47,7,1,89.2,56.0,Cloud,High,Cloud Computing Fundamentals
+E0346,System Administrator,4,7,8,7,10,7,5,10,56,3,6,93.8,79.1,Python,Medium,Python Programming
+E0347,Mobile App Developer,8,7,9,7,4,9,5,8,56,6,5,94.8,74.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0348,Mobile App Developer,4,7,4,6,3,8,6,7,46,2,5,89.3,68.9,Python,High,Python Programming
+E0349,Data Analyst,6,9,4,5,7,6,6,4,41,5,7,81.9,67.0,Communication,High,Professional Communication
+E0350,DevOps Engineer,7,5,5,6,8,6,5,5,43,6,7,91.3,68.1,Cloud,High,Cloud Computing Fundamentals
+E0351,QA Engineer,8,7,8,3,6,4,10,8,35,6,1,92.6,59.7,Problem_Solving,High,Problem Solving and Algorithms
+E0352,Network Engineer,5,5,5,5,6,6,5,1,30,6,2,90.7,52.2,Cloud,High,Cloud Computing Fundamentals
+E0353,Web Developer,7,6,9,7,8,8,4,6,39,4,7,84.9,71.3,Cloud,High,Cloud Computing Fundamentals
+E0354,Web Developer,8,3,2,5,6,6,6,3,49,5,1,92.6,58.8,JavaScript,High,JavaScript and Web Development
+E0355,Business Analyst,4,4,5,5,9,5,4,4,40,3,1,96.8,58.9,SQL,High,Advanced SQL and Database Management
+E0356,Network Engineer,6,4,5,1,8,6,1,3,38,1,2,95.0,58.8,Cloud,High,Cloud Computing Fundamentals
+E0357,Network Engineer,3,4,5,8,4,9,8,8,33,7,5,95.9,62.3,Communication,High,Professional Communication
+E0358,Database Administrator,4,5,5,4,6,6,7,8,35,5,8,92.9,67.3,Problem_Solving,High,Problem Solving and Algorithms
+E0359,System Administrator,7,4,7,6,6,4,7,8,27,7,3,86.3,55.9,Git,High,Git and Version Control
+E0360,Database Administrator,6,5,6,8,2,9,5,7,47,1,6,91.3,73.4,SQL,Medium,Advanced SQL and Database Management
+E0361,System Administrator,5,2,5,8,7,7,9,4,32,5,1,86.4,55.7,Python,High,Python Programming
+E0362,Network Engineer,9,5,5,8,5,4,5,8,42,2,5,99.1,70.8,Git,High,Git and Version Control
+E0363,Software Developer,8,5,4,9,6,5,8,3,51,6,4,92.1,66.8,Git,High,Git and Version Control
+E0364,Software Developer,5,5,7,9,6,5,2,5,26,5,3,82.4,54.8,Cloud,High,Cloud Computing Fundamentals
+E0365,Business Analyst,7,4,6,5,5,5,4,2,35,5,5,96.8,60.3,SQL,High,Advanced SQL and Database Management
+E0366,Network Engineer,5,2,5,6,5,2,6,9,40,2,6,88.6,66.1,Git,High,Git and Version Control
+E0367,Network Engineer,7,5,6,7,6,6,6,8,45,5,5,94.3,69.0,Cloud,Medium,Cloud Computing Fundamentals
+E0368,Network Engineer,10,6,9,7,9,6,6,6,35,6,6,96.9,70.0,Cloud,Medium,Cloud Computing Fundamentals
+E0369,ML Engineer,5,8,6,7,4,7,10,4,38,6,5,99.0,66.3,Machine_Learning,High,Machine Learning Fundamentals
+E0370,Database Administrator,7,6,8,10,4,4,7,4,50,5,5,92.6,69.9,SQL,Medium,Advanced SQL and Database Management
+E0371,Data Analyst,6,3,5,3,7,7,3,9,60,5,5,92.8,70.2,SQL,High,Advanced SQL and Database Management
+E0372,Cloud Engineer,5,8,4,8,7,6,2,9,38,6,5,91.2,64.3,Cloud,High,Cloud Computing Fundamentals
+E0373,Business Analyst,5,5,6,7,6,6,6,5,38,6,1,82.0,55.6,SQL,High,Advanced SQL and Database Management
+E0374,QA Engineer,7,6,5,3,6,5,2,3,56,8,4,91.8,61.6,Problem_Solving,High,Problem Solving and Algorithms
+E0375,UI/UX Designer,5,1,3,4,6,7,6,5,38,4,6,92.7,62.8,Communication,High,Professional Communication
+E0376,Network Engineer,4,7,7,2,7,6,7,6,36,7,7,85.5,63.5,Problem_Solving,High,Problem Solving and Algorithms
+E0377,Mobile App Developer,8,5,2,7,5,6,5,10,27,2,10,94.5,72.2,Git,Medium,Git and Version Control
+E0378,UI/UX Designer,4,6,4,3,6,9,6,4,25,1,8,96.2,67.1,Problem_Solving,High,Problem Solving and Algorithms
+E0379,Data Scientist,10,8,4,7,8,8,4,4,31,4,8,92.6,70.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E0380,Database Administrator,5,4,7,4,7,6,4,9,26,2,5,92.3,63.1,SQL,High,Advanced SQL and Database Management
+E0381,Data Analyst,3,8,9,4,9,10,8,7,31,4,7,85.1,70.0,Python,High,Python Programming
+E0382,Cloud Engineer,10,7,4,3,2,7,5,10,33,2,3,94.1,63.6,Problem_Solving,High,Problem Solving and Algorithms
+E0383,ML Engineer,7,4,6,4,9,6,4,7,39,4,2,89.7,61.0,Cloud,High,Cloud Computing Fundamentals
+E0384,Data Analyst,9,3,8,7,10,8,3,6,32,6,3,86.8,60.8,SQL,High,Advanced SQL and Database Management
+E0385,Software Developer,7,8,8,6,7,7,4,8,30,1,2,95.0,65.3,Cloud,High,Cloud Computing Fundamentals
+E0386,Cloud Engineer,7,2,5,6,4,1,6,4,57,5,7,92.0,68.6,Git,High,Git and Version Control
+E0387,Cloud Engineer,6,10,6,1,5,7,4,8,43,4,6,80.4,67.0,Problem_Solving,High,Problem Solving and Algorithms
+E0388,Database Administrator,6,7,5,6,5,10,7,4,53,5,4,89.0,68.9,Communication,High,Professional Communication
+E0389,UI/UX Designer,5,1,7,7,7,5,5,9,27,4,4,91.5,59.9,Git,High,Git and Version Control
+E0390,ML Engineer,8,3,6,10,8,7,8,4,44,4,6,80.2,70.3,Git,Medium,Git and Version Control
+E0391,System Administrator,4,8,3,5,6,8,9,8,54,5,3,85.6,67.7,Python,High,Python Programming
+E0392,Cybersecurity Analyst,10,7,8,8,4,7,4,5,47,4,3,88.3,67.6,Cloud,High,Cloud Computing Fundamentals
+E0393,Cybersecurity Analyst,6,8,6,5,5,7,4,9,32,2,7,88.4,69.3,Cloud,High,Cloud Computing Fundamentals
+E0394,Cloud Engineer,6,5,6,8,3,2,5,3,38,3,6,82.5,62.7,Git,High,Git and Version Control
+E0395,Cloud Engineer,9,7,5,7,7,5,6,6,48,3,5,94.8,72.5,Git,Medium,Git and Version Control
+E0396,ML Engineer,7,8,5,8,6,10,10,9,46,2,5,94.6,77.6,Machine_Learning,Medium,Machine Learning Fundamentals
+E0397,Data Scientist,9,7,2,6,7,4,7,9,36,6,5,88.2,64.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E0398,System Administrator,7,3,9,9,7,8,6,6,39,2,4,94.9,70.3,Cloud,Medium,Cloud Computing Fundamentals
+E0399,Business Analyst,6,5,7,6,6,5,5,10,37,7,5,93.4,63.7,SQL,High,Advanced SQL and Database Management
+E0400,Cloud Engineer,4,4,8,10,4,7,5,8,30,2,1,88.7,59.7,Python,High,Python Programming
+E0401,Business Analyst,6,6,8,10,7,6,9,6,45,5,7,94.5,75.0,SQL,Medium,Advanced SQL and Database Management
+E0402,System Administrator,9,6,8,5,6,6,7,7,40,1,2,92.3,67.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E0403,Web Developer,7,6,5,5,7,8,5,4,40,5,7,88.7,67.7,JavaScript,High,JavaScript and Web Development
+E0404,DevOps Engineer,7,3,5,3,6,2,8,3,26,6,4,84.4,52.5,Git,High,Git and Version Control
+E0405,Web Developer,6,5,4,7,1,4,8,4,45,3,3,84.6,61.3,JavaScript,High,JavaScript and Web Development
+E0406,Mobile App Developer,7,6,2,2,3,5,5,3,51,4,9,100.0,70.9,Problem_Solving,High,Problem Solving and Algorithms
+E0407,Data Analyst,3,5,3,2,5,6,10,7,57,6,4,90.2,65.5,Problem_Solving,High,Problem Solving and Algorithms
+E0408,DevOps Engineer,10,6,10,7,5,3,7,8,36,2,4,97.4,70.1,Git,High,Git and Version Control
+E0409,Network Engineer,7,8,5,9,8,9,5,9,60,3,4,85.3,77.0,Cloud,Medium,Cloud Computing Fundamentals
+E0410,Data Scientist,4,5,7,7,7,3,8,5,38,5,2,89.3,59.2,Python,High,Python Programming
+E0411,System Administrator,4,9,8,7,8,4,3,7,49,3,8,89.8,75.7,Cloud,High,Cloud Computing Fundamentals
+E0412,Cybersecurity Analyst,7,8,8,4,7,7,4,5,28,7,3,89.3,57.1,Problem_Solving,High,Problem Solving and Algorithms
+E0413,Data Analyst,3,7,8,4,4,8,6,4,44,3,3,78.7,62.2,Python,High,Python Programming
+E0414,Cloud Engineer,7,10,5,8,6,8,6,5,53,3,7,91.6,78.0,Cloud,Medium,Cloud Computing Fundamentals
+E0415,Mobile App Developer,3,7,6,6,5,5,5,8,38,2,8,90.3,70.9,Python,High,Python Programming
+E0416,Network Engineer,6,8,7,3,4,6,3,10,49,4,1,89.8,62.9,Cloud,High,Cloud Computing Fundamentals
+E0417,Software Developer,5,5,7,5,6,5,7,3,44,8,8,88.9,65.8,Python,High,Python Programming
+E0418,QA Engineer,7,6,8,7,6,8,6,10,29,3,5,97.3,69.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0419,Data Scientist,3,5,9,8,7,5,6,5,52,7,3,87.3,63.9,Python,High,Python Programming
+E0420,UI/UX Designer,5,7,5,7,6,9,4,6,36,3,6,97.8,69.1,Communication,Medium,Professional Communication
+E0421,QA Engineer,10,7,5,5,5,8,8,4,42,4,4,94.7,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E0422,Data Scientist,10,6,4,1,5,5,6,5,58,5,3,87.1,65.3,Problem_Solving,High,Problem Solving and Algorithms
+E0423,Data Scientist,5,7,3,6,4,4,5,7,35,5,2,98.0,57.3,Machine_Learning,High,Machine Learning Fundamentals
+E0424,Software Developer,5,4,5,7,5,6,5,6,20,5,6,80.9,56.6,Python,High,Python Programming
+E0425,Database Administrator,7,2,5,5,3,5,8,3,38,3,8,97.5,67.9,SQL,High,Advanced SQL and Database Management
+E0426,Mobile App Developer,5,3,10,5,7,6,6,7,35,1,7,83.1,70.1,Python,Medium,Python Programming
+E0427,DevOps Engineer,4,6,7,8,7,4,5,5,46,5,6,90.3,68.0,Git,High,Git and Version Control
+E0428,ML Engineer,6,7,7,9,9,5,8,4,48,1,3,85.9,71.4,Git,Medium,Git and Version Control
+E0429,Network Engineer,7,9,6,7,5,4,10,7,47,4,2,85.9,66.6,Git,High,Git and Version Control
+E0430,Database Administrator,6,6,9,6,7,9,6,6,53,5,9,88.7,78.5,SQL,Medium,Advanced SQL and Database Management
+E0431,System Administrator,9,6,5,8,6,8,5,8,50,4,7,95.5,76.6,Cloud,Medium,Cloud Computing Fundamentals
+E0432,Data Analyst,9,2,9,5,5,2,9,3,42,6,5,87.0,62.8,SQL,High,Advanced SQL and Database Management
+E0433,QA Engineer,2,8,8,5,3,4,6,6,51,3,4,80.4,65.4,Python,High,Python Programming
+E0434,Mobile App Developer,7,5,2,7,9,5,7,3,46,1,4,87.2,68.1,JavaScript,High,JavaScript and Web Development
+E0435,Data Scientist,6,3,3,5,8,4,5,6,26,4,5,93.7,58.7,SQL,High,Advanced SQL and Database Management
+E0436,Software Developer,5,5,10,3,9,6,7,8,36,4,4,82.4,64.5,Problem_Solving,High,Problem Solving and Algorithms
+E0437,Business Analyst,7,7,7,10,5,7,6,1,40,1,3,92.9,67.6,Communication,Low,Professional Communication
+E0438,Cybersecurity Analyst,5,5,5,5,7,7,6,6,43,3,5,87.5,67.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0439,Business Analyst,5,4,6,8,5,4,3,6,32,4,4,92.4,59.5,SQL,High,Advanced SQL and Database Management
+E0440,ML Engineer,10,8,9,9,7,2,7,8,41,7,3,89.9,65.9,Git,High,Git and Version Control
+E0441,Network Engineer,6,7,6,6,3,4,8,4,46,3,4,81.1,64.7,Git,High,Git and Version Control
+E0442,Network Engineer,6,5,3,3,4,7,5,6,37,2,6,87.2,64.5,Problem_Solving,High,Problem Solving and Algorithms
+E0443,Cybersecurity Analyst,5,7,7,7,2,7,7,5,57,0,7,84.8,77.8,Python,Medium,Python Programming
+E0444,Network Engineer,3,9,5,6,6,2,4,4,49,6,5,84.3,62.5,Git,High,Git and Version Control
+E0445,Data Scientist,8,7,5,8,5,3,3,6,42,8,6,100.0,64.7,Machine_Learning,High,Machine Learning Fundamentals
+E0446,Software Developer,10,2,2,7,5,5,5,3,37,4,1,83.6,54.4,Git,High,Git and Version Control
+E0447,UI/UX Designer,7,4,6,3,5,6,6,3,32,9,5,93.7,55.7,Problem_Solving,High,Problem Solving and Algorithms
+E0448,Database Administrator,10,4,8,6,5,7,6,4,60,5,8,91.2,77.6,SQL,High,Advanced SQL and Database Management
+E0449,Network Engineer,4,7,6,10,8,7,7,7,45,9,4,85.3,64.3,Communication,High,Professional Communication
+E0450,Database Administrator,6,5,3,6,6,5,6,6,34,3,7,100.0,67.6,Communication,High,Professional Communication
+E0451,Web Developer,6,9,6,7,4,7,7,7,31,4,3,87.9,62.2,JavaScript,Medium,JavaScript and Web Development
+E0452,Web Developer,8,7,5,5,7,4,5,4,33,5,3,96.8,59.7,JavaScript,High,JavaScript and Web Development
+E0453,Database Administrator,5,8,6,4,5,6,6,6,39,5,3,72.5,58.5,Problem_Solving,High,Problem Solving and Algorithms
+E0454,Database Administrator,6,9,6,6,3,5,8,5,39,6,1,95.5,58.8,Problem_Solving,High,Problem Solving and Algorithms
+E0455,Business Analyst,3,8,6,4,7,1,7,8,43,0,3,94.3,67.2,Python,High,Python Programming
+E0456,DevOps Engineer,8,8,5,5,8,7,2,6,39,4,2,90.9,62.1,Cloud,High,Cloud Computing Fundamentals
+E0457,Cloud Engineer,4,6,10,8,9,6,7,8,56,5,1,89.6,69.0,Python,High,Python Programming
+E0458,Network Engineer,5,7,5,6,8,6,5,4,38,3,5,100.0,67.3,Cloud,Medium,Cloud Computing Fundamentals
+E0459,Cloud Engineer,4,6,6,7,6,6,7,9,55,7,7,100.0,74.1,Python,High,Python Programming
+E0460,Mobile App Developer,1,10,3,5,6,8,7,7,31,2,4,92.3,63.7,Python,High,Python Programming
+E0461,Web Developer,5,7,5,5,4,9,5,5,36,5,6,93.6,64.7,JavaScript,High,JavaScript and Web Development
+E0462,QA Engineer,5,3,4,8,7,8,7,6,26,1,8,94.4,69.8,Communication,High,Professional Communication
+E0463,ML Engineer,3,6,9,2,8,9,3,5,46,6,3,83.2,61.0,Python,High,Python Programming
+E0464,Network Engineer,9,7,6,7,8,4,5,5,23,4,8,92.0,66.8,Git,High,Git and Version Control
+E0465,Cybersecurity Analyst,6,8,1,8,10,5,7,9,27,4,6,91.1,66.3,Communication,High,Professional Communication
+E0466,Cloud Engineer,8,2,4,4,9,6,8,5,44,4,4,90.8,65.4,Problem_Solving,High,Problem Solving and Algorithms
+E0467,Database Administrator,1,7,5,5,4,3,6,7,48,6,1,90.0,56.6,Problem_Solving,High,Problem Solving and Algorithms
+E0468,Network Engineer,7,7,7,7,1,9,5,7,48,4,3,96.8,67.9,Cloud,High,Cloud Computing Fundamentals
+E0469,ML Engineer,8,7,5,6,6,4,8,6,42,3,7,88.4,71.6,Git,High,Git and Version Control
+E0470,Cloud Engineer,4,7,5,7,4,6,7,2,60,9,5,90.5,65.5,Python,High,Python Programming
+E0471,Database Administrator,9,8,10,7,4,8,9,7,55,4,4,93.2,76.4,Problem_Solving,Low,Problem Solving and Algorithms
+E0472,Cloud Engineer,4,4,3,8,1,6,10,6,31,3,2,99.4,58.6,Python,High,Python Programming
+E0473,Cybersecurity Analyst,4,5,2,6,2,7,5,5,37,6,4,89.0,56.4,Communication,High,Professional Communication
+E0474,Cloud Engineer,5,8,8,7,10,6,7,5,60,5,4,87.7,73.7,Python,Medium,Python Programming
+E0475,UI/UX Designer,7,2,8,10,7,5,6,7,39,4,6,87.1,68.8,Git,Medium,Git and Version Control
+E0476,QA Engineer,9,3,8,6,4,4,6,5,28,4,6,92.9,63.0,Git,High,Git and Version Control
+E0477,Business Analyst,5,8,5,5,5,7,7,1,51,2,7,87.4,72.4,Communication,Medium,Professional Communication
+E0478,System Administrator,5,7,4,4,7,6,6,6,50,11,8,87.8,65.5,Problem_Solving,High,Problem Solving and Algorithms
+E0479,ML Engineer,6,7,6,3,6,8,5,7,49,2,3,97.6,69.5,Cloud,Medium,Cloud Computing Fundamentals
+E0480,Cybersecurity Analyst,4,6,8,9,6,6,7,7,29,3,2,83.4,60.4,Python,High,Python Programming
+E0481,Software Developer,9,5,3,5,6,6,5,2,46,6,8,95.2,68.6,Problem_Solving,High,Problem Solving and Algorithms
+E0482,Software Developer,5,8,4,10,7,7,4,6,41,3,6,93.7,71.0,Cloud,High,Cloud Computing Fundamentals
+E0483,ML Engineer,7,9,5,7,6,6,4,9,38,0,6,94.4,74.0,Cloud,Medium,Cloud Computing Fundamentals
+E0484,Software Developer,3,5,6,6,6,4,9,6,35,3,5,98.8,65.7,Python,High,Python Programming
+E0485,Web Developer,5,6,4,8,2,7,5,4,43,2,1,96.8,61.3,JavaScript,High,JavaScript and Web Development
+E0486,Database Administrator,8,7,5,8,7,6,6,3,54,4,4,90.1,70.4,Communication,Medium,Professional Communication
+E0487,Mobile App Developer,7,4,4,4,8,4,4,7,39,2,4,85.1,63.1,Git,High,Git and Version Control
+E0488,Web Developer,4,5,7,2,4,6,5,5,50,4,1,89.5,59.2,Problem_Solving,High,Problem Solving and Algorithms
+E0489,System Administrator,2,6,10,5,6,7,5,5,38,4,3,91.1,62.0,Python,High,Python Programming
+E0490,Cloud Engineer,1,4,7,7,8,3,7,6,34,6,3,91.7,57.4,Python,High,Python Programming
+E0491,UI/UX Designer,4,6,8,9,6,3,6,10,27,4,3,96.1,61.7,Git,High,Git and Version Control
+E0492,Software Developer,5,10,4,3,7,3,3,2,38,1,4,88.4,62.1,Problem_Solving,High,Problem Solving and Algorithms
+E0493,Cloud Engineer,7,5,3,4,3,8,9,6,28,2,5,96.9,64.1,Problem_Solving,High,Problem Solving and Algorithms
+E0494,Software Developer,6,5,8,6,5,9,4,5,33,2,4,84.9,63.7,Cloud,High,Cloud Computing Fundamentals
+E0495,QA Engineer,7,8,3,5,8,8,9,6,41,2,1,87.9,65.0,Communication,High,Professional Communication
+E0496,Cloud Engineer,5,4,8,7,6,4,7,4,41,6,2,89.2,58.7,Git,High,Git and Version Control
+E0497,ML Engineer,4,8,6,7,9,7,5,7,36,5,5,96.5,67.2,Python,High,Python Programming
+E0498,Mobile App Developer,10,4,5,10,8,8,7,3,45,1,7,86.7,76.6,JavaScript,High,JavaScript and Web Development
+E0499,Business Analyst,9,2,9,2,10,6,4,10,32,5,4,90.8,63.0,SQL,High,Advanced SQL and Database Management
+E0500,System Administrator,7,5,5,3,8,5,7,6,50,2,5,83.9,69.9,Problem_Solving,High,Problem Solving and Algorithms
+E0501,Cloud Engineer,5,8,2,5,3,6,5,7,41,3,1,95.7,59.5,Cloud,High,Cloud Computing Fundamentals
+E0502,Business Analyst,8,9,6,5,5,7,2,4,43,5,5,99.9,66.9,Problem_Solving,High,Problem Solving and Algorithms
+E0503,Cybersecurity Analyst,8,3,7,8,8,4,5,8,35,4,4,94.8,65.2,Cloud,High,Cloud Computing Fundamentals
+E0504,DevOps Engineer,6,8,9,4,9,4,8,9,41,3,1,91.5,65.8,Git,High,Git and Version Control
+E0505,Mobile App Developer,9,3,3,3,7,6,9,6,38,2,5,91.5,67.0,Problem_Solving,High,Problem Solving and Algorithms
+E0506,QA Engineer,3,4,5,8,5,6,7,5,26,3,6,84.9,61.2,Python,High,Python Programming
+E0507,Data Analyst,8,5,6,6,4,10,3,3,53,5,6,94.5,70.5,SQL,Medium,Advanced SQL and Database Management
+E0508,Cloud Engineer,8,8,4,8,6,5,8,5,54,6,8,92.0,75.5,Git,Medium,Git and Version Control
+E0509,System Administrator,6,8,6,4,4,5,6,8,29,4,4,93.3,61.2,Problem_Solving,High,Problem Solving and Algorithms
+E0510,Business Analyst,3,1,6,7,8,9,7,7,42,3,5,84.5,67.2,SQL,High,Advanced SQL and Database Management
+E0511,Business Analyst,7,8,3,7,7,7,4,1,48,6,4,92.8,64.2,Communication,High,Professional Communication
+E0512,System Administrator,5,7,6,5,5,6,5,7,38,3,3,89.4,62.7,Cloud,High,Cloud Computing Fundamentals
+E0513,System Administrator,5,6,7,8,6,4,10,4,42,6,6,93.6,67.9,Git,High,Git and Version Control
+E0514,Cloud Engineer,7,10,5,5,7,5,7,3,39,6,1,94.1,59.1,Problem_Solving,High,Problem Solving and Algorithms
+E0515,System Administrator,4,8,6,4,6,7,7,4,27,7,4,88.4,56.4,Problem_Solving,High,Problem Solving and Algorithms
+E0516,Cybersecurity Analyst,6,7,7,6,7,5,6,5,37,1,3,93.3,66.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0517,Cybersecurity Analyst,7,3,5,4,7,6,7,6,51,3,3,95.5,67.5,Problem_Solving,High,Problem Solving and Algorithms
+E0518,UI/UX Designer,3,3,7,8,6,7,1,1,31,4,2,93.2,54.1,JavaScript,High,JavaScript and Web Development
+E0519,Network Engineer,3,5,7,7,5,5,6,4,51,2,8,97.5,75.0,Git,Medium,Git and Version Control
+E0520,Network Engineer,4,6,5,5,9,4,7,5,37,6,5,91.2,62.2,Git,High,Git and Version Control
+E0521,Cybersecurity Analyst,6,3,7,2,8,9,10,3,29,4,6,86.6,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E0522,Data Analyst,10,7,3,5,6,8,10,5,42,8,4,93.2,64.6,Communication,High,Professional Communication
+E0523,QA Engineer,1,2,3,7,4,2,6,4,46,2,5,86.4,61.5,Python,High,Python Programming
+E0524,Data Analyst,9,1,6,4,6,3,6,5,55,6,7,90.9,69.0,SQL,High,Advanced SQL and Database Management
+E0525,Web Developer,6,6,10,6,6,4,4,8,48,7,8,96.9,72.4,Git,High,Git and Version Control
+E0526,Network Engineer,6,6,4,6,6,3,8,4,42,4,8,93.0,69.8,Git,High,Git and Version Control
+E0527,UI/UX Designer,3,10,3,3,10,8,7,6,39,1,3,84.1,66.0,Communication,High,Professional Communication
+E0528,Network Engineer,4,2,5,7,5,4,8,6,37,1,5,100.0,66.8,Git,High,Git and Version Control
+E0529,UI/UX Designer,5,4,6,2,7,6,8,5,53,2,6,88.1,71.7,Problem_Solving,High,Problem Solving and Algorithms
+E0530,ML Engineer,6,4,2,2,3,4,6,4,45,1,7,85.1,65.8,Machine_Learning,High,Machine Learning Fundamentals
+E0531,Data Analyst,7,7,4,6,8,4,5,8,35,1,4,85.8,66.0,Communication,High,Professional Communication
+E0532,Data Analyst,10,6,6,2,10,7,4,6,29,2,3,87.3,62.6,Problem_Solving,High,Problem Solving and Algorithms
+E0533,Database Administrator,5,8,2,7,3,8,5,6,35,7,1,100.0,55.4,Communication,High,Professional Communication
+E0534,Software Developer,4,5,7,5,9,4,6,8,44,3,7,88.8,71.5,Python,High,Python Programming
+E0535,System Administrator,8,5,3,6,7,4,5,6,48,3,3,89.6,65.2,Git,High,Git and Version Control
+E0536,ML Engineer,6,6,8,7,10,10,6,1,53,2,4,87.4,73.4,Python,Medium,Python Programming
+E0537,QA Engineer,6,8,4,5,2,8,7,4,26,4,5,94.3,60.6,Communication,High,Professional Communication
+E0538,Web Developer,7,5,6,6,5,8,6,3,33,7,3,98.7,58.4,JavaScript,High,JavaScript and Web Development
+E0539,Cloud Engineer,7,5,4,4,5,5,4,7,30,1,1,100.0,58.4,Cloud,High,Cloud Computing Fundamentals
+E0540,Cloud Engineer,6,2,4,6,9,8,6,5,44,3,1,90.0,61.8,Cloud,Medium,Cloud Computing Fundamentals
+E0541,Data Scientist,4,8,4,6,4,6,7,7,31,2,5,85.9,63.8,Python,High,Python Programming
+E0542,Database Administrator,8,10,8,4,8,5,9,8,15,3,3,81.5,60.0,Problem_Solving,High,Problem Solving and Algorithms
+E0543,DevOps Engineer,4,4,8,6,6,6,10,5,52,4,5,91.5,71.0,Python,High,Python Programming
+E0544,Mobile App Developer,7,6,4,8,8,6,8,4,37,6,4,95.0,63.9,JavaScript,High,JavaScript and Web Development
+E0545,Data Analyst,6,6,6,6,6,8,6,7,51,6,5,89.3,69.2,SQL,Medium,Advanced SQL and Database Management
+E0546,DevOps Engineer,8,5,10,5,4,7,5,10,34,3,2,88.3,63.2,Cloud,High,Cloud Computing Fundamentals
+E0547,Web Developer,6,4,5,5,7,7,3,5,49,5,5,92.2,66.0,Cloud,High,Cloud Computing Fundamentals
+E0548,Cloud Engineer,1,6,8,5,6,3,4,6,42,5,5,95.2,62.8,Python,High,Python Programming
+E0549,QA Engineer,8,8,7,3,6,8,7,6,44,6,5,87.9,67.5,Problem_Solving,High,Problem Solving and Algorithms
+E0550,ML Engineer,6,10,6,10,4,6,6,4,20,2,6,87.0,64.5,Machine_Learning,High,Machine Learning Fundamentals
+E0551,Mobile App Developer,7,8,5,4,7,6,8,4,25,3,3,89.6,59.7,JavaScript,High,JavaScript and Web Development
+E0552,Data Analyst,6,7,5,6,6,8,5,8,33,3,3,84.7,62.5,Communication,High,Professional Communication
+E0553,Cybersecurity Analyst,8,4,6,3,7,7,3,3,30,6,4,90.6,56.5,Problem_Solving,High,Problem Solving and Algorithms
+E0554,Data Scientist,9,1,6,5,6,6,6,5,45,5,4,81.9,62.5,SQL,High,Advanced SQL and Database Management
+E0555,ML Engineer,6,6,9,5,7,5,8,10,39,4,1,96.2,64.4,Git,High,Git and Version Control
+E0556,Business Analyst,4,5,1,6,2,4,3,8,55,5,7,97.1,67.8,Communication,High,Professional Communication
+E0557,Database Administrator,4,3,8,5,5,5,5,5,53,6,3,92.7,62.6,SQL,High,Advanced SQL and Database Management
+E0558,Cloud Engineer,7,8,8,5,4,6,10,4,37,3,5,93.7,68.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0559,System Administrator,6,5,9,5,6,5,6,9,33,6,5,90.4,63.4,Problem_Solving,High,Problem Solving and Algorithms
+E0560,Business Analyst,4,10,7,6,5,7,6,4,39,3,5,99.2,68.8,Python,High,Python Programming
+E0561,Data Analyst,6,5,3,7,5,7,10,2,35,4,4,95.2,62.6,Communication,High,Professional Communication
+E0562,System Administrator,5,5,5,8,7,10,3,6,24,6,3,88.5,56.2,Cloud,High,Cloud Computing Fundamentals
+E0563,DevOps Engineer,8,5,4,7,10,6,8,4,26,2,6,89.6,66.9,Git,Medium,Git and Version Control
+E0564,QA Engineer,8,4,4,3,10,8,7,6,41,7,5,82.7,63.4,Problem_Solving,High,Problem Solving and Algorithms
+E0565,Web Developer,5,8,7,10,5,8,2,10,49,2,4,85.6,72.2,Cloud,High,Cloud Computing Fundamentals
+E0566,DevOps Engineer,7,3,2,5,7,4,8,7,55,4,1,93.3,63.6,Git,High,Git and Version Control
+E0567,QA Engineer,8,9,6,8,5,8,6,7,45,3,1,95.4,67.7,Communication,Medium,Professional Communication
+E0568,Data Scientist,7,7,5,4,1,6,8,6,41,2,3,92.1,64.2,Machine_Learning,High,Machine Learning Fundamentals
+E0569,Data Scientist,10,3,6,4,9,5,3,7,57,4,6,84.0,72.2,SQL,High,Advanced SQL and Database Management
+E0570,Cloud Engineer,3,8,8,8,6,7,4,2,29,2,3,86.4,60.3,Python,High,Python Programming
+E0571,Business Analyst,6,2,3,6,6,7,6,6,20,4,6,98.4,59.8,SQL,High,Advanced SQL and Database Management
+E0572,DevOps Engineer,3,3,1,5,6,7,8,8,50,5,5,90.6,65.7,Python,High,Python Programming
+E0573,Data Scientist,6,6,2,7,9,9,10,2,56,4,5,89.3,72.9,Python,Medium,Python Programming
+E0574,Database Administrator,8,1,6,7,7,4,2,8,30,3,2,92.7,57.7,SQL,High,Advanced SQL and Database Management
+E0575,Cybersecurity Analyst,8,5,3,9,8,5,7,6,46,5,2,87.4,63.8,Communication,High,Professional Communication
+E0576,ML Engineer,6,6,5,10,4,5,4,10,54,3,2,88.0,68.1,Machine_Learning,High,Machine Learning Fundamentals
+E0577,Web Developer,7,9,7,5,8,3,4,7,46,3,2,94.5,66.4,Git,High,Git and Version Control
+E0578,Web Developer,6,8,7,6,6,5,5,8,37,1,4,87.9,67.8,Git,Medium,Git and Version Control
+E0579,System Administrator,5,6,9,5,6,8,9,5,54,3,4,100.0,74.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0580,UI/UX Designer,8,10,7,6,5,2,8,4,48,7,1,96.1,61.8,Git,High,Git and Version Control
+E0581,UI/UX Designer,5,7,4,4,4,10,7,7,32,3,6,86.1,65.6,Communication,High,Professional Communication
+E0582,DevOps Engineer,6,6,8,7,4,7,8,5,43,4,4,94.2,67.8,Python,Medium,Python Programming
+E0583,Network Engineer,4,6,4,7,3,5,4,6,38,5,5,86.1,60.1,Cloud,High,Cloud Computing Fundamentals
+E0584,ML Engineer,10,8,7,8,9,7,5,8,32,4,8,93.8,74.9,Cloud,Medium,Cloud Computing Fundamentals
+E0585,Database Administrator,6,8,8,7,4,6,8,6,55,4,6,92.6,75.4,Problem_Solving,Low,Problem Solving and Algorithms
+E0586,DevOps Engineer,5,7,9,5,9,5,9,8,33,7,4,95.1,64.2,Git,High,Git and Version Control
+E0587,System Administrator,7,7,5,8,4,3,3,4,30,7,9,86.4,62.4,Cloud,High,Cloud Computing Fundamentals
+E0588,Business Analyst,8,4,6,8,6,8,5,3,45,3,3,90.3,66.0,SQL,High,Advanced SQL and Database Management
+E0589,Cybersecurity Analyst,5,7,8,10,3,7,8,4,38,4,1,86.9,61.0,Python,High,Python Programming
+E0590,Mobile App Developer,2,6,6,9,6,2,10,5,50,6,5,85.4,66.1,Python,High,Python Programming
+E0591,DevOps Engineer,1,8,3,9,6,3,4,6,25,4,6,95.9,60.2,Python,High,Python Programming
+E0592,UI/UX Designer,7,4,7,9,7,8,5,3,55,4,7,88.3,75.0,JavaScript,High,JavaScript and Web Development
+E0593,Business Analyst,8,8,5,4,6,7,6,4,43,4,1,100.0,62.8,Problem_Solving,High,Problem Solving and Algorithms
+E0594,DevOps Engineer,6,8,7,9,5,3,9,7,35,2,8,93.1,74.3,Git,High,Git and Version Control
+E0595,Cloud Engineer,7,3,5,8,5,4,7,10,34,2,7,81.6,68.5,Git,High,Git and Version Control
+E0596,Cybersecurity Analyst,5,7,6,7,6,7,4,7,50,6,6,89.1,69.5,Cloud,High,Cloud Computing Fundamentals
+E0597,QA Engineer,8,3,6,6,6,9,4,9,26,2,6,97.5,67.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0598,Data Analyst,4,4,10,5,10,5,7,7,38,3,2,98.8,65.2,SQL,High,Advanced SQL and Database Management
+E0599,Cloud Engineer,5,6,7,7,7,6,6,6,46,4,6,85.6,70.0,Python,Medium,Python Programming
+E0600,Software Developer,8,5,6,2,6,7,6,7,46,6,8,88.6,70.2,Problem_Solving,High,Problem Solving and Algorithms
+E0601,Cloud Engineer,6,5,10,7,4,4,6,1,36,4,4,96.5,62.3,Git,High,Git and Version Control
+E0602,Software Developer,4,4,5,7,6,8,3,3,43,3,4,94.3,64.0,Cloud,High,Cloud Computing Fundamentals
+E0603,Database Administrator,5,6,9,5,5,4,6,6,42,6,5,90.5,64.2,Problem_Solving,High,Problem Solving and Algorithms
+E0604,Data Analyst,6,4,9,5,3,6,5,4,32,4,2,89.1,56.4,SQL,High,Advanced SQL and Database Management
+E0605,Network Engineer,3,7,6,4,9,4,7,5,55,3,4,98.7,70.8,Problem_Solving,High,Problem Solving and Algorithms
+E0606,Software Developer,5,6,1,7,7,6,8,5,45,4,4,88.9,65.0,Python,High,Python Programming
+E0607,Data Scientist,6,4,7,8,7,2,8,8,49,5,5,96.4,70.2,SQL,High,Advanced SQL and Database Management
+E0608,Network Engineer,6,6,5,4,4,7,7,8,60,5,8,81.1,74.7,Problem_Solving,High,Problem Solving and Algorithms
+E0609,DevOps Engineer,10,7,7,4,7,6,4,10,47,3,6,90.7,74.3,Cloud,High,Cloud Computing Fundamentals
+E0610,Data Analyst,5,7,7,7,8,5,7,6,34,5,4,93.9,64.2,Python,High,Python Programming
+E0611,Network Engineer,7,7,4,6,2,7,7,7,38,1,5,98.1,69.4,Communication,High,Professional Communication
+E0612,Web Developer,9,3,1,5,6,5,5,5,47,1,2,90.6,63.3,JavaScript,Medium,JavaScript and Web Development
+E0613,Cybersecurity Analyst,5,5,7,2,9,4,2,6,38,3,4,99.4,63.1,Problem_Solving,High,Problem Solving and Algorithms
+E0614,Data Scientist,5,5,6,8,5,7,7,4,44,1,1,93.0,64.7,Python,Medium,Python Programming
+E0615,System Administrator,5,7,7,5,3,6,7,10,31,3,4,93.8,64.3,Problem_Solving,High,Problem Solving and Algorithms
+E0616,Web Developer,5,4,5,5,5,5,8,7,37,1,4,90.6,65.2,Git,Medium,Git and Version Control
+E0617,Software Developer,6,3,8,6,5,5,5,6,33,5,1,87.5,54.9,Git,High,Git and Version Control
+E0618,Cloud Engineer,5,6,4,3,2,5,6,7,49,1,3,91.4,65.2,Problem_Solving,High,Problem Solving and Algorithms
+E0619,Mobile App Developer,5,6,8,5,8,6,8,6,45,6,4,89.2,66.1,Python,High,Python Programming
+E0620,System Administrator,7,8,4,8,7,6,2,9,33,2,4,90.3,65.9,Cloud,High,Cloud Computing Fundamentals
+E0621,Mobile App Developer,6,8,7,4,8,5,9,5,40,4,3,97.2,66.2,Problem_Solving,High,Problem Solving and Algorithms
+E0622,Cybersecurity Analyst,7,1,7,3,5,6,5,5,36,2,3,99.3,61.5,Problem_Solving,High,Problem Solving and Algorithms
+E0623,Cloud Engineer,5,8,1,4,8,6,6,3,58,1,7,90.0,75.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0624,Data Scientist,5,6,5,8,4,9,7,8,34,4,3,89.4,63.0,Machine_Learning,High,Machine Learning Fundamentals
+E0625,Data Analyst,8,5,4,8,3,5,7,5,49,5,3,87.9,63.7,Communication,High,Professional Communication
+E0626,System Administrator,2,5,4,3,6,9,9,7,36,5,3,92.2,60.0,Python,High,Python Programming
+E0627,Database Administrator,6,6,6,3,6,6,5,3,31,3,4,90.1,59.8,Problem_Solving,High,Problem Solving and Algorithms
+E0628,Data Analyst,5,2,9,7,8,3,5,8,27,4,5,97.7,62.7,SQL,High,Advanced SQL and Database Management
+E0629,ML Engineer,6,8,5,6,8,8,6,10,59,4,2,88.7,71.9,Python,Medium,Python Programming
+E0630,Business Analyst,7,4,8,5,7,2,8,7,29,7,3,89.9,56.7,SQL,High,Advanced SQL and Database Management
+E0631,Cybersecurity Analyst,4,6,4,3,2,2,7,5,30,2,3,91.5,55.7,Problem_Solving,High,Problem Solving and Algorithms
+E0632,System Administrator,5,5,7,6,6,6,6,7,48,8,4,92.1,63.8,Python,High,Python Programming
+E0633,Web Developer,5,6,7,5,8,10,7,5,45,6,7,97.8,72.4,JavaScript,Medium,JavaScript and Web Development
+E0634,System Administrator,7,2,3,6,7,7,5,10,39,4,6,92.1,67.4,Cloud,High,Cloud Computing Fundamentals
+E0635,Data Analyst,5,7,10,4,5,2,6,6,50,3,4,88.1,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E0636,System Administrator,6,9,7,5,6,8,7,9,34,6,3,92.7,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E0637,ML Engineer,8,7,4,4,3,6,7,7,40,3,2,85.6,61.3,Machine_Learning,High,Machine Learning Fundamentals
+E0638,Cloud Engineer,7,5,9,4,6,7,8,5,43,3,5,91.4,69.9,Problem_Solving,High,Problem Solving and Algorithms
+E0639,Cloud Engineer,7,6,7,5,5,4,9,7,59,4,9,99.8,81.0,Git,Medium,Git and Version Control
+E0640,DevOps Engineer,7,5,7,9,7,6,6,4,40,6,5,95.9,66.5,Cloud,Medium,Cloud Computing Fundamentals
+E0641,Network Engineer,4,3,6,6,4,4,6,4,45,3,2,85.3,59.0,Git,High,Git and Version Control
+E0642,Web Developer,1,5,8,5,5,1,4,4,37,5,5,85.5,57.1,Git,High,Git and Version Control
+E0643,Web Developer,3,6,7,5,7,10,3,2,41,3,3,88.8,62.3,JavaScript,High,JavaScript and Web Development
+E0644,System Administrator,6,5,6,7,5,5,7,4,38,5,6,85.6,64.2,Git,High,Git and Version Control
+E0645,QA Engineer,3,6,6,4,3,4,4,3,49,7,5,87.3,59.4,Python,High,Python Programming
+E0646,ML Engineer,4,5,6,4,5,10,8,4,49,1,6,90.5,73.0,Python,Medium,Python Programming
+E0647,QA Engineer,5,5,9,8,8,7,4,6,50,7,2,94.3,64.6,Python,High,Python Programming
+E0648,Mobile App Developer,7,7,7,7,5,7,4,5,60,3,5,86.6,73.9,JavaScript,Medium,JavaScript and Web Development
+E0649,Database Administrator,6,7,5,7,4,5,7,7,30,2,8,88.2,69.2,Communication,Medium,Professional Communication
+E0650,DevOps Engineer,10,7,8,10,4,4,5,7,21,4,5,88.7,62.9,Git,High,Git and Version Control
+E0651,Mobile App Developer,7,7,7,4,7,7,4,4,48,3,4,91.3,68.3,JavaScript,High,JavaScript and Web Development
+E0652,Mobile App Developer,5,5,5,5,8,7,9,8,32,2,3,91.7,64.7,Python,Medium,Python Programming
+E0653,DevOps Engineer,5,2,4,4,9,6,7,3,52,5,7,88.0,68.5,Problem_Solving,High,Problem Solving and Algorithms
+E0654,System Administrator,6,9,8,5,5,6,4,5,46,6,5,92.3,66.7,Cloud,High,Cloud Computing Fundamentals
+E0655,Cybersecurity Analyst,8,9,6,5,3,6,8,8,46,3,3,94.1,69.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0656,Database Administrator,10,6,5,4,7,9,6,5,38,3,5,91.1,68.6,Problem_Solving,High,Problem Solving and Algorithms
+E0657,Data Analyst,3,6,7,6,8,8,5,10,38,3,4,90.0,67.4,Python,High,Python Programming
+E0658,DevOps Engineer,6,8,7,8,8,6,10,9,34,5,3,88.5,66.2,Git,Medium,Git and Version Control
+E0659,UI/UX Designer,8,9,5,4,1,4,6,9,48,3,5,80.5,67.7,Problem_Solving,High,Problem Solving and Algorithms
+E0660,QA Engineer,5,6,10,7,4,4,3,3,36,5,8,90.1,65.9,Git,High,Git and Version Control
+E0661,Business Analyst,3,7,6,6,6,7,4,6,31,4,5,86.7,61.5,Python,High,Python Programming
+E0662,DevOps Engineer,5,4,10,3,7,6,6,9,17,6,10,83.2,64.0,Problem_Solving,High,Problem Solving and Algorithms
+E0663,System Administrator,5,3,6,8,4,5,7,8,28,6,4,92.6,58.3,Git,High,Git and Version Control
+E0664,DevOps Engineer,4,5,6,3,6,6,7,8,43,7,4,90.0,61.5,Problem_Solving,High,Problem Solving and Algorithms
+E0665,Data Analyst,6,10,4,5,8,6,5,7,44,8,7,78.8,66.3,Communication,High,Professional Communication
+E0666,Data Scientist,6,7,6,8,9,7,6,7,29,1,4,87.1,67.2,Python,Medium,Python Programming
+E0667,Software Developer,9,6,2,7,9,8,5,6,37,2,3,86.9,65.6,Cloud,Medium,Cloud Computing Fundamentals
+E0668,Cybersecurity Analyst,8,7,8,3,7,5,6,5,35,2,6,99.3,70.0,Problem_Solving,High,Problem Solving and Algorithms
+E0669,QA Engineer,5,3,8,9,6,3,5,6,34,3,6,90.9,65.7,Git,High,Git and Version Control
+E0670,Mobile App Developer,6,6,9,6,7,10,8,7,46,6,6,88.9,72.5,Python,Medium,Python Programming
+E0671,System Administrator,8,7,1,8,6,7,7,10,37,3,3,93.1,66.4,Cloud,Medium,Cloud Computing Fundamentals
+E0672,Web Developer,10,5,9,10,10,6,6,7,38,2,5,94.9,75.0,Git,Medium,Git and Version Control
+E0673,Data Scientist,5,6,3,7,8,5,4,5,41,7,5,94.1,62.1,Python,High,Python Programming
+E0674,Network Engineer,6,4,8,4,5,8,5,4,39,7,3,94.4,58.9,Problem_Solving,High,Problem Solving and Algorithms
+E0675,Cloud Engineer,6,5,9,5,5,9,8,6,40,3,4,93.8,68.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0676,DevOps Engineer,4,7,4,4,6,10,7,7,32,6,3,89.9,59.1,Python,High,Python Programming
+E0677,Network Engineer,8,10,5,4,7,6,5,8,34,3,4,97.8,67.2,Problem_Solving,High,Problem Solving and Algorithms
+E0678,QA Engineer,8,8,10,5,5,6,5,7,30,5,6,95.0,66.9,Problem_Solving,High,Problem Solving and Algorithms
+E0679,Data Scientist,7,6,5,4,8,6,6,7,40,5,3,93.3,63.3,Problem_Solving,High,Problem Solving and Algorithms
+E0680,Software Developer,5,6,6,9,6,8,6,8,45,3,4,88.5,69.9,Python,Medium,Python Programming
+E0681,Web Developer,8,8,5,5,3,4,3,7,49,3,4,100.0,68.1,Cloud,High,Cloud Computing Fundamentals
+E0682,Software Developer,4,8,8,4,9,7,4,10,40,3,4,89.7,68.4,Python,High,Python Programming
+E0683,QA Engineer,6,5,5,5,4,4,4,7,44,4,5,85.7,63.5,Git,High,Git and Version Control
+E0684,System Administrator,7,7,7,6,5,7,3,3,35,2,2,87.6,60.5,Cloud,High,Cloud Computing Fundamentals
+E0685,Software Developer,8,5,7,2,9,8,5,7,50,2,2,93.1,68.9,Problem_Solving,High,Problem Solving and Algorithms
+E0686,ML Engineer,4,7,4,4,6,6,3,6,50,5,1,90.7,59.3,Cloud,High,Cloud Computing Fundamentals
+E0687,Data Analyst,6,9,8,9,4,4,5,6,43,3,7,94.6,73.3,Python,Medium,Python Programming
+E0688,ML Engineer,6,4,4,3,3,3,4,4,45,5,3,100.0,58.1,Machine_Learning,High,Machine Learning Fundamentals
+E0689,Network Engineer,5,7,7,2,5,6,1,6,51,7,7,98.0,67.3,Cloud,High,Cloud Computing Fundamentals
+E0690,Mobile App Developer,4,5,2,4,3,8,7,7,38,2,3,90.6,61.3,Python,High,Python Programming
+E0691,UI/UX Designer,6,10,4,4,4,8,4,9,37,3,5,89.6,66.7,Communication,High,Professional Communication
+E0692,ML Engineer,7,7,6,8,5,6,8,9,35,7,5,97.8,66.3,Machine_Learning,High,Machine Learning Fundamentals
+E0693,DevOps Engineer,10,6,6,5,9,10,7,3,34,3,7,92.3,72.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0694,UI/UX Designer,2,3,7,5,2,5,10,7,48,0,3,92.1,67.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0695,Software Developer,6,6,4,8,8,6,5,5,57,3,4,86.1,70.9,Cloud,Medium,Cloud Computing Fundamentals
+E0696,DevOps Engineer,7,5,6,7,10,7,6,4,52,3,5,83.7,72.1,Cloud,Medium,Cloud Computing Fundamentals
+E0697,UI/UX Designer,8,6,4,4,3,5,8,6,37,3,6,83.1,65.0,Communication,High,Professional Communication
+E0698,DevOps Engineer,4,7,5,3,3,6,7,7,47,4,7,95.7,69.9,Problem_Solving,High,Problem Solving and Algorithms
+E0699,QA Engineer,5,9,7,5,6,4,6,5,52,3,9,91.2,77.1,Git,Medium,Git and Version Control
+E0700,DevOps Engineer,7,8,9,9,4,6,8,4,26,2,6,99.0,69.6,Git,Medium,Git and Version Control
+E0701,Business Analyst,5,5,4,1,9,4,5,3,50,3,5,90.1,65.4,Problem_Solving,High,Problem Solving and Algorithms
+E0702,Mobile App Developer,4,5,5,8,6,7,8,5,43,3,9,97.4,75.4,Python,High,Python Programming
+E0703,Database Administrator,4,5,5,7,5,1,4,5,29,5,2,96.7,52.9,Cloud,High,Cloud Computing Fundamentals
+E0704,Cloud Engineer,10,4,3,5,8,9,8,8,41,4,1,95.7,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E0705,Business Analyst,10,6,6,5,4,4,4,1,40,6,7,98.0,65.0,Problem_Solving,High,Problem Solving and Algorithms
+E0706,UI/UX Designer,5,8,8,1,6,6,4,5,53,2,3,88.0,67.2,Problem_Solving,High,Problem Solving and Algorithms
+E0707,Cloud Engineer,6,6,4,5,1,7,7,4,34,4,5,85.7,60.2,Problem_Solving,High,Problem Solving and Algorithms
+E0708,Network Engineer,6,5,6,9,9,5,5,4,48,2,3,88.0,68.1,Cloud,Medium,Cloud Computing Fundamentals
+E0709,Network Engineer,6,4,7,7,3,4,6,8,47,3,1,87.3,61.9,Git,High,Git and Version Control
+E0710,Web Developer,5,7,8,3,4,4,5,5,44,5,5,93.4,64.1,Problem_Solving,High,Problem Solving and Algorithms
+E0711,System Administrator,6,7,6,5,8,5,5,2,26,6,5,89.2,57.8,Cloud,High,Cloud Computing Fundamentals
+E0712,Web Developer,8,6,7,3,7,4,6,6,37,4,5,91.5,65.1,Problem_Solving,High,Problem Solving and Algorithms
+E0713,Cybersecurity Analyst,4,7,6,6,6,6,5,3,31,3,5,93.9,62.7,Python,High,Python Programming
+E0714,Business Analyst,7,7,5,8,8,5,8,4,60,5,1,92.1,68.1,Communication,High,Professional Communication
+E0715,Cloud Engineer,6,7,10,5,5,5,6,7,51,6,6,94.8,71.5,Problem_Solving,High,Problem Solving and Algorithms
+E0716,ML Engineer,5,8,8,8,1,10,6,6,41,2,5,86.1,69.8,Machine_Learning,High,Machine Learning Fundamentals
+E0717,QA Engineer,7,8,6,8,5,5,3,6,44,4,7,93.8,71.2,Git,Medium,Git and Version Control
+E0718,Cybersecurity Analyst,4,7,6,5,8,6,7,9,49,2,5,89.3,73.0,Python,High,Python Programming
+E0719,Network Engineer,5,6,9,4,3,4,7,6,29,6,5,86.6,58.4,Problem_Solving,High,Problem Solving and Algorithms
+E0720,Data Analyst,4,8,8,8,10,5,6,6,41,4,6,83.4,70.2,Python,High,Python Programming
+E0721,Cloud Engineer,9,3,7,6,8,5,4,5,36,3,6,97.4,68.2,Cloud,High,Cloud Computing Fundamentals
+E0722,Database Administrator,5,5,4,10,3,6,6,6,39,4,7,96.6,68.7,Communication,High,Professional Communication
+E0723,Network Engineer,4,9,8,9,7,5,9,6,43,9,4,84.5,63.9,Git,High,Git and Version Control
+E0724,Data Analyst,6,5,8,4,3,4,10,4,45,5,5,97.7,66.4,Problem_Solving,High,Problem Solving and Algorithms
+E0725,DevOps Engineer,7,9,7,7,4,8,8,5,46,4,1,91.9,65.7,Python,Medium,Python Programming
+E0726,Software Developer,3,6,4,5,6,6,4,4,42,4,5,99.1,64.0,Python,High,Python Programming
+E0727,System Administrator,4,1,4,8,5,6,7,10,53,5,3,90.5,65.4,Python,High,Python Programming
+E0728,Network Engineer,6,6,5,8,5,7,8,8,51,6,3,89.2,67.1,Communication,High,Professional Communication
+E0729,Cloud Engineer,8,7,8,3,6,5,5,5,38,6,6,90.9,64.9,Problem_Solving,High,Problem Solving and Algorithms
+E0730,UI/UX Designer,5,5,7,8,9,6,3,5,38,4,3,83.4,61.7,JavaScript,High,JavaScript and Web Development
+E0731,Business Analyst,5,8,5,5,10,6,6,7,60,2,9,92.5,83.1,Communication,Medium,Professional Communication
+E0732,UI/UX Designer,5,4,3,7,9,6,6,6,51,4,8,87.8,73.3,Communication,High,Professional Communication
+E0733,System Administrator,9,6,6,6,8,5,9,6,34,3,6,77.4,68.0,Git,Medium,Git and Version Control
+E0734,Business Analyst,6,7,8,6,10,9,7,4,35,2,8,93.4,75.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E0735,UI/UX Designer,5,8,7,8,10,6,7,4,60,2,4,87.2,76.1,JavaScript,Medium,JavaScript and Web Development
+E0736,ML Engineer,5,8,10,7,6,8,5,6,45,5,9,93.4,76.6,Python,Medium,Python Programming
+E0737,Mobile App Developer,5,5,6,6,5,2,4,5,39,2,2,82.4,58.0,Git,High,Git and Version Control
+E0738,UI/UX Designer,5,7,3,5,6,7,10,8,34,4,5,88.9,65.5,Communication,High,Professional Communication
+E0739,Database Administrator,7,7,4,8,3,7,7,5,45,3,5,91.4,69.2,Communication,High,Professional Communication
+E0740,Data Scientist,10,7,4,3,8,6,8,5,34,2,3,99.4,66.1,Problem_Solving,High,Problem Solving and Algorithms
+E0741,Network Engineer,7,9,7,3,9,8,7,6,59,4,5,86.7,75.7,Problem_Solving,High,Problem Solving and Algorithms
+E0742,Data Analyst,6,9,4,10,5,3,4,4,39,8,5,90.9,60.8,Communication,High,Professional Communication
+E0743,Network Engineer,1,8,9,9,5,6,7,7,48,3,5,96.0,72.7,Git,Medium,Git and Version Control
+E0744,Data Scientist,10,8,6,5,6,5,6,5,41,5,5,89.2,66.9,Problem_Solving,High,Problem Solving and Algorithms
+E0745,ML Engineer,7,6,9,7,4,8,8,4,50,1,4,96.0,74.3,Machine_Learning,Medium,Machine Learning Fundamentals
+E0746,Mobile App Developer,5,1,5,6,7,5,7,2,41,6,8,90.7,64.9,JavaScript,High,JavaScript and Web Development
+E0747,Business Analyst,3,7,3,8,6,7,6,2,38,7,6,91.2,61.7,Communication,High,Professional Communication
+E0748,Mobile App Developer,7,10,6,5,6,6,6,9,40,6,5,94.5,68.1,Problem_Solving,High,Problem Solving and Algorithms
+E0749,QA Engineer,4,2,6,6,6,6,5,5,44,3,3,92.5,62.5,Python,High,Python Programming
+E0750,Cloud Engineer,8,6,9,9,6,5,5,6,38,9,7,91.5,66.5,Cloud,High,Cloud Computing Fundamentals
+E0751,UI/UX Designer,5,7,9,8,6,4,5,6,30,4,7,93.8,67.4,Git,High,Git and Version Control
+E0752,System Administrator,5,8,9,9,6,7,9,5,51,6,4,100.0,72.4,Python,Medium,Python Programming
+E0753,ML Engineer,1,10,2,5,1,5,5,5,44,2,4,98.4,63.3,Python,High,Python Programming
+E0754,Software Developer,7,6,8,6,5,5,4,8,38,4,4,86.2,64.0,Cloud,High,Cloud Computing Fundamentals
+E0755,Data Analyst,10,9,3,3,4,9,5,3,53,4,6,92.2,71.6,Communication,High,Professional Communication
+E0756,Database Administrator,6,9,3,8,4,10,9,4,44,4,1,87.0,63.4,Communication,High,Professional Communication
+E0757,ML Engineer,6,6,7,8,6,1,5,7,40,5,4,81.2,61.6,Git,High,Git and Version Control
+E0758,Data Scientist,9,5,2,6,8,9,6,4,50,0,7,90.7,77.2,SQL,Medium,Advanced SQL and Database Management
+E0759,Data Analyst,6,7,4,5,7,6,6,8,24,4,5,94.9,62.2,Communication,High,Professional Communication
+E0760,Network Engineer,6,6,4,8,5,6,3,3,42,4,1,92.4,58.3,Cloud,High,Cloud Computing Fundamentals
+E0761,Mobile App Developer,7,7,5,7,1,1,5,7,41,7,6,92.6,62.1,Git,High,Git and Version Control
+E0762,Web Developer,8,5,3,7,7,4,5,5,43,6,7,89.8,66.6,Git,High,Git and Version Control
+E0763,Software Developer,7,3,7,5,4,9,6,4,38,4,2,92.0,60.2,Problem_Solving,High,Problem Solving and Algorithms
+E0764,Cloud Engineer,7,3,8,5,6,6,7,4,36,2,6,90.8,67.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E0765,System Administrator,6,4,4,6,7,4,6,9,37,1,5,99.3,68.9,Git,High,Git and Version Control
+E0766,Business Analyst,7,8,5,8,4,6,2,8,57,2,4,91.2,72.7,Communication,Medium,Professional Communication
+E0767,Database Administrator,4,6,4,6,10,6,5,6,38,3,7,86.5,68.7,Communication,High,Professional Communication
+E0768,Software Developer,5,6,5,2,5,4,6,5,52,9,7,88.2,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E0769,DevOps Engineer,7,8,5,7,7,7,4,9,44,3,6,99.9,74.3,Cloud,High,Cloud Computing Fundamentals
+E0770,System Administrator,1,9,5,9,6,7,8,3,46,4,2,95.1,64.6,Python,High,Python Programming
+E0771,Mobile App Developer,5,7,6,8,7,9,8,4,40,3,4,92.4,68.8,JavaScript,High,JavaScript and Web Development
+E0772,Cloud Engineer,7,5,6,5,7,6,10,9,30,4,3,79.4,61.5,Problem_Solving,High,Problem Solving and Algorithms
+E0773,Software Developer,8,4,5,6,10,5,5,9,47,2,9,90.7,78.5,Git,Medium,Git and Version Control
+E0774,DevOps Engineer,5,5,3,6,5,7,5,6,38,4,3,91.2,60.2,Cloud,High,Cloud Computing Fundamentals
+E0775,Cloud Engineer,6,8,6,8,4,6,10,3,27,3,7,91.7,67.6,Python,Medium,Python Programming
+E0776,QA Engineer,6,5,6,7,3,6,5,4,44,3,6,88.5,67.3,Python,Medium,Python Programming
+E0777,Business Analyst,4,5,4,6,2,4,7,4,50,7,6,85.7,62.3,Communication,High,Professional Communication
+E0778,Mobile App Developer,7,7,5,6,3,4,8,3,47,4,3,88.5,63.3,JavaScript,High,JavaScript and Web Development
+E0779,Business Analyst,8,5,3,4,6,6,7,7,50,3,3,82.1,65.6,Communication,High,Professional Communication
+E0780,Software Developer,6,4,10,3,6,7,6,6,38,4,5,83.9,64.8,Problem_Solving,High,Problem Solving and Algorithms
+E0781,QA Engineer,1,8,6,3,9,5,5,7,52,2,5,88.4,70.3,Python,High,Python Programming
+E0782,Business Analyst,3,4,9,6,7,1,9,10,53,13,2,89.0,57.5,Python,High,Python Programming
+E0783,Data Scientist,3,6,7,9,7,5,9,8,44,3,7,84.3,73.4,Python,High,Python Programming
+E0784,Data Scientist,7,3,3,7,5,4,7,4,37,4,5,89.1,61.7,SQL,High,Advanced SQL and Database Management
+E0785,ML Engineer,7,7,7,8,4,8,6,6,47,4,2,88.0,66.1,Machine_Learning,High,Machine Learning Fundamentals
+E0786,Business Analyst,6,4,2,4,4,3,6,2,44,2,2,82.4,56.6,Communication,High,Professional Communication
+E0787,Mobile App Developer,7,8,7,3,4,7,6,7,57,2,6,89.9,75.9,Problem_Solving,High,Problem Solving and Algorithms
+E0788,Mobile App Developer,3,3,4,6,7,4,6,4,45,6,9,89.7,67.1,Python,High,Python Programming
+E0789,Network Engineer,6,6,4,5,9,8,5,6,50,5,5,85.0,68.4,Communication,High,Professional Communication
+E0790,Mobile App Developer,7,6,5,7,10,4,5,2,45,4,4,85.8,65.0,JavaScript,High,JavaScript and Web Development
+E0791,System Administrator,8,4,4,4,8,4,8,6,51,4,2,96.9,65.7,Problem_Solving,High,Problem Solving and Algorithms
+E0792,Data Analyst,4,4,6,4,7,6,5,6,49,2,4,96.0,68.1,SQL,High,Advanced SQL and Database Management
+E0793,UI/UX Designer,6,4,4,10,5,2,5,2,50,4,1,93.6,59.8,JavaScript,High,JavaScript and Web Development
+E0794,Mobile App Developer,10,5,9,9,3,4,6,7,60,4,3,90.9,72.3,Git,High,Git and Version Control
+E0795,Data Analyst,9,8,8,7,9,4,3,6,22,3,7,91.3,67.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0796,Data Scientist,6,8,6,9,3,7,3,7,44,3,5,100.0,70.6,Machine_Learning,High,Machine Learning Fundamentals
+E0797,Database Administrator,5,2,6,8,7,5,6,10,34,3,5,89.6,65.7,SQL,High,Advanced SQL and Database Management
+E0798,DevOps Engineer,7,10,8,3,5,8,8,3,48,1,1,90.6,67.8,Problem_Solving,High,Problem Solving and Algorithms
+E0799,Data Scientist,6,7,6,9,8,4,5,7,41,3,1,95.5,64.2,Python,Medium,Python Programming
+E0800,DevOps Engineer,8,8,6,5,5,4,10,8,47,5,3,87.6,66.9,Git,High,Git and Version Control
+E0801,Cloud Engineer,5,6,4,10,5,5,10,8,54,1,4,91.2,74.9,Python,Medium,Python Programming
+E0802,Cloud Engineer,5,7,8,7,10,9,7,4,30,7,6,95.1,66.2,Python,High,Python Programming
+E0803,ML Engineer,10,6,8,3,1,6,3,6,38,4,6,85.5,64.3,Machine_Learning,High,Machine Learning Fundamentals
+E0804,Network Engineer,7,7,7,5,5,5,8,4,49,4,4,86.0,67.2,Problem_Solving,High,Problem Solving and Algorithms
+E0805,Data Analyst,8,6,4,6,5,10,6,7,57,4,2,93.0,69.7,Communication,High,Professional Communication
+E0806,UI/UX Designer,3,8,8,5,5,7,10,6,37,6,4,90.6,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E0807,QA Engineer,7,6,7,9,5,6,4,7,43,5,5,93.2,68.1,Git,Medium,Git and Version Control
+E0808,System Administrator,9,7,4,6,1,3,4,4,52,7,4,88.3,61.2,Git,High,Git and Version Control
+E0809,Web Developer,9,8,8,6,4,9,7,8,47,4,5,93.4,74.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E0810,DevOps Engineer,7,7,6,5,6,4,8,9,31,3,2,90.0,61.6,Git,High,Git and Version Control
+E0811,UI/UX Designer,4,7,8,7,4,8,8,9,38,2,5,94.8,71.4,Problem_Solving,Low,Problem Solving and Algorithms
+E0812,ML Engineer,3,6,5,4,9,8,8,7,45,2,6,82.1,71.2,Python,High,Python Programming
+E0813,DevOps Engineer,5,5,6,8,8,4,7,8,39,2,1,100.0,64.8,Git,High,Git and Version Control
+E0814,Business Analyst,4,6,5,8,7,6,4,7,32,3,4,96.9,63.8,Python,High,Python Programming
+E0815,Mobile App Developer,7,6,4,2,5,6,6,8,45,5,4,88.5,63.5,Problem_Solving,High,Problem Solving and Algorithms
+E0816,Software Developer,8,7,5,7,4,6,2,8,42,5,4,88.4,63.8,Cloud,High,Cloud Computing Fundamentals
+E0817,Database Administrator,9,3,4,6,6,5,4,4,41,1,6,82.2,66.9,SQL,High,Advanced SQL and Database Management
+E0818,QA Engineer,8,7,3,7,7,5,3,6,41,2,6,89.4,69.2,Communication,High,Professional Communication
+E0819,Data Scientist,5,5,6,7,9,7,8,8,35,2,4,89.8,68.2,Python,Medium,Python Programming
+E0820,UI/UX Designer,6,4,5,7,7,10,4,6,35,5,1,89.8,58.1,Communication,High,Professional Communication
+E0821,UI/UX Designer,7,3,5,6,8,6,4,4,43,6,3,94.6,60.8,JavaScript,High,JavaScript and Web Development
+E0822,Business Analyst,4,10,7,7,6,7,6,6,40,3,4,83.4,67.0,Python,High,Python Programming
+E0823,Network Engineer,5,8,7,8,4,8,1,4,47,3,3,98.1,66.6,Cloud,High,Cloud Computing Fundamentals
+E0824,QA Engineer,2,6,9,8,8,7,5,3,40,7,7,84.2,65.5,Python,High,Python Programming
+E0825,UI/UX Designer,4,8,5,8,8,5,8,5,41,5,5,95.5,67.8,Communication,High,Professional Communication
+E0826,ML Engineer,7,5,4,6,5,4,4,7,52,9,3,79.2,58.1,Cloud,High,Cloud Computing Fundamentals
+E0827,DevOps Engineer,5,6,5,6,5,8,9,6,29,7,3,93.6,58.1,Python,High,Python Programming
+E0828,QA Engineer,8,6,6,7,10,10,7,5,38,4,2,96.5,67.0,Communication,Medium,Professional Communication
+E0829,Database Administrator,3,6,4,6,7,8,8,5,42,4,5,90.7,66.7,Communication,High,Professional Communication
+E0830,Cloud Engineer,6,10,7,4,5,3,7,9,38,3,5,97.2,69.1,Git,High,Git and Version Control
+E0831,Network Engineer,3,10,4,6,3,5,7,4,47,3,4,91.9,65.8,Communication,High,Professional Communication
+E0832,Web Developer,7,6,7,4,6,8,2,5,47,2,2,94.4,65.5,Cloud,High,Cloud Computing Fundamentals
+E0833,Data Scientist,4,9,1,6,8,3,7,5,38,2,6,89.3,66.9,Python,High,Python Programming
+E0834,DevOps Engineer,7,3,8,5,8,7,4,8,44,6,5,89.7,66.5,Cloud,High,Cloud Computing Fundamentals
+E0835,Business Analyst,6,5,4,6,5,9,4,7,57,6,6,91.8,70.9,Communication,High,Professional Communication
+E0836,Cloud Engineer,3,10,8,7,7,7,9,8,46,7,6,85.0,70.9,Python,High,Python Programming
+E0837,Cybersecurity Analyst,4,10,3,9,8,3,3,7,38,3,2,87.4,61.3,Communication,High,Professional Communication
+E0838,ML Engineer,5,6,6,5,6,5,4,6,42,4,6,82.1,65.1,Cloud,High,Cloud Computing Fundamentals
+E0839,Web Developer,6,7,6,6,7,2,8,8,34,2,7,85.9,69.6,Git,High,Git and Version Control
+E0840,Data Analyst,6,6,10,6,8,7,6,3,36,3,7,87.3,70.3,SQL,Medium,Advanced SQL and Database Management
+E0841,UI/UX Designer,9,4,5,3,6,5,5,9,34,2,4,94.2,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E0842,Data Analyst,6,6,4,6,4,7,9,5,30,5,5,89.7,61.5,Communication,High,Professional Communication
+E0843,DevOps Engineer,6,7,5,9,8,6,5,7,41,8,2,86.7,59.9,Cloud,High,Cloud Computing Fundamentals
+E0844,Network Engineer,9,6,7,4,6,5,7,6,35,10,4,90.0,58.0,Problem_Solving,High,Problem Solving and Algorithms
+E0845,Database Administrator,7,4,7,6,6,8,6,6,52,2,6,89.3,74.6,SQL,Medium,Advanced SQL and Database Management
+E0846,System Administrator,7,8,5,6,8,9,6,5,55,2,6,91.9,77.7,Cloud,Medium,Cloud Computing Fundamentals
+E0847,Network Engineer,2,7,2,4,7,6,7,6,38,2,2,86.9,59.6,Communication,High,Professional Communication
+E0848,System Administrator,5,1,6,9,6,5,6,6,50,4,4,83.6,65.5,Git,High,Git and Version Control
+E0849,Data Scientist,3,7,3,7,4,6,6,6,36,7,1,93.2,53.9,Python,High,Python Programming
+E0850,Data Scientist,7,8,9,9,3,9,5,10,47,3,2,89.2,70.3,Machine_Learning,High,Machine Learning Fundamentals
+E0851,ML Engineer,6,7,6,5,6,6,7,5,31,3,4,88.3,62.6,Python,Medium,Python Programming
+E0852,UI/UX Designer,5,7,7,6,5,7,10,8,46,3,4,88.9,70.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E0853,UI/UX Designer,7,10,3,9,5,6,5,3,47,3,2,78.8,63.5,Communication,High,Professional Communication
+E0854,Mobile App Developer,4,6,5,4,5,5,6,6,47,7,3,88.8,59.4,Python,High,Python Programming
+E0855,Software Developer,6,6,6,7,5,7,7,7,46,5,5,88.3,68.4,Python,Medium,Python Programming
+E0856,Software Developer,5,7,6,6,8,6,6,5,45,4,5,93.7,69.0,Python,Medium,Python Programming
+E0857,QA Engineer,8,9,8,7,9,6,7,6,35,5,6,97.2,71.5,Git,Medium,Git and Version Control
+E0858,UI/UX Designer,6,5,10,4,8,5,7,7,52,3,5,85.4,72.4,Problem_Solving,High,Problem Solving and Algorithms
+E0859,QA Engineer,9,7,8,2,3,6,8,7,29,6,7,94.1,65.2,Problem_Solving,High,Problem Solving and Algorithms
+E0860,Mobile App Developer,3,8,7,6,9,5,6,7,30,10,7,91.4,61.5,Python,High,Python Programming
+E0861,Mobile App Developer,5,7,9,5,4,6,7,5,56,6,4,81.6,66.9,JavaScript,High,JavaScript and Web Development
+E0862,UI/UX Designer,8,7,8,7,9,9,4,6,49,3,1,85.4,68.0,JavaScript,Medium,JavaScript and Web Development
+E0863,System Administrator,4,7,8,6,10,6,6,4,43,2,3,91.3,67.8,Python,High,Python Programming
+E0864,Software Developer,2,8,7,7,6,6,7,6,37,4,4,90.1,64.3,Python,High,Python Programming
+E0865,Data Scientist,5,7,3,6,6,4,6,4,60,1,7,93.5,76.5,Python,Medium,Python Programming
+E0866,Cybersecurity Analyst,8,4,6,5,4,5,6,5,45,7,3,97.6,61.0,Problem_Solving,High,Problem Solving and Algorithms
+E0867,QA Engineer,2,5,5,3,9,3,5,8,47,2,2,91.3,62.9,Python,High,Python Programming
+E0868,Web Developer,8,5,7,9,4,7,9,4,50,8,7,100.0,72.4,JavaScript,High,JavaScript and Web Development
+E0869,Data Analyst,7,6,5,7,6,4,9,4,41,2,5,91.7,68.9,Communication,Medium,Professional Communication
+E0870,UI/UX Designer,7,6,5,7,7,7,4,6,43,6,3,88.7,62.6,Communication,High,Professional Communication
+E0871,Cybersecurity Analyst,6,4,4,4,6,8,5,1,40,5,4,92.1,59.8,Problem_Solving,High,Problem Solving and Algorithms
+E0872,Network Engineer,6,7,5,10,5,6,4,7,57,4,7,99.8,77.3,Cloud,High,Cloud Computing Fundamentals
+E0873,Data Scientist,8,5,7,6,7,4,7,6,44,5,3,85.7,63.9,SQL,High,Advanced SQL and Database Management
+E0874,Data Analyst,4,3,7,7,8,6,7,7,29,3,5,89.9,64.1,SQL,High,Advanced SQL and Database Management
+E0875,Database Administrator,7,6,7,6,7,9,5,5,44,4,3,87.7,66.1,Cloud,High,Cloud Computing Fundamentals
+E0876,Business Analyst,8,7,9,6,3,5,8,7,46,1,8,92.7,78.4,Problem_Solving,Low,Problem Solving and Algorithms
+E0877,Business Analyst,7,10,3,6,5,6,10,10,42,2,6,86.7,73.9,Communication,High,Professional Communication
+E0878,Software Developer,6,5,6,3,10,6,6,7,45,5,7,94.7,71.1,Problem_Solving,High,Problem Solving and Algorithms
+E0879,Web Developer,7,7,6,3,6,6,8,5,42,2,5,92.4,69.4,Problem_Solving,High,Problem Solving and Algorithms
+E0880,Network Engineer,7,4,4,4,10,5,5,6,39,4,5,88.4,64.4,Problem_Solving,High,Problem Solving and Algorithms
+E0881,Business Analyst,7,5,10,5,5,4,9,5,35,10,6,96.0,61.9,SQL,High,Advanced SQL and Database Management
+E0882,UI/UX Designer,7,4,8,4,5,1,7,5,52,8,5,91.2,63.5,Git,High,Git and Version Control
+E0883,Data Scientist,5,8,3,5,2,5,7,7,42,3,5,94.0,66.0,Machine_Learning,High,Machine Learning Fundamentals
+E0884,UI/UX Designer,4,4,4,6,4,5,5,10,48,5,3,89.4,62.3,Communication,High,Professional Communication
+E0885,Network Engineer,6,5,4,5,7,8,5,6,49,6,5,100.0,68.0,Communication,High,Professional Communication
+E0886,UI/UX Designer,9,5,7,7,5,8,10,5,37,3,4,100.0,69.8,JavaScript,Medium,JavaScript and Web Development
+E0887,Cybersecurity Analyst,3,10,8,2,8,8,9,5,49,3,4,89.6,71.0,Problem_Solving,High,Problem Solving and Algorithms
+E0888,Data Scientist,1,7,8,5,6,4,5,5,56,2,1,85.9,64.0,Python,High,Python Programming
+E0889,Web Developer,8,4,2,10,5,7,6,8,50,5,5,94.1,70.2,Cloud,Medium,Cloud Computing Fundamentals
+E0890,DevOps Engineer,3,6,7,9,2,10,8,7,34,1,3,92.4,66.4,Python,High,Python Programming
+E0891,Data Analyst,9,6,3,7,5,8,7,9,50,5,7,86.7,73.8,Communication,High,Professional Communication
+E0892,System Administrator,7,6,3,2,1,8,6,7,52,3,3,88.9,64.7,Problem_Solving,High,Problem Solving and Algorithms
+E0893,Data Scientist,5,5,4,8,5,8,7,6,49,5,3,98.6,66.6,Python,High,Python Programming
+E0894,Data Scientist,6,8,2,6,5,6,4,6,32,2,4,93.0,62.4,Machine_Learning,High,Machine Learning Fundamentals
+E0895,Data Analyst,8,7,4,8,4,6,3,6,32,1,4,91.3,64.5,Communication,High,Professional Communication
+E0896,DevOps Engineer,8,4,7,4,8,4,6,5,43,7,9,90.2,69.5,Git,High,Git and Version Control
+E0897,Cloud Engineer,5,6,6,4,4,2,4,6,44,3,1,88.9,57.7,Git,High,Git and Version Control
+E0898,Cybersecurity Analyst,5,6,5,3,10,9,5,5,23,2,6,89.5,64.1,Problem_Solving,High,Problem Solving and Algorithms
+E0899,Web Developer,8,4,8,7,2,6,9,5,40,1,3,97.0,67.8,JavaScript,Medium,JavaScript and Web Development
+E0900,Software Developer,5,5,10,7,6,6,5,6,60,3,3,90.2,71.9,Python,Medium,Python Programming
+E0901,ML Engineer,8,3,3,2,9,4,6,5,50,6,6,98.1,66.9,Git,High,Git and Version Control
+E0902,Web Developer,9,7,2,7,9,6,6,8,48,4,7,87.6,74.3,Git,Medium,Git and Version Control
+E0903,Database Administrator,9,10,8,7,6,7,7,7,33,2,5,83.5,70.7,Cloud,Low,Cloud Computing Fundamentals
+E0904,Data Analyst,7,7,5,4,4,8,10,9,29,3,6,95.8,68.7,Problem_Solving,High,Problem Solving and Algorithms
+E0905,Database Administrator,8,5,7,7,7,4,7,5,49,7,3,96.7,65.2,SQL,High,Advanced SQL and Database Management
+E0906,QA Engineer,7,7,6,7,6,6,7,10,37,7,4,90.9,64.5,Communication,Medium,Professional Communication
+E0907,Database Administrator,7,3,5,5,4,5,5,8,35,3,5,88.5,62.8,SQL,High,Advanced SQL and Database Management
+E0908,Database Administrator,6,1,5,4,7,10,7,10,47,1,3,92.7,69.9,SQL,High,Advanced SQL and Database Management
+E0909,Mobile App Developer,8,6,6,3,6,7,4,3,42,2,5,92.0,67.1,JavaScript,High,JavaScript and Web Development
+E0910,QA Engineer,6,4,7,7,8,7,7,5,34,4,5,87.7,65.3,Python,Medium,Python Programming
+E0911,Cybersecurity Analyst,6,8,2,5,7,7,5,5,44,3,4,93.0,66.3,Communication,High,Professional Communication
+E0912,UI/UX Designer,8,5,10,4,7,10,5,10,35,4,6,93.3,71.5,Problem_Solving,High,Problem Solving and Algorithms
+E0913,Software Developer,8,8,7,3,4,4,1,5,54,0,2,94.9,67.7,Cloud,High,Cloud Computing Fundamentals
+E0914,Data Scientist,8,8,3,5,4,8,5,8,46,5,7,87.1,70.3,Machine_Learning,High,Machine Learning Fundamentals
+E0915,UI/UX Designer,2,10,5,5,3,7,7,5,20,2,3,100.0,58.4,Communication,High,Professional Communication
+E0916,Data Analyst,4,7,3,7,4,6,4,8,58,2,1,86.3,65.6,Communication,High,Professional Communication
+E0917,Business Analyst,10,5,5,7,5,7,5,10,45,2,3,84.9,68.9,Communication,Medium,Professional Communication
+E0918,UI/UX Designer,7,5,6,6,8,7,3,5,36,5,5,88.3,63.3,JavaScript,High,JavaScript and Web Development
+E0919,Cybersecurity Analyst,8,5,5,10,10,7,8,2,34,2,4,91.7,68.2,Communication,Medium,Professional Communication
+E0920,ML Engineer,2,4,9,4,6,6,3,7,48,3,6,89.8,68.4,Python,High,Python Programming
+E0921,UI/UX Designer,7,7,9,4,6,7,7,4,20,3,5,94.8,62.7,Problem_Solving,High,Problem Solving and Algorithms
+E0922,QA Engineer,6,6,7,8,4,7,1,5,49,3,2,90.8,64.2,Python,Medium,Python Programming
+E0923,Cloud Engineer,10,7,7,8,7,6,7,8,54,4,1,83.0,69.2,Git,Medium,Git and Version Control
+E0924,Web Developer,5,8,7,8,10,4,8,4,35,2,4,89.5,67.7,JavaScript,High,JavaScript and Web Development
+E0925,Mobile App Developer,4,6,6,5,6,6,3,6,30,4,5,94.0,61.0,Python,High,Python Programming
+E0926,QA Engineer,4,5,5,9,3,9,4,8,51,4,4,91.0,68.2,Python,High,Python Programming
+E0927,Data Scientist,7,7,4,3,6,7,7,4,34,4,6,82.3,63.4,Problem_Solving,High,Problem Solving and Algorithms
+E0928,Data Scientist,6,7,6,7,8,8,9,4,49,2,7,90.7,77.5,Python,Medium,Python Programming
+E0929,Cloud Engineer,8,8,8,6,5,6,7,8,45,6,4,86.9,67.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E0930,Software Developer,6,5,5,6,7,8,7,8,35,6,1,89.5,58.3,Python,High,Python Programming
+E0931,ML Engineer,10,5,2,4,5,3,4,6,47,2,1,91.7,61.0,Git,High,Git and Version Control
+E0932,Network Engineer,4,8,6,5,8,9,6,9,40,4,4,92.5,68.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E0933,Web Developer,10,5,1,6,6,1,9,5,44,4,4,98.1,65.2,Git,High,Git and Version Control
+E0934,Mobile App Developer,4,9,8,7,7,4,6,5,25,1,7,87.5,67.8,Python,High,Python Programming
+E0935,QA Engineer,8,8,6,6,7,6,6,7,32,3,5,97.4,68.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E0936,Cybersecurity Analyst,5,9,4,8,5,5,4,5,46,4,8,100.0,73.0,Communication,High,Professional Communication
+E0937,Cybersecurity Analyst,4,6,6,4,4,9,7,5,31,5,3,86.3,57.5,Problem_Solving,High,Problem Solving and Algorithms
+E0938,Data Scientist,5,8,7,5,7,9,6,7,48,4,5,88.2,71.4,Python,Medium,Python Programming
+E0939,Web Developer,5,6,8,3,6,6,5,5,35,2,5,88.9,64.8,Problem_Solving,High,Problem Solving and Algorithms
+E0940,DevOps Engineer,10,8,7,1,4,7,9,6,42,3,4,91.4,68.5,Problem_Solving,High,Problem Solving and Algorithms
+E0941,Network Engineer,10,4,7,8,4,7,5,6,38,3,4,80.4,65.0,Cloud,High,Cloud Computing Fundamentals
+E0942,Network Engineer,4,8,6,6,5,9,6,2,46,2,5,96.0,70.4,Cloud,Medium,Cloud Computing Fundamentals
+E0943,Web Developer,4,3,6,8,5,5,8,7,34,3,3,96.4,62.4,Git,High,Git and Version Control
+E0944,Mobile App Developer,7,9,7,6,6,8,8,5,51,2,6,87.8,76.7,JavaScript,Medium,JavaScript and Web Development
+E0945,QA Engineer,4,4,7,7,4,7,4,6,29,2,7,90.2,65.5,Python,High,Python Programming
+E0946,Database Administrator,7,10,8,6,4,7,6,7,34,1,3,91.2,67.6,Cloud,Medium,Cloud Computing Fundamentals
+E0947,Data Scientist,1,7,6,9,5,7,4,6,27,2,7,92.6,66.1,Python,High,Python Programming
+E0948,Software Developer,9,5,6,5,8,6,10,6,43,5,2,94.5,65.6,Problem_Solving,High,Problem Solving and Algorithms
+E0949,Network Engineer,6,8,7,5,8,5,6,4,33,2,5,88.6,66.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E0950,Cloud Engineer,7,8,4,5,4,3,5,4,40,4,6,85.2,63.6,Git,High,Git and Version Control
+E0951,UI/UX Designer,8,4,5,8,7,6,7,5,43,5,6,79.9,67.2,Communication,High,Professional Communication
+E0952,DevOps Engineer,2,6,9,3,6,8,5,8,40,6,2,98.4,60.7,Python,High,Python Programming
+E0953,Web Developer,7,7,5,3,4,7,9,6,54,4,4,94.3,70.1,Problem_Solving,High,Problem Solving and Algorithms
+E0954,QA Engineer,7,7,6,7,5,5,5,10,44,1,1,88.4,66.2,Git,Medium,Git and Version Control
+E0955,Web Developer,7,5,4,4,6,7,10,7,43,2,4,88.0,68.4,Problem_Solving,High,Problem Solving and Algorithms
+E0956,Database Administrator,5,1,10,6,4,7,6,7,52,2,5,93.5,72.0,SQL,High,Advanced SQL and Database Management
+E0957,Business Analyst,6,10,5,4,7,5,7,4,38,2,8,87.7,71.8,Problem_Solving,High,Problem Solving and Algorithms
+E0958,ML Engineer,7,6,5,5,3,5,6,6,41,4,6,87.7,65.6,Machine_Learning,High,Machine Learning Fundamentals
+E0959,Mobile App Developer,4,4,4,6,3,8,8,7,49,5,5,89.9,66.6,Python,High,Python Programming
+E0960,Data Analyst,7,9,9,5,1,6,5,6,46,7,5,93.1,65.8,Problem_Solving,High,Problem Solving and Algorithms
+E0961,Cloud Engineer,9,5,3,5,7,7,7,4,34,2,6,85.4,66.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E0962,DevOps Engineer,5,7,1,6,4,8,6,6,28,7,3,93.2,54.6,Python,High,Python Programming
+E0963,Software Developer,7,6,7,5,5,8,8,4,59,6,3,90.2,68.6,Problem_Solving,High,Problem Solving and Algorithms
+E0964,ML Engineer,5,6,5,5,6,6,6,6,28,9,1,91.2,50.2,Python,High,Python Programming
+E0965,Web Developer,4,8,8,6,10,5,4,6,34,6,5,93.9,64.2,Cloud,High,Cloud Computing Fundamentals
+E0966,Software Developer,4,8,7,9,7,7,9,8,34,5,5,88.8,68.0,Python,High,Python Programming
+E0967,Database Administrator,9,6,5,8,5,4,4,6,32,1,4,86.7,64.2,Cloud,High,Cloud Computing Fundamentals
+E0968,Data Scientist,4,5,8,3,5,7,8,6,34,2,4,89.9,63.9,Problem_Solving,High,Problem Solving and Algorithms
+E0969,Software Developer,5,3,7,7,9,8,8,7,26,3,5,93.8,65.9,Python,High,Python Programming
+E0970,Network Engineer,6,8,5,7,9,8,4,4,48,2,3,95.3,70.1,Cloud,High,Cloud Computing Fundamentals
+E0971,DevOps Engineer,3,5,5,6,7,5,5,5,38,4,4,88.5,60.9,Python,High,Python Programming
+E0972,DevOps Engineer,6,10,4,8,5,4,9,6,42,2,10,90.3,78.3,Git,Medium,Git and Version Control
+E0973,Software Developer,9,4,9,5,7,8,9,6,32,4,4,100.0,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E0974,Software Developer,4,6,10,8,5,6,6,5,41,2,7,87.0,72.1,Python,High,Python Programming
+E0975,DevOps Engineer,7,5,6,6,1,7,8,5,44,5,5,95.1,66.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0976,Cybersecurity Analyst,6,6,6,6,10,7,7,7,39,5,2,93.7,64.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E0977,QA Engineer,5,3,6,6,4,8,4,4,41,4,6,88.3,64.4,Python,High,Python Programming
+E0978,Business Analyst,3,4,6,6,6,6,8,5,34,4,5,90.1,62.6,Python,High,Python Programming
+E0979,Mobile App Developer,5,8,5,6,9,9,6,5,27,3,4,91.0,63.8,JavaScript,High,JavaScript and Web Development
+E0980,ML Engineer,5,6,7,6,7,4,3,7,57,2,2,88.3,67.9,Cloud,High,Cloud Computing Fundamentals
+E0981,Mobile App Developer,4,6,5,3,3,4,6,6,37,6,5,89.2,58.4,Problem_Solving,High,Problem Solving and Algorithms
+E0982,Data Scientist,3,9,4,5,7,6,8,7,40,5,6,90.1,67.3,Python,High,Python Programming
+E0983,Web Developer,7,8,5,5,3,7,8,9,44,4,3,86.4,65.9,Problem_Solving,High,Problem Solving and Algorithms
+E0984,System Administrator,3,5,5,8,5,2,7,8,49,2,6,93.5,71.2,Git,High,Git and Version Control
+E0985,Business Analyst,7,6,7,6,4,4,3,9,28,2,6,94.0,65.6,SQL,Medium,Advanced SQL and Database Management
+E0986,Data Analyst,10,6,7,6,7,9,8,8,32,5,5,87.6,68.0,SQL,Medium,Advanced SQL and Database Management
+E0987,Cybersecurity Analyst,10,2,6,5,5,6,7,8,40,3,5,91.4,68.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E0988,Cloud Engineer,6,8,6,3,3,9,7,5,58,7,4,93.9,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E0989,Data Scientist,9,5,7,6,3,7,4,6,38,4,6,91.1,66.9,Machine_Learning,High,Machine Learning Fundamentals
+E0990,Web Developer,3,6,7,8,8,5,8,7,48,3,5,100.0,73.2,Git,Medium,Git and Version Control
+E0991,ML Engineer,6,7,5,9,5,2,5,4,39,4,4,90.8,62.4,Git,High,Git and Version Control
+E0992,Mobile App Developer,9,4,4,5,8,3,2,2,34,3,1,95.3,55.3,JavaScript,High,JavaScript and Web Development
+E0993,Network Engineer,3,7,7,7,7,7,10,6,50,6,4,97.0,69.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E0994,ML Engineer,7,7,9,6,8,5,4,6,35,4,6,85.1,67.2,Cloud,High,Cloud Computing Fundamentals
+E0995,Web Developer,7,7,6,7,8,10,8,6,52,4,6,90.1,76.7,JavaScript,Medium,JavaScript and Web Development
+E0996,Software Developer,5,4,4,7,3,3,5,5,47,2,5,82.8,64.3,Git,High,Git and Version Control
+E0997,Data Analyst,7,9,8,4,6,6,6,8,45,4,1,97.7,65.8,Problem_Solving,High,Problem Solving and Algorithms
+E0998,Network Engineer,7,4,9,3,7,4,7,3,17,5,10,86.6,62.9,Problem_Solving,High,Problem Solving and Algorithms
+E0999,Data Scientist,1,5,6,6,9,4,5,2,55,1,4,94.2,69.1,Python,High,Python Programming
+E1000,Mobile App Developer,7,4,7,5,5,7,6,3,42,4,1,92.9,59.7,JavaScript,High,JavaScript and Web Development
+E1001,Software Developer,6,6,9,4,6,10,7,8,39,4,6,99.8,72.5,Problem_Solving,High,Problem Solving and Algorithms
+E1002,Cybersecurity Analyst,2,7,5,4,5,4,4,3,42,8,3,93.3,54.4,Python,High,Python Programming
+E1003,UI/UX Designer,3,9,6,6,3,7,8,8,48,7,2,91.5,62.6,Communication,High,Professional Communication
+E1004,Network Engineer,8,5,7,4,6,10,2,5,40,2,3,93.0,65.3,Cloud,High,Cloud Computing Fundamentals
+E1005,DevOps Engineer,6,8,6,8,5,6,4,8,34,2,4,89.6,66.1,Cloud,High,Cloud Computing Fundamentals
+E1006,UI/UX Designer,8,5,7,4,8,8,8,4,34,1,4,89.6,67.5,Problem_Solving,High,Problem Solving and Algorithms
+E1007,Cloud Engineer,6,5,9,7,5,7,5,2,50,1,7,100.0,76.3,Cloud,Medium,Cloud Computing Fundamentals
+E1008,ML Engineer,7,8,5,9,4,5,6,9,35,5,1,92.0,60.2,Machine_Learning,High,Machine Learning Fundamentals
+E1009,UI/UX Designer,10,7,3,6,6,8,8,9,41,3,5,85.2,70.9,Communication,High,Professional Communication
+E1010,Cloud Engineer,4,3,10,7,6,4,7,6,25,7,8,97.5,63.5,Python,High,Python Programming
+E1011,Cloud Engineer,7,3,7,4,5,5,6,6,38,5,4,96.2,61.9,Problem_Solving,High,Problem Solving and Algorithms
+E1012,Cloud Engineer,5,5,6,9,5,7,4,4,49,6,3,79.5,61.4,Cloud,High,Cloud Computing Fundamentals
+E1013,Web Developer,9,9,1,7,7,6,5,9,41,6,1,89.9,60.8,Cloud,High,Cloud Computing Fundamentals
+E1014,DevOps Engineer,3,1,6,1,6,6,1,10,44,5,5,94.3,61.2,Cloud,High,Cloud Computing Fundamentals
+E1015,DevOps Engineer,3,4,6,4,6,10,4,3,35,4,1,91.0,55.3,Python,High,Python Programming
+E1016,Database Administrator,6,5,9,6,10,7,1,8,28,2,5,89.3,66.0,Cloud,High,Cloud Computing Fundamentals
+E1017,Web Developer,10,8,6,8,5,7,6,4,57,4,7,91.3,77.8,JavaScript,High,JavaScript and Web Development
+E1018,Software Developer,6,3,7,7,9,6,6,3,41,7,4,98.0,62.9,Python,High,Python Programming
+E1019,Network Engineer,8,6,4,9,7,6,6,3,47,4,4,87.2,67.2,Communication,High,Professional Communication
+E1020,DevOps Engineer,3,9,7,7,8,4,3,2,44,1,6,95.6,70.8,Cloud,High,Cloud Computing Fundamentals
+E1021,Database Administrator,8,6,6,6,5,7,3,2,45,2,7,90.4,70.9,Cloud,High,Cloud Computing Fundamentals
+E1022,ML Engineer,10,8,8,7,4,7,6,7,55,2,3,92.5,74.6,Machine_Learning,Medium,Machine Learning Fundamentals
+E1023,Cybersecurity Analyst,6,4,7,3,4,6,8,7,41,2,5,89.8,67.3,Problem_Solving,High,Problem Solving and Algorithms
+E1024,Data Scientist,5,4,5,4,3,9,7,6,36,6,6,94.3,63.0,Machine_Learning,High,Machine Learning Fundamentals
+E1025,UI/UX Designer,7,7,6,4,3,7,5,6,55,3,3,87.3,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1026,Database Administrator,7,7,7,6,1,3,6,7,44,1,3,95.7,66.8,Cloud,Medium,Cloud Computing Fundamentals
+E1027,ML Engineer,6,7,8,5,4,7,7,6,35,7,4,97.5,62.2,Machine_Learning,High,Machine Learning Fundamentals
+E1028,Business Analyst,4,5,6,8,6,5,2,7,35,4,3,94.8,60.2,Python,High,Python Programming
+E1029,Database Administrator,4,9,6,6,4,5,6,6,38,2,6,88.8,68.1,Cloud,Medium,Cloud Computing Fundamentals
+E1030,Cloud Engineer,5,5,6,4,9,3,7,7,35,2,4,95.1,65.1,Git,High,Git and Version Control
+E1031,DevOps Engineer,5,7,9,8,7,8,7,4,40,4,3,91.7,66.7,Python,High,Python Programming
+E1032,UI/UX Designer,4,6,4,8,7,3,6,9,38,5,2,91.6,60.0,Git,High,Git and Version Control
+E1033,Business Analyst,5,10,8,8,5,9,8,10,58,3,2,85.5,74.7,Python,Medium,Python Programming
+E1034,QA Engineer,4,7,7,7,9,5,5,6,33,4,4,95.4,64.2,Python,High,Python Programming
+E1035,Network Engineer,5,6,8,4,5,6,5,8,35,4,3,96.4,62.2,Problem_Solving,High,Problem Solving and Algorithms
+E1036,Data Analyst,9,8,6,7,3,4,5,10,34,6,4,82.4,61.4,Communication,High,Professional Communication
+E1037,Data Analyst,3,6,9,7,7,6,6,5,37,5,5,95.8,65.6,Python,High,Python Programming
+E1038,Data Scientist,5,5,5,6,5,9,8,8,37,4,4,78.8,63.5,Python,High,Python Programming
+E1039,Data Scientist,7,10,4,8,6,8,4,6,35,3,1,100.0,63.4,Machine_Learning,Medium,Machine Learning Fundamentals
+E1040,ML Engineer,9,7,5,8,7,4,10,7,42,5,3,95.2,67.7,Git,High,Git and Version Control
+E1041,Cybersecurity Analyst,5,5,4,9,5,4,4,6,32,6,3,98.9,57.4,Communication,High,Professional Communication
+E1042,QA Engineer,8,8,6,3,8,2,5,8,38,5,5,90.1,64.7,Git,High,Git and Version Control
+E1043,Software Developer,7,7,8,8,6,6,8,9,30,5,3,92.5,64.2,Git,Medium,Git and Version Control
+E1044,Web Developer,6,6,5,4,9,6,3,5,50,4,6,96.0,70.3,Cloud,High,Cloud Computing Fundamentals
+E1045,Network Engineer,9,3,6,1,5,10,6,3,29,6,3,96.3,56.4,Problem_Solving,High,Problem Solving and Algorithms
+E1046,Mobile App Developer,5,7,6,5,6,6,8,4,39,4,6,91.8,67.3,JavaScript,High,JavaScript and Web Development
+E1047,Database Administrator,3,9,6,3,6,6,4,5,53,1,2,88.1,66.3,Problem_Solving,High,Problem Solving and Algorithms
+E1048,Business Analyst,2,8,7,8,5,2,7,4,29,5,6,88.9,60.8,Python,High,Python Programming
+E1049,System Administrator,6,6,6,9,5,7,7,3,39,5,3,88.9,62.3,Python,Medium,Python Programming
+E1050,Cloud Engineer,7,4,3,7,9,8,6,8,60,1,3,78.9,73.1,Cloud,Medium,Cloud Computing Fundamentals
+E1051,QA Engineer,8,2,1,5,8,3,2,6,47,3,3,92.4,61.3,Communication,High,Professional Communication
+E1052,Software Developer,7,9,8,9,9,6,4,4,23,3,5,89.5,65.1,Cloud,High,Cloud Computing Fundamentals
+E1053,System Administrator,7,5,8,10,5,8,5,8,39,2,7,92.9,74.9,Cloud,Medium,Cloud Computing Fundamentals
+E1054,QA Engineer,7,9,7,6,7,6,5,5,26,2,8,88.1,69.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1055,Data Analyst,8,7,1,10,7,5,7,7,46,6,3,94.2,65.7,Communication,High,Professional Communication
+E1056,Cloud Engineer,7,6,7,7,3,3,5,10,34,2,6,97.5,69.0,Git,High,Git and Version Control
+E1057,ML Engineer,2,7,4,9,7,6,4,4,47,4,3,82.8,62.4,Python,High,Python Programming
+E1058,Mobile App Developer,7,10,7,4,3,8,4,7,43,7,4,83.5,62.7,Problem_Solving,High,Problem Solving and Algorithms
+E1059,Cloud Engineer,7,5,6,4,4,7,5,7,40,5,7,94.3,67.7,Problem_Solving,High,Problem Solving and Algorithms
+E1060,Data Analyst,6,9,4,7,8,6,1,6,48,2,4,92.9,69.5,Communication,High,Professional Communication
+E1061,DevOps Engineer,4,5,6,5,6,7,5,7,43,3,1,96.2,62.0,Python,High,Python Programming
+E1062,Business Analyst,6,4,3,7,5,6,5,9,53,4,1,90.6,63.4,Communication,High,Professional Communication
+E1063,Data Scientist,6,3,6,7,10,7,4,7,53,1,8,83.9,78.1,SQL,High,Advanced SQL and Database Management
+E1064,Cybersecurity Analyst,5,4,10,7,6,8,10,7,51,5,6,91.6,74.7,Python,Medium,Python Programming
+E1065,Cybersecurity Analyst,8,7,4,3,6,7,9,1,43,3,6,88.6,68.3,Problem_Solving,High,Problem Solving and Algorithms
+E1066,Business Analyst,7,6,6,8,3,9,1,3,43,4,3,98.3,63.4,Communication,Medium,Professional Communication
+E1067,Mobile App Developer,7,5,9,7,6,7,5,4,50,4,4,95.1,69.8,JavaScript,High,JavaScript and Web Development
+E1068,Web Developer,6,4,4,5,8,2,4,6,53,3,5,90.8,67.8,Git,High,Git and Version Control
+E1069,ML Engineer,10,5,8,8,6,4,5,7,46,7,7,92.6,70.9,Git,High,Git and Version Control
+E1070,Business Analyst,2,1,3,8,5,6,6,7,38,4,6,88.1,62.5,SQL,High,Advanced SQL and Database Management
+E1071,Database Administrator,7,3,7,6,4,7,3,4,52,3,3,91.9,65.6,SQL,High,Advanced SQL and Database Management
+E1072,Software Developer,3,6,7,9,4,7,6,7,40,5,7,90.7,68.9,Python,High,Python Programming
+E1073,Data Scientist,6,8,8,10,6,5,6,7,51,3,2,89.8,70.0,Python,Medium,Python Programming
+E1074,Mobile App Developer,8,5,6,8,7,6,8,5,35,6,3,91.1,62.0,JavaScript,High,JavaScript and Web Development
+E1075,Database Administrator,10,6,8,8,3,7,6,7,35,3,2,96.9,65.3,SQL,Medium,Advanced SQL and Database Management
+E1076,Data Analyst,10,9,6,7,7,6,6,6,56,7,5,87.8,72.3,Communication,Medium,Professional Communication
+E1077,Data Analyst,6,7,8,5,8,6,8,4,60,6,4,86.0,70.7,Problem_Solving,High,Problem Solving and Algorithms
+E1078,ML Engineer,4,6,5,8,9,7,3,7,60,3,7,82.3,76.3,Cloud,High,Cloud Computing Fundamentals
+E1079,Network Engineer,9,5,9,6,7,6,7,4,52,1,4,95.6,74.9,Problem_Solving,Medium,Problem Solving and Algorithms
+E1080,QA Engineer,3,5,4,8,4,5,8,4,44,4,4,91.8,63.4,Python,High,Python Programming
+E1081,QA Engineer,5,9,6,5,7,3,10,4,46,5,5,97.9,69.0,Git,High,Git and Version Control
+E1082,Business Analyst,3,7,6,8,4,8,7,4,44,6,4,92.6,64.1,Python,High,Python Programming
+E1083,Software Developer,6,8,8,8,5,5,8,6,41,3,3,87.6,66.9,Git,Medium,Git and Version Control
+E1084,Business Analyst,6,10,3,3,7,8,8,5,34,2,6,95.5,69.5,Communication,High,Professional Communication
+E1085,Data Analyst,7,7,5,8,5,7,6,5,54,3,6,100.0,75.9,Communication,Medium,Professional Communication
+E1086,Data Scientist,9,10,5,6,5,8,3,9,39,1,3,87.9,68.7,Machine_Learning,Medium,Machine Learning Fundamentals
+E1087,Software Developer,5,7,3,8,3,6,6,8,42,3,6,91.4,68.8,Python,Medium,Python Programming
+E1088,Business Analyst,6,7,7,6,10,5,7,6,48,9,5,85.5,66.0,Problem_Solving,High,Problem Solving and Algorithms
+E1089,Mobile App Developer,8,7,3,7,7,5,4,7,41,5,4,89.1,64.0,Git,High,Git and Version Control
+E1090,Cloud Engineer,7,8,5,4,7,7,4,4,33,4,1,92.1,57.4,Cloud,High,Cloud Computing Fundamentals
+E1091,Web Developer,8,5,6,2,5,5,7,5,27,2,5,93.1,62.3,Problem_Solving,High,Problem Solving and Algorithms
+E1092,System Administrator,6,6,8,9,9,4,6,7,55,4,4,90.3,72.9,Git,High,Git and Version Control
+E1093,Business Analyst,10,8,5,5,8,4,8,7,46,3,4,90.6,71.0,Communication,Medium,Professional Communication
+E1094,UI/UX Designer,6,8,2,2,6,8,8,4,31,3,4,91.6,61.3,Communication,High,Professional Communication
+E1095,System Administrator,9,9,4,8,7,5,4,5,32,8,2,94.6,57.2,Cloud,High,Cloud Computing Fundamentals
+E1096,QA Engineer,4,6,5,5,4,4,5,5,51,4,5,88.4,65.4,Python,High,Python Programming
+E1097,Database Administrator,7,4,5,5,5,9,2,7,30,5,3,97.2,58.3,Cloud,High,Cloud Computing Fundamentals
+E1098,UI/UX Designer,6,5,7,6,8,3,8,6,38,5,3,90.7,62.2,Git,High,Git and Version Control
+E1099,ML Engineer,7,7,7,4,6,10,5,7,25,9,5,98.2,59.8,Cloud,High,Cloud Computing Fundamentals
+E1100,Business Analyst,6,10,5,7,5,4,5,2,54,5,7,92.0,71.5,Communication,Medium,Professional Communication
+E1101,System Administrator,7,4,6,6,6,1,5,3,29,3,5,91.2,59.5,Git,High,Git and Version Control
+E1102,Cybersecurity Analyst,3,8,8,8,7,3,7,9,34,1,5,88.2,69.3,Python,High,Python Programming
+E1103,Business Analyst,7,10,4,4,3,6,6,5,37,7,5,92.4,61.4,Communication,High,Professional Communication
+E1104,ML Engineer,6,3,5,7,5,5,7,1,37,4,3,89.6,58.3,Machine_Learning,High,Machine Learning Fundamentals
+E1105,Cybersecurity Analyst,5,10,5,5,6,6,4,6,51,2,5,89.3,71.5,Cloud,High,Cloud Computing Fundamentals
+E1106,UI/UX Designer,5,9,8,6,2,6,6,3,46,8,7,88.9,65.9,JavaScript,High,JavaScript and Web Development
+E1107,QA Engineer,5,3,5,5,8,5,9,5,39,1,2,98.2,64.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1108,DevOps Engineer,9,3,7,8,4,6,4,6,47,5,4,96.8,66.7,Cloud,High,Cloud Computing Fundamentals
+E1109,Data Scientist,9,9,3,7,5,6,8,10,48,8,5,90.8,69.1,Machine_Learning,High,Machine Learning Fundamentals
+E1110,Data Analyst,9,3,4,8,6,4,5,4,42,3,6,95.8,68.2,SQL,High,Advanced SQL and Database Management
+E1111,Business Analyst,8,6,7,7,5,7,5,6,39,4,5,88.9,67.1,SQL,Medium,Advanced SQL and Database Management
+E1112,Data Analyst,6,8,10,8,5,4,7,8,36,3,5,89.2,69.4,Python,Medium,Python Programming
+E1113,Software Developer,10,5,7,10,8,5,6,4,49,1,6,88.4,76.7,Git,Medium,Git and Version Control
+E1114,DevOps Engineer,4,4,7,4,7,4,2,8,35,2,4,86.3,61.1,Cloud,High,Cloud Computing Fundamentals
+E1115,UI/UX Designer,5,6,7,7,6,3,9,5,38,5,4,89.4,63.1,Git,High,Git and Version Control
+E1116,Cloud Engineer,10,5,9,10,6,7,7,6,44,5,3,83.2,67.9,Cloud,Medium,Cloud Computing Fundamentals
+E1117,ML Engineer,5,8,6,6,4,8,6,6,25,4,6,93.2,63.8,Machine_Learning,High,Machine Learning Fundamentals
+E1118,UI/UX Designer,2,7,1,8,3,5,9,2,41,3,5,91.1,63.0,Communication,High,Professional Communication
+E1119,Data Analyst,5,8,10,10,3,5,4,8,42,4,6,87.9,70.4,Python,Medium,Python Programming
+E1120,Network Engineer,1,5,6,6,7,9,3,4,20,2,4,88.5,56.9,Cloud,High,Cloud Computing Fundamentals
+E1121,Mobile App Developer,4,9,9,8,7,1,6,10,50,5,5,99.7,72.7,Git,High,Git and Version Control
+E1122,QA Engineer,4,4,3,3,3,1,5,6,53,5,3,91.2,58.5,Git,High,Git and Version Control
+E1123,UI/UX Designer,3,8,7,7,7,5,4,6,52,5,8,84.3,72.5,Git,Medium,Git and Version Control
+E1124,Database Administrator,6,8,8,5,8,7,9,6,46,3,10,89.5,80.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E1125,Software Developer,10,4,8,7,7,8,5,6,42,5,3,87.3,65.7,Cloud,High,Cloud Computing Fundamentals
+E1126,Software Developer,4,6,7,5,3,5,6,4,42,9,3,88.6,55.3,Python,High,Python Programming
+E1127,Data Scientist,6,8,6,7,6,3,3,9,31,3,3,89.3,61.2,Python,Medium,Python Programming
+E1128,Cloud Engineer,4,7,10,7,8,6,8,8,51,3,7,93.5,78.9,Python,Medium,Python Programming
+E1129,Data Scientist,7,8,4,7,4,10,5,3,60,4,3,94.1,70.6,Machine_Learning,High,Machine Learning Fundamentals
+E1130,Database Administrator,6,3,2,4,5,10,5,8,48,2,7,90.4,71.9,Communication,High,Professional Communication
+E1131,Data Analyst,6,7,7,6,7,1,6,6,59,1,3,90.8,71.9,Python,Medium,Python Programming
+E1132,UI/UX Designer,9,8,4,5,1,5,8,6,33,4,5,92.2,63.5,Communication,High,Professional Communication
+E1133,Network Engineer,7,5,5,6,7,6,7,7,55,4,2,94.0,68.3,Communication,Medium,Professional Communication
+E1134,Business Analyst,4,7,6,10,3,2,5,7,32,6,4,92.9,58.9,Python,High,Python Programming
+E1135,Software Developer,5,6,5,6,7,8,4,6,32,6,4,90.6,59.8,Cloud,High,Cloud Computing Fundamentals
+E1136,Web Developer,6,9,9,9,8,5,6,5,43,2,2,93.4,69.3,JavaScript,Medium,JavaScript and Web Development
+E1137,ML Engineer,6,7,6,6,7,7,7,7,41,4,4,81.9,66.1,Python,Medium,Python Programming
+E1138,Data Scientist,4,8,5,4,6,5,9,5,33,3,6,83.7,64.7,Python,High,Python Programming
+E1139,Business Analyst,9,5,5,10,4,9,6,4,29,3,5,81.5,64.1,Communication,High,Professional Communication
+E1140,Business Analyst,7,10,6,3,6,6,7,7,43,6,4,98.0,66.8,Problem_Solving,High,Problem Solving and Algorithms
+E1141,Business Analyst,5,5,4,4,4,7,9,3,38,1,4,93.3,64.6,Communication,High,Professional Communication
+E1142,System Administrator,8,3,2,6,7,4,8,5,51,3,6,86.4,69.8,Git,High,Git and Version Control
+E1143,ML Engineer,8,4,6,5,8,5,5,8,32,4,5,95.1,64.9,Cloud,High,Cloud Computing Fundamentals
+E1144,Software Developer,7,5,8,6,9,7,9,7,39,6,5,86.5,67.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1145,Data Analyst,4,5,7,7,4,7,10,7,39,7,7,97.7,68.5,Python,High,Python Programming
+E1146,Data Scientist,2,2,5,6,8,6,9,7,45,1,5,90.0,69.7,Python,High,Python Programming
+E1147,UI/UX Designer,8,8,7,5,8,5,10,6,28,4,2,86.5,61.2,Problem_Solving,High,Problem Solving and Algorithms
+E1148,ML Engineer,7,3,2,5,8,5,6,8,33,2,7,87.5,66.9,Git,Medium,Git and Version Control
+E1149,UI/UX Designer,5,4,5,8,4,1,3,8,26,6,4,85.7,53.1,Git,High,Git and Version Control
+E1150,Data Scientist,6,7,10,7,6,5,5,5,43,5,3,88.9,64.5,Python,Medium,Python Programming
+E1151,UI/UX Designer,7,5,6,8,3,6,7,4,15,4,7,91.3,60.3,JavaScript,High,JavaScript and Web Development
+E1152,QA Engineer,6,8,5,6,8,5,5,8,52,1,5,99.3,76.0,Communication,Medium,Professional Communication
+E1153,QA Engineer,7,6,8,10,5,6,6,7,43,5,3,90.3,66.4,Git,Medium,Git and Version Control
+E1154,Cloud Engineer,6,3,7,6,7,10,7,3,50,3,2,93.7,67.2,Python,Medium,Python Programming
+E1155,Data Scientist,5,3,8,5,7,9,6,6,43,5,5,97.2,67.9,SQL,High,Advanced SQL and Database Management
+E1156,Business Analyst,3,6,8,8,7,5,6,4,41,8,2,94.9,58.5,Python,High,Python Programming
+E1157,Mobile App Developer,9,5,6,7,4,6,7,5,53,4,1,90.6,65.2,JavaScript,High,JavaScript and Web Development
+E1158,Cloud Engineer,9,8,5,7,5,4,6,5,28,4,3,93.7,60.3,Git,High,Git and Version Control
+E1159,Database Administrator,8,1,6,6,6,6,5,10,44,5,5,97.5,67.8,SQL,High,Advanced SQL and Database Management
+E1160,Cybersecurity Analyst,1,7,8,6,6,3,1,6,53,4,1,89.2,60.2,Python,High,Python Programming
+E1161,Cloud Engineer,4,9,3,5,4,7,4,8,26,3,4,96.3,60.4,Cloud,High,Cloud Computing Fundamentals
+E1162,QA Engineer,7,3,6,5,6,7,9,8,35,8,5,90.7,62.1,Problem_Solving,High,Problem Solving and Algorithms
+E1163,Data Scientist,6,8,8,3,4,9,4,7,35,1,3,90.9,65.2,Problem_Solving,High,Problem Solving and Algorithms
+E1164,Web Developer,10,4,3,5,7,5,5,10,25,1,3,100.0,63.3,Git,Medium,Git and Version Control
+E1165,System Administrator,4,3,5,4,5,5,7,3,43,5,3,95.5,58.9,Problem_Solving,High,Problem Solving and Algorithms
+E1166,DevOps Engineer,8,2,9,2,6,8,4,7,44,3,4,95.6,67.1,Problem_Solving,High,Problem Solving and Algorithms
+E1167,UI/UX Designer,7,8,7,6,5,7,2,9,26,3,3,100.0,62.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1168,System Administrator,9,4,6,7,5,10,6,5,42,3,3,91.1,66.9,Cloud,Medium,Cloud Computing Fundamentals
+E1169,Business Analyst,9,10,9,4,5,8,6,5,41,2,2,84.8,66.9,Problem_Solving,High,Problem Solving and Algorithms
+E1170,Business Analyst,6,2,4,6,5,5,5,10,43,4,4,96.5,64.6,SQL,High,Advanced SQL and Database Management
+E1171,Cybersecurity Analyst,6,7,2,9,2,4,6,7,15,3,4,87.9,55.0,Communication,High,Professional Communication
+E1172,QA Engineer,5,10,4,2,5,4,7,7,33,4,3,90.4,59.3,Problem_Solving,High,Problem Solving and Algorithms
+E1173,UI/UX Designer,5,9,6,8,7,6,6,4,40,3,3,90.3,65.7,JavaScript,High,JavaScript and Web Development
+E1174,Business Analyst,8,6,4,8,9,5,7,6,47,6,5,88.8,68.7,Communication,High,Professional Communication
+E1175,DevOps Engineer,3,6,5,5,3,6,4,6,35,3,4,96.5,60.8,Python,High,Python Programming
+E1176,Software Developer,5,7,8,5,5,4,10,5,33,2,5,98.5,67.7,Git,High,Git and Version Control
+E1177,QA Engineer,8,10,7,8,3,7,2,4,60,5,4,90.8,71.1,Communication,Medium,Professional Communication
+E1178,Data Analyst,4,8,7,7,4,8,4,8,32,1,3,92.5,64.9,Python,High,Python Programming
+E1179,DevOps Engineer,4,7,7,5,8,10,10,5,38,4,6,87.3,70.3,Python,High,Python Programming
+E1180,Web Developer,4,8,7,4,4,4,6,10,41,4,6,92.4,68.1,Git,High,Git and Version Control
+E1181,Network Engineer,4,8,5,8,5,8,4,5,37,3,6,89.8,67.4,Cloud,High,Cloud Computing Fundamentals
+E1182,Data Scientist,7,5,6,4,4,6,7,4,46,3,8,94.5,72.3,Machine_Learning,High,Machine Learning Fundamentals
+E1183,Mobile App Developer,8,5,3,5,8,6,4,6,46,3,4,93.5,67.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E1184,Data Scientist,6,5,6,4,8,3,6,6,25,4,1,92.2,53.9,Problem_Solving,High,Problem Solving and Algorithms
+E1185,Network Engineer,7,6,5,7,5,5,3,7,30,8,3,85.6,54.0,Cloud,High,Cloud Computing Fundamentals
+E1186,Web Developer,3,4,6,7,4,6,8,6,23,6,4,86.3,54.9,JavaScript,High,JavaScript and Web Development
+E1187,UI/UX Designer,3,7,6,4,2,7,5,6,43,2,2,86.0,60.7,Problem_Solving,High,Problem Solving and Algorithms
+E1188,ML Engineer,9,7,4,7,8,5,2,5,37,4,6,97.0,67.4,Cloud,High,Cloud Computing Fundamentals
+E1189,Mobile App Developer,8,6,9,5,2,2,4,8,36,6,5,93.2,61.7,Git,High,Git and Version Control
+E1190,DevOps Engineer,5,9,8,7,5,10,3,2,45,1,4,78.6,68.2,Cloud,High,Cloud Computing Fundamentals
+E1191,Data Scientist,5,5,8,7,5,7,5,5,42,4,5,91.6,66.8,Python,High,Python Programming
+E1192,Web Developer,1,7,4,5,6,4,3,8,36,3,4,98.9,61.5,Cloud,High,Cloud Computing Fundamentals
+E1193,Database Administrator,6,7,7,8,8,7,7,4,35,7,6,83.4,64.8,SQL,Medium,Advanced SQL and Database Management
+E1194,UI/UX Designer,10,7,6,9,6,5,10,2,38,3,1,93.0,64.2,JavaScript,High,JavaScript and Web Development
+E1195,Web Developer,6,5,7,6,8,4,4,7,41,3,6,91.0,68.9,Git,High,Git and Version Control
+E1196,System Administrator,2,5,5,5,7,7,3,10,37,4,5,96.3,64.5,Python,High,Python Programming
+E1197,Cybersecurity Analyst,7,8,6,1,6,6,8,6,35,2,4,92.9,65.6,Problem_Solving,High,Problem Solving and Algorithms
+E1198,System Administrator,4,4,6,1,2,5,7,9,45,8,5,85.9,59.0,Problem_Solving,High,Problem Solving and Algorithms
+E1199,Software Developer,4,4,6,8,6,4,6,7,38,5,6,86.7,64.4,Python,High,Python Programming
+E1200,System Administrator,4,3,7,8,7,8,6,3,51,5,3,91.5,65.3,Python,High,Python Programming
+E1201,Cloud Engineer,8,3,4,5,4,7,7,5,52,7,7,91.9,68.4,Problem_Solving,High,Problem Solving and Algorithms
+E1202,ML Engineer,9,1,8,9,7,7,8,5,30,4,4,90.4,64.2,Machine_Learning,Medium,Machine Learning Fundamentals
+E1203,QA Engineer,2,6,5,5,7,10,5,7,44,3,7,90.8,71.3,Python,High,Python Programming
+E1204,Data Scientist,4,6,4,6,6,4,6,6,52,4,4,92.6,66.6,Python,High,Python Programming
+E1205,Database Administrator,6,7,7,8,6,3,7,7,15,1,1,94.5,57.0,SQL,Medium,Advanced SQL and Database Management
+E1206,Web Developer,9,8,3,5,4,9,7,10,37,2,6,93.9,72.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1207,Data Scientist,5,7,8,4,8,8,2,4,53,2,5,83.0,70.7,Problem_Solving,High,Problem Solving and Algorithms
+E1208,DevOps Engineer,3,7,10,8,5,8,4,5,48,3,3,88.1,67.6,Python,High,Python Programming
+E1209,Network Engineer,4,9,5,7,10,5,6,8,50,2,4,99.6,74.2,Communication,Medium,Professional Communication
+E1210,Software Developer,9,4,4,2,4,8,9,7,46,7,6,94.7,67.1,Problem_Solving,High,Problem Solving and Algorithms
+E1211,Mobile App Developer,8,8,9,5,4,6,7,5,37,6,7,93.8,68.7,JavaScript,High,JavaScript and Web Development
+E1212,Database Administrator,10,3,10,8,3,6,6,5,38,2,6,92.7,70.9,SQL,High,Advanced SQL and Database Management
+E1213,Cloud Engineer,7,6,9,3,10,5,5,4,43,4,3,86.7,64.3,Problem_Solving,High,Problem Solving and Algorithms
+E1214,System Administrator,5,5,8,6,7,6,6,9,33,6,3,83.6,59.8,Python,High,Python Programming
+E1215,Cloud Engineer,6,5,7,3,10,7,4,5,32,4,3,92.6,60.6,Problem_Solving,High,Problem Solving and Algorithms
+E1216,Data Scientist,5,7,5,6,4,6,7,5,57,1,3,92.4,71.0,Machine_Learning,High,Machine Learning Fundamentals
+E1217,DevOps Engineer,4,8,5,5,6,6,6,8,40,4,6,91.7,68.1,Python,High,Python Programming
+E1218,Software Developer,5,6,7,7,7,6,7,6,44,5,3,96.7,66.0,Python,High,Python Programming
+E1219,QA Engineer,7,6,5,9,9,4,8,6,35,6,5,86.9,64.8,Git,High,Git and Version Control
+E1220,Web Developer,8,3,5,8,6,4,5,5,41,6,6,95.3,65.2,Git,High,Git and Version Control
+E1221,Database Administrator,4,6,6,8,7,5,7,6,27,5,4,90.9,60.1,SQL,Medium,Advanced SQL and Database Management
+E1222,Web Developer,6,5,4,7,5,5,5,5,48,2,2,82.3,62.7,JavaScript,High,JavaScript and Web Development
+E1223,DevOps Engineer,6,8,10,2,4,5,6,7,36,9,1,91.2,54.2,Problem_Solving,High,Problem Solving and Algorithms
+E1224,QA Engineer,10,6,6,4,4,8,7,8,39,3,7,85.4,71.5,Problem_Solving,High,Problem Solving and Algorithms
+E1225,QA Engineer,4,9,10,3,4,8,7,8,36,2,8,81.4,72.4,Problem_Solving,High,Problem Solving and Algorithms
+E1226,Cloud Engineer,3,6,1,6,4,4,6,5,45,2,8,94.1,69.4,Python,High,Python Programming
+E1227,System Administrator,5,7,6,7,8,4,5,8,46,3,5,96.8,71.2,Git,High,Git and Version Control
+E1228,Business Analyst,8,3,4,6,8,4,8,4,35,5,3,94.1,60.0,SQL,High,Advanced SQL and Database Management
+E1229,Mobile App Developer,5,8,4,7,6,6,5,5,32,3,5,89.8,63.8,JavaScript,High,JavaScript and Web Development
+E1230,Business Analyst,5,5,6,3,4,3,5,4,60,1,6,85.5,71.1,Problem_Solving,High,Problem Solving and Algorithms
+E1231,Cloud Engineer,7,4,8,5,10,4,4,5,55,6,1,87.0,62.4,Cloud,High,Cloud Computing Fundamentals
+E1232,Data Scientist,5,6,5,4,6,10,4,6,53,6,7,89.3,70.7,Problem_Solving,High,Problem Solving and Algorithms
+E1233,QA Engineer,6,6,2,9,4,4,5,6,55,7,5,85.0,65.0,Communication,High,Professional Communication
+E1234,QA Engineer,7,7,8,7,6,5,9,9,40,5,1,87.4,63.3,Git,High,Git and Version Control
+E1235,Database Administrator,9,4,4,7,3,4,3,8,32,3,3,90.3,59.1,Cloud,High,Cloud Computing Fundamentals
+E1236,Cybersecurity Analyst,8,7,8,8,6,5,8,1,53,3,2,96.8,69.5,Problem_Solving,Low,Problem Solving and Algorithms
+E1237,Web Developer,7,5,4,5,3,3,7,8,49,5,1,89.8,59.7,Git,High,Git and Version Control
+E1238,Database Administrator,4,5,5,5,5,5,7,6,37,7,3,86.2,56.1,SQL,High,Advanced SQL and Database Management
+E1239,UI/UX Designer,6,5,6,6,8,9,5,6,35,4,5,87.4,65.6,Communication,Medium,Professional Communication
+E1240,Data Scientist,6,8,6,5,6,6,8,1,29,1,5,92.7,65.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1241,Network Engineer,9,5,6,9,6,7,7,3,37,5,5,97.6,67.2,Communication,Medium,Professional Communication
+E1242,Cybersecurity Analyst,7,8,3,4,4,7,6,8,38,1,5,98.4,69.5,Communication,High,Professional Communication
+E1243,ML Engineer,7,4,5,6,7,6,7,6,44,2,4,98.0,69.4,Git,Medium,Git and Version Control
+E1244,Network Engineer,7,8,6,5,7,8,6,9,48,2,7,90.8,77.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1245,Software Developer,6,5,7,10,1,7,10,5,43,6,6,91.5,68.4,Python,Medium,Python Programming
+E1246,Web Developer,6,7,7,5,5,8,7,4,38,5,5,93.4,65.6,JavaScript,High,JavaScript and Web Development
+E1247,Cloud Engineer,10,10,7,7,7,5,10,9,44,6,4,97.1,72.7,Git,Medium,Git and Version Control
+E1248,QA Engineer,8,6,2,7,5,4,7,6,41,3,5,90.6,66.4,Communication,High,Professional Communication
+E1249,UI/UX Designer,10,10,5,9,7,9,6,7,54,2,7,81.6,81.3,Communication,Medium,Professional Communication
+E1250,DevOps Engineer,7,6,8,6,9,8,5,5,29,1,5,94.3,68.9,Cloud,Medium,Cloud Computing Fundamentals
+E1251,UI/UX Designer,5,5,5,6,10,9,6,5,26,4,3,91.6,60.2,Communication,High,Professional Communication
+E1252,Cloud Engineer,10,6,5,8,3,2,6,6,34,1,1,94.0,61.1,Git,High,Git and Version Control
+E1253,QA Engineer,9,4,1,5,4,3,9,3,47,5,9,91.9,69.6,Communication,High,Professional Communication
+E1254,Database Administrator,5,8,3,6,6,6,6,7,49,5,3,87.4,64.5,Communication,High,Professional Communication
+E1255,ML Engineer,4,8,8,10,7,7,5,7,38,2,5,96.8,72.2,Python,High,Python Programming
+E1256,ML Engineer,7,7,2,5,8,7,8,6,47,3,7,86.0,72.9,Python,Low,Python Programming
+E1257,Network Engineer,7,8,5,7,6,4,7,5,28,6,3,94.3,58.4,Git,High,Git and Version Control
+E1258,DevOps Engineer,6,6,5,5,7,3,6,4,40,8,9,89.0,65.6,Git,High,Git and Version Control
+E1259,Software Developer,5,5,5,9,8,5,4,5,53,2,1,95.3,66.6,Cloud,High,Cloud Computing Fundamentals
+E1260,DevOps Engineer,9,8,7,4,7,7,3,9,38,3,9,100.0,76.8,Cloud,High,Cloud Computing Fundamentals
+E1261,Database Administrator,4,4,8,5,5,7,6,7,39,5,4,92.6,63.0,SQL,High,Advanced SQL and Database Management
+E1262,Data Analyst,7,10,6,7,5,7,6,3,52,3,5,91.7,72.9,Communication,Medium,Professional Communication
+E1263,Business Analyst,6,7,8,6,10,5,10,4,46,4,3,88.8,68.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E1264,UI/UX Designer,9,6,7,4,8,7,5,3,39,8,1,82.6,55.3,JavaScript,High,JavaScript and Web Development
+E1265,Database Administrator,5,3,10,4,5,7,6,5,40,4,3,97.1,63.1,SQL,High,Advanced SQL and Database Management
+E1266,DevOps Engineer,6,2,5,7,7,4,6,5,43,2,1,88.6,60.5,Git,High,Git and Version Control
+E1267,Database Administrator,8,1,7,6,3,8,10,7,51,1,8,86.8,77.9,SQL,High,Advanced SQL and Database Management
+E1268,DevOps Engineer,2,6,10,6,8,6,8,7,45,5,5,87.9,68.9,Python,High,Python Programming
+E1269,System Administrator,8,6,5,4,3,8,7,8,44,2,3,93.0,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1270,Database Administrator,4,7,4,8,5,6,10,8,45,5,5,98.0,70.0,Communication,High,Professional Communication
+E1271,QA Engineer,7,1,3,7,5,1,8,7,34,4,7,96.8,64.4,Git,High,Git and Version Control
+E1272,Data Analyst,6,9,8,7,6,4,10,8,44,9,6,94.4,69.2,Python,Medium,Python Programming
+E1273,Business Analyst,6,4,5,3,6,6,6,9,41,4,4,95.3,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E1274,Web Developer,7,9,5,5,6,9,6,2,58,3,4,98.4,73.5,JavaScript,High,JavaScript and Web Development
+E1275,Data Analyst,5,6,7,9,6,7,4,3,46,3,3,90.3,65.9,Python,High,Python Programming
+E1276,Mobile App Developer,6,8,7,8,1,8,4,5,54,5,4,92.9,68.5,JavaScript,High,JavaScript and Web Development
+E1277,Network Engineer,9,9,4,7,5,3,9,5,32,4,4,95.7,64.3,Git,High,Git and Version Control
+E1278,System Administrator,6,7,4,8,8,5,10,4,29,3,9,84.0,70.5,Git,Medium,Git and Version Control
+E1279,UI/UX Designer,3,7,1,5,4,5,2,7,30,3,7,91.2,61.1,Communication,High,Professional Communication
+E1280,Software Developer,5,4,5,5,6,3,4,6,29,4,5,98.3,59.5,Git,High,Git and Version Control
+E1281,Database Administrator,10,8,4,4,10,6,6,4,56,4,6,89.4,74.8,Problem_Solving,High,Problem Solving and Algorithms
+E1282,QA Engineer,6,10,6,5,5,5,4,6,40,2,4,97.4,67.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1283,Cybersecurity Analyst,9,7,4,7,4,7,9,2,32,3,5,90.6,65.2,Communication,High,Professional Communication
+E1284,UI/UX Designer,3,6,5,6,7,4,6,5,52,2,2,86.1,64.6,Git,High,Git and Version Control
+E1285,Database Administrator,2,7,10,6,7,3,4,8,28,4,3,93.4,59.4,Cloud,High,Cloud Computing Fundamentals
+E1286,Mobile App Developer,6,4,2,5,8,9,5,5,54,6,5,96.6,68.2,JavaScript,High,JavaScript and Web Development
+E1287,Database Administrator,6,5,1,8,3,7,6,10,50,7,3,90.3,62.8,Communication,High,Professional Communication
+E1288,ML Engineer,5,3,7,6,3,6,6,6,49,3,2,86.0,62.6,Machine_Learning,High,Machine Learning Fundamentals
+E1289,ML Engineer,4,6,6,8,7,6,6,6,54,2,3,87.4,70.0,Python,High,Python Programming
+E1290,System Administrator,8,8,9,3,7,10,5,7,60,0,4,88.0,79.1,Problem_Solving,High,Problem Solving and Algorithms
+E1291,Cloud Engineer,4,8,6,9,3,5,5,7,38,4,8,86.3,69.2,Python,High,Python Programming
+E1292,QA Engineer,3,5,8,9,3,8,8,9,45,7,2,89.9,62.7,Python,High,Python Programming
+E1293,Web Developer,5,7,8,7,6,7,7,7,41,3,6,86.4,71.3,JavaScript,Low,JavaScript and Web Development
+E1294,Web Developer,6,6,2,3,4,6,8,3,35,4,6,90.8,61.9,JavaScript,High,JavaScript and Web Development
+E1295,ML Engineer,5,8,8,9,5,4,8,6,54,2,2,100.0,72.2,Git,High,Git and Version Control
+E1296,Cybersecurity Analyst,5,4,8,6,7,9,4,4,39,5,2,86.8,59.6,Cloud,High,Cloud Computing Fundamentals
+E1297,UI/UX Designer,6,7,6,6,5,4,8,5,47,5,3,85.7,63.6,Git,High,Git and Version Control
+E1298,Network Engineer,6,6,2,6,6,6,3,7,47,2,4,86.0,65.9,Communication,High,Professional Communication
+E1299,QA Engineer,9,4,3,9,5,6,7,4,34,9,7,98.2,63.1,Communication,High,Professional Communication
+E1300,Business Analyst,6,9,5,7,7,3,8,7,47,5,3,90.0,66.4,Communication,High,Professional Communication
+E1301,QA Engineer,8,4,6,6,8,7,6,5,25,3,5,84.8,62.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1302,Business Analyst,7,5,7,7,5,7,8,4,35,6,5,88.0,63.2,SQL,High,Advanced SQL and Database Management
+E1303,Mobile App Developer,5,3,7,9,5,4,5,7,53,5,2,95.8,64.7,Git,High,Git and Version Control
+E1304,ML Engineer,7,4,5,7,7,5,3,8,48,4,4,87.0,66.2,Cloud,High,Cloud Computing Fundamentals
+E1305,DevOps Engineer,9,7,6,5,1,5,7,8,47,5,5,85.7,67.0,Git,High,Git and Version Control
+E1306,Data Scientist,7,9,4,4,6,4,5,8,48,4,2,88.0,63.8,Problem_Solving,High,Problem Solving and Algorithms
+E1307,DevOps Engineer,8,7,9,7,9,3,7,7,33,2,6,93.1,71.9,Git,High,Git and Version Control
+E1308,QA Engineer,3,3,4,8,4,7,9,6,34,7,4,98.0,59.3,Python,High,Python Programming
+E1309,Database Administrator,10,4,6,5,5,8,3,7,48,5,4,97.1,67.6,Cloud,High,Cloud Computing Fundamentals
+E1310,QA Engineer,3,9,7,6,8,4,5,5,29,7,6,91.5,61.0,Python,High,Python Programming
+E1311,Cybersecurity Analyst,7,8,5,4,9,5,9,7,37,5,5,88.9,66.8,Problem_Solving,High,Problem Solving and Algorithms
+E1312,Business Analyst,8,5,3,4,8,7,4,7,32,4,3,82.0,58.6,Communication,High,Professional Communication
+E1313,Network Engineer,10,7,8,5,8,9,7,6,47,2,1,81.5,68.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1314,Data Analyst,4,4,7,3,9,6,9,5,36,3,2,93.8,61.6,Problem_Solving,High,Problem Solving and Algorithms
+E1315,Data Analyst,7,7,3,8,6,5,3,3,41,4,2,86.3,59.0,Communication,High,Professional Communication
+E1316,Business Analyst,4,5,9,8,4,9,7,6,37,3,1,86.7,61.6,Python,High,Python Programming
+E1317,Mobile App Developer,6,6,8,5,5,5,6,7,44,4,4,95.5,67.0,Git,High,Git and Version Control
+E1318,QA Engineer,2,8,6,7,8,8,6,4,40,2,5,86.2,68.2,Python,High,Python Programming
+E1319,Business Analyst,7,6,4,7,10,3,8,4,47,2,3,88.8,67.9,Communication,High,Professional Communication
+E1320,DevOps Engineer,8,10,7,5,9,6,4,7,40,4,6,89.4,71.2,Cloud,High,Cloud Computing Fundamentals
+E1321,Mobile App Developer,10,4,8,6,6,8,9,6,49,3,5,87.6,73.9,JavaScript,Medium,JavaScript and Web Development
+E1322,System Administrator,5,4,1,6,7,6,3,9,40,5,6,88.7,63.6,Cloud,High,Cloud Computing Fundamentals
+E1323,UI/UX Designer,6,7,5,5,4,4,10,4,50,4,4,92.8,67.3,JavaScript,High,JavaScript and Web Development
+E1324,UI/UX Designer,10,8,9,7,10,6,6,8,41,4,6,95.0,75.9,Git,Medium,Git and Version Control
+E1325,Mobile App Developer,4,6,4,5,7,5,10,6,47,3,1,96.2,64.2,Python,High,Python Programming
+E1326,Business Analyst,7,8,8,5,6,4,8,4,34,6,6,91.9,65.0,Problem_Solving,High,Problem Solving and Algorithms
+E1327,QA Engineer,5,8,3,4,6,6,7,4,39,4,7,89.0,66.7,Communication,High,Professional Communication
+E1328,Database Administrator,7,7,6,8,5,10,6,8,33,3,3,84.6,65.1,Cloud,Medium,Cloud Computing Fundamentals
+E1329,Mobile App Developer,8,6,7,7,4,4,5,8,35,5,5,94.2,64.7,Git,High,Git and Version Control
+E1330,UI/UX Designer,10,6,6,7,4,6,6,8,40,5,3,87.2,64.1,Communication,Medium,Professional Communication
+E1331,Mobile App Developer,10,4,5,9,9,1,8,6,40,0,7,87.9,74.8,Git,High,Git and Version Control
+E1332,Data Scientist,5,6,8,6,6,7,7,4,41,4,7,88.2,69.8,Python,Medium,Python Programming
+E1333,Web Developer,9,6,8,5,4,3,4,7,46,3,6,93.4,70.5,Git,High,Git and Version Control
+E1334,Web Developer,4,6,6,6,3,6,4,6,42,3,4,96.8,64.5,Cloud,High,Cloud Computing Fundamentals
+E1335,Mobile App Developer,9,7,3,6,7,10,5,4,44,6,4,93.6,66.0,JavaScript,High,JavaScript and Web Development
+E1336,Data Scientist,9,3,7,7,6,9,3,5,42,5,6,91.6,68.2,SQL,High,Advanced SQL and Database Management
+E1337,Web Developer,5,8,8,3,6,6,5,9,31,6,4,88.9,60.5,Problem_Solving,High,Problem Solving and Algorithms
+E1338,Cloud Engineer,8,7,6,8,8,6,3,4,26,1,4,87.7,63.7,Cloud,High,Cloud Computing Fundamentals
+E1339,Network Engineer,4,7,7,6,7,5,6,8,50,3,8,89.3,75.9,Git,Medium,Git and Version Control
+E1340,Data Scientist,7,4,6,9,6,4,3,4,38,5,5,82.8,61.4,SQL,High,Advanced SQL and Database Management
+E1341,Web Developer,8,5,7,8,2,5,2,7,46,1,3,80.8,65.2,Cloud,High,Cloud Computing Fundamentals
+E1342,Software Developer,9,7,6,9,5,6,7,7,47,1,6,93.6,77.2,Git,Low,Git and Version Control
+E1343,Data Analyst,10,7,5,4,3,8,4,5,56,4,1,100.0,66.3,Problem_Solving,High,Problem Solving and Algorithms
+E1344,Web Developer,8,7,3,8,7,6,7,5,43,1,2,89.7,67.1,JavaScript,Medium,JavaScript and Web Development
+E1345,DevOps Engineer,5,5,7,3,6,8,6,6,39,2,5,93.1,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1346,UI/UX Designer,1,6,5,8,4,5,7,6,38,2,4,92.7,63.9,Communication,High,Professional Communication
+E1347,Network Engineer,8,9,5,3,6,7,7,5,40,2,3,97.7,67.4,Problem_Solving,High,Problem Solving and Algorithms
+E1348,Software Developer,7,7,4,9,5,4,7,9,45,3,3,95.7,68.6,Git,High,Git and Version Control
+E1349,Business Analyst,7,7,8,8,8,8,4,2,34,3,4,93.7,66.1,SQL,Medium,Advanced SQL and Database Management
+E1350,Database Administrator,8,8,2,6,7,4,4,5,40,6,8,94.9,67.8,Communication,High,Professional Communication
+E1351,Software Developer,8,9,8,6,5,7,5,6,38,3,5,88.5,69.1,Cloud,Medium,Cloud Computing Fundamentals
+E1352,Mobile App Developer,6,10,5,4,9,9,4,8,25,6,6,97.1,65.0,Problem_Solving,High,Problem Solving and Algorithms
+E1353,Software Developer,6,4,9,5,5,1,3,5,39,5,6,93.7,62.7,Git,High,Git and Version Control
+E1354,QA Engineer,10,4,3,8,4,5,6,7,33,6,5,82.8,60.5,Communication,High,Professional Communication
+E1355,Cybersecurity Analyst,8,5,8,4,5,7,2,5,48,4,4,78.3,64.0,Cloud,High,Cloud Computing Fundamentals
+E1356,ML Engineer,7,3,3,5,5,5,5,9,40,4,7,98.4,68.0,Machine_Learning,High,Machine Learning Fundamentals
+E1357,Cloud Engineer,5,9,7,8,6,4,7,9,49,6,6,86.4,71.4,Git,High,Git and Version Control
+E1358,Mobile App Developer,7,3,6,5,3,7,7,7,35,3,2,89.6,59.8,Problem_Solving,High,Problem Solving and Algorithms
+E1359,Cybersecurity Analyst,5,8,8,8,5,4,10,6,27,7,10,96.1,70.0,Python,High,Python Programming
+E1360,DevOps Engineer,10,9,7,1,7,2,9,4,31,2,2,88.9,61.1,Problem_Solving,High,Problem Solving and Algorithms
+E1361,Cloud Engineer,1,5,5,5,8,7,10,7,46,5,5,89.8,67.3,Python,High,Python Programming
+E1362,ML Engineer,6,10,7,9,4,6,6,6,58,3,6,90.7,77.6,Machine_Learning,Medium,Machine Learning Fundamentals
+E1363,Network Engineer,5,3,7,8,8,5,4,7,47,5,5,83.2,66.2,Cloud,High,Cloud Computing Fundamentals
+E1364,System Administrator,7,6,8,8,6,8,6,3,41,5,7,85.0,69.7,Cloud,Medium,Cloud Computing Fundamentals
+E1365,Software Developer,5,4,6,6,3,7,4,7,49,3,7,96.5,71.7,Cloud,High,Cloud Computing Fundamentals
+E1366,Web Developer,9,9,4,8,6,4,4,10,60,7,5,96.5,73.6,Git,High,Git and Version Control
+E1367,Business Analyst,6,6,5,9,4,9,7,7,39,8,2,92.3,60.0,Communication,High,Professional Communication
+E1368,QA Engineer,7,10,10,8,2,4,1,6,56,6,8,87.9,73.9,Git,High,Git and Version Control
+E1369,Cybersecurity Analyst,6,3,8,6,7,6,7,6,48,2,6,95.5,73.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1370,Network Engineer,3,8,5,4,9,8,7,4,49,4,4,88.4,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1371,Network Engineer,9,8,6,2,10,6,5,5,45,4,5,92.6,69.7,Problem_Solving,High,Problem Solving and Algorithms
+E1372,Cybersecurity Analyst,7,2,3,7,5,10,9,3,51,3,4,88.3,68.4,Communication,High,Professional Communication
+E1373,Cybersecurity Analyst,5,6,5,9,6,4,8,3,53,5,6,90.6,70.4,Python,Medium,Python Programming
+E1374,Database Administrator,5,7,6,9,7,10,10,7,45,6,6,89.0,73.0,Communication,Medium,Professional Communication
+E1375,QA Engineer,5,5,6,9,10,5,7,6,33,8,9,90.9,68.3,Python,High,Python Programming
+E1376,Data Scientist,5,8,9,2,7,8,9,8,60,4,9,95.4,83.3,Problem_Solving,High,Problem Solving and Algorithms
+E1377,DevOps Engineer,8,2,3,8,7,6,4,7,52,6,9,85.9,72.4,Cloud,High,Cloud Computing Fundamentals
+E1378,Cybersecurity Analyst,6,5,6,5,2,10,8,4,32,5,5,91.2,62.0,Problem_Solving,High,Problem Solving and Algorithms
+E1379,ML Engineer,5,6,8,10,7,5,6,6,40,4,4,98.7,68.3,Python,Medium,Python Programming
+E1380,Software Developer,3,7,7,9,4,9,4,7,51,2,8,90.7,77.5,Python,High,Python Programming
+E1381,Data Analyst,7,7,5,6,8,7,4,5,52,3,5,97.3,72.9,Communication,Medium,Professional Communication
+E1382,DevOps Engineer,9,5,4,6,8,2,6,6,47,6,8,88.3,70.0,Git,High,Git and Version Control
+E1383,Data Analyst,8,2,4,3,6,6,10,8,54,5,5,86.3,69.0,SQL,High,Advanced SQL and Database Management
+E1384,Web Developer,4,6,2,5,9,4,3,4,53,4,4,98.9,65.7,Cloud,High,Cloud Computing Fundamentals
+E1385,Data Analyst,7,5,5,5,5,6,3,7,48,6,3,82.5,60.7,SQL,High,Advanced SQL and Database Management
+E1386,Data Analyst,4,8,10,6,2,8,6,4,48,8,6,97.1,67.6,Python,High,Python Programming
+E1387,Web Developer,6,4,6,8,4,4,9,9,42,5,6,87.3,68.0,Git,High,Git and Version Control
+E1388,ML Engineer,5,5,4,10,5,6,7,9,37,2,7,92.6,72.0,Python,Medium,Python Programming
+E1389,Business Analyst,5,4,7,3,7,8,2,5,41,2,4,94.8,64.8,Problem_Solving,High,Problem Solving and Algorithms
+E1390,Business Analyst,5,4,1,4,1,4,9,2,46,6,9,90.5,64.5,Communication,High,Professional Communication
+E1391,Data Scientist,10,8,5,5,6,8,6,4,48,2,6,98.4,75.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1392,Mobile App Developer,7,6,9,6,6,7,5,8,59,14,4,86.3,63.2,Problem_Solving,High,Problem Solving and Algorithms
+E1393,Data Analyst,3,6,7,7,5,5,8,3,42,2,7,84.4,69.4,Python,High,Python Programming
+E1394,System Administrator,7,8,2,6,4,10,2,7,43,4,5,85.8,65.8,Cloud,High,Cloud Computing Fundamentals
+E1395,System Administrator,5,6,8,4,5,7,5,9,52,3,7,88.5,74.5,Problem_Solving,High,Problem Solving and Algorithms
+E1396,DevOps Engineer,3,6,7,7,6,5,6,5,43,3,4,95.2,66.3,Python,High,Python Programming
+E1397,Business Analyst,8,4,6,8,5,5,3,9,46,2,3,85.7,66.7,SQL,High,Advanced SQL and Database Management
+E1398,Data Scientist,8,7,6,6,4,5,6,6,38,5,9,91.0,70.8,Machine_Learning,High,Machine Learning Fundamentals
+E1399,Data Scientist,7,7,6,2,4,6,6,7,48,5,5,85.5,66.0,Problem_Solving,High,Problem Solving and Algorithms
+E1400,QA Engineer,9,9,5,6,6,2,8,4,39,4,3,96.2,64.4,Git,High,Git and Version Control
+E1401,Data Analyst,6,7,6,8,10,1,8,3,43,5,5,89.3,66.7,Python,Medium,Python Programming
+E1402,System Administrator,2,8,4,8,8,7,4,6,47,7,5,94.0,65.8,Python,High,Python Programming
+E1403,System Administrator,2,6,6,4,8,9,5,6,36,5,2,86.2,58.1,Python,High,Python Programming
+E1404,Cloud Engineer,4,10,7,5,7,8,8,4,55,1,5,99.8,78.0,Python,Medium,Python Programming
+E1405,UI/UX Designer,4,8,8,6,7,7,7,6,34,2,7,95.4,72.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E1406,Software Developer,7,6,5,4,10,5,3,6,45,1,4,93.1,69.1,Cloud,High,Cloud Computing Fundamentals
+E1407,Mobile App Developer,6,8,7,8,5,3,7,7,42,7,6,94.6,67.5,Git,High,Git and Version Control
+E1408,DevOps Engineer,7,7,2,4,6,8,9,6,43,3,4,88.7,67.1,Problem_Solving,High,Problem Solving and Algorithms
+E1409,Cybersecurity Analyst,6,6,7,9,7,5,6,7,36,5,5,98.3,67.4,Python,Medium,Python Programming
+E1410,Database Administrator,6,8,9,6,6,9,8,8,38,3,3,99.2,70.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E1411,Cybersecurity Analyst,2,6,5,7,6,6,6,5,29,2,6,100.0,65.5,Python,High,Python Programming
+E1412,Business Analyst,7,7,4,2,8,4,5,5,33,1,6,91.7,66.1,Problem_Solving,High,Problem Solving and Algorithms
+E1413,Cybersecurity Analyst,4,6,9,6,3,3,7,6,41,3,3,95.6,63.8,Python,High,Python Programming
+E1414,ML Engineer,6,9,7,1,8,5,6,5,57,4,3,94.0,69.2,Git,Medium,Git and Version Control
+E1415,DevOps Engineer,8,2,10,7,4,8,5,7,43,2,8,93.8,75.7,Cloud,Medium,Cloud Computing Fundamentals
+E1416,Network Engineer,3,5,3,5,6,7,6,6,51,3,5,78.9,66.3,Communication,High,Professional Communication
+E1417,Web Developer,7,8,8,3,7,9,6,7,49,4,2,99.5,69.3,Problem_Solving,High,Problem Solving and Algorithms
+E1418,Network Engineer,7,8,6,7,7,5,2,4,54,4,3,93.2,67.6,Cloud,High,Cloud Computing Fundamentals
+E1419,Cloud Engineer,8,5,4,6,8,6,5,4,26,4,4,89.7,59.2,Cloud,High,Cloud Computing Fundamentals
+E1420,ML Engineer,3,5,3,6,5,6,9,6,35,2,2,88.5,59.8,Python,High,Python Programming
+E1421,Web Developer,4,4,10,4,6,6,6,4,46,6,1,84.3,57.7,JavaScript,High,JavaScript and Web Development
+E1422,Cybersecurity Analyst,9,5,5,8,6,5,6,4,51,5,3,89.1,65.9,Communication,High,Professional Communication
+E1423,Software Developer,4,4,7,4,4,7,4,8,49,9,3,98.8,60.0,Python,High,Python Programming
+E1424,Cloud Engineer,4,6,4,3,9,8,5,6,39,1,2,88.3,62.9,Problem_Solving,High,Problem Solving and Algorithms
+E1425,Data Scientist,4,4,7,5,6,7,9,6,37,7,4,83.9,59.9,Python,High,Python Programming
+E1426,Cybersecurity Analyst,5,6,6,6,9,4,10,4,36,4,5,88.0,65.6,Python,High,Python Programming
+E1427,DevOps Engineer,4,7,6,7,10,7,5,10,30,4,4,87.5,64.6,Python,High,Python Programming
+E1428,Data Analyst,6,7,5,7,7,8,7,5,44,3,2,85.1,65.2,Communication,High,Professional Communication
+E1429,Database Administrator,5,8,7,5,7,5,7,5,46,3,7,89.0,72.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1430,Data Scientist,3,8,7,5,8,6,5,8,41,2,7,85.4,71.9,Python,High,Python Programming
+E1431,System Administrator,4,5,3,5,8,4,9,8,46,2,7,78.3,70.7,Git,High,Git and Version Control
+E1432,Business Analyst,5,7,7,4,10,5,1,1,44,6,6,84.7,62.9,Problem_Solving,High,Problem Solving and Algorithms
+E1433,Data Scientist,9,5,5,3,5,4,8,7,32,7,3,98.7,58.1,Problem_Solving,High,Problem Solving and Algorithms
+E1434,Data Analyst,7,7,9,8,8,5,5,8,46,4,4,92.8,71.2,SQL,Medium,Advanced SQL and Database Management
+E1435,Cloud Engineer,9,10,7,3,7,7,8,7,58,1,5,91.5,79.9,Problem_Solving,High,Problem Solving and Algorithms
+E1436,QA Engineer,7,6,2,6,6,10,10,7,35,4,2,100.0,64.3,Communication,High,Professional Communication
+E1437,Software Developer,6,7,7,9,10,4,1,5,33,10,6,86.8,59.5,Cloud,High,Cloud Computing Fundamentals
+E1438,System Administrator,3,9,7,9,6,7,2,5,30,4,5,88.6,62.8,Cloud,High,Cloud Computing Fundamentals
+E1439,Database Administrator,4,5,5,5,8,1,6,7,48,4,3,92.8,63.4,SQL,High,Advanced SQL and Database Management
+E1440,Web Developer,5,5,2,5,8,8,6,5,48,6,3,98.8,63.6,JavaScript,High,JavaScript and Web Development
+E1441,Business Analyst,5,8,6,6,6,7,6,6,26,5,5,94.1,62.2,Python,High,Python Programming
+E1442,Software Developer,5,4,8,6,4,7,5,10,47,7,3,89.7,63.1,Python,High,Python Programming
+E1443,Database Administrator,8,10,10,9,6,4,4,6,58,1,3,91.9,76.6,Cloud,Medium,Cloud Computing Fundamentals
+E1444,Database Administrator,8,6,4,9,5,7,4,2,29,1,4,95.5,63.7,Cloud,High,Cloud Computing Fundamentals
+E1445,Data Scientist,10,7,5,4,2,5,3,6,38,4,5,92.3,63.4,Machine_Learning,High,Machine Learning Fundamentals
+E1446,Web Developer,6,3,7,6,5,3,5,5,44,2,1,89.0,60.0,Git,High,Git and Version Control
+E1447,ML Engineer,8,7,7,7,6,8,4,9,40,1,5,89.4,72.7,Cloud,Medium,Cloud Computing Fundamentals
+E1448,Database Administrator,7,4,5,7,4,5,7,8,40,3,6,97.6,69.5,SQL,High,Advanced SQL and Database Management
+E1449,UI/UX Designer,7,4,8,5,7,7,4,5,46,5,4,89.4,65.3,Problem_Solving,High,Problem Solving and Algorithms
+E1450,Software Developer,3,8,9,6,7,10,3,3,49,4,5,89.0,69.6,Python,High,Python Programming
+E1451,DevOps Engineer,8,5,7,5,8,5,6,5,47,3,9,89.5,76.0,Git,Medium,Git and Version Control
+E1452,ML Engineer,5,5,7,4,6,9,1,6,24,5,7,93.0,61.3,Cloud,High,Cloud Computing Fundamentals
+E1453,Data Scientist,4,7,5,7,7,10,7,4,28,2,4,91.6,64.4,Python,High,Python Programming
+E1454,Network Engineer,7,7,5,10,7,6,7,9,54,7,4,94.4,71.5,Communication,High,Professional Communication
+E1455,System Administrator,8,7,6,5,2,9,5,9,43,5,9,86.6,73.1,Cloud,Medium,Cloud Computing Fundamentals
+E1456,Software Developer,5,8,9,8,2,6,3,7,48,3,4,87.8,68.2,Cloud,High,Cloud Computing Fundamentals
+E1457,System Administrator,3,5,7,6,7,10,7,5,36,3,3,93.2,64.4,Python,High,Python Programming
+E1458,Business Analyst,6,6,5,5,9,2,4,6,24,3,5,88.1,59.5,Communication,High,Professional Communication
+E1459,UI/UX Designer,7,6,7,6,3,7,4,7,31,1,3,89.2,62.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1460,Web Developer,7,5,8,8,8,3,6,6,45,5,6,78.3,68.1,Git,High,Git and Version Control
+E1461,Data Analyst,8,7,3,3,10,5,4,8,26,3,7,91.9,66.0,Communication,High,Professional Communication
+E1462,Cloud Engineer,8,4,8,4,6,7,4,4,30,5,8,95.6,66.0,Cloud,High,Cloud Computing Fundamentals
+E1463,Database Administrator,7,6,5,6,1,4,6,2,40,2,4,93.0,62.5,Communication,High,Professional Communication
+E1464,Software Developer,5,3,6,10,5,5,6,5,34,4,6,90.5,64.6,Python,High,Python Programming
+E1465,Web Developer,5,6,8,5,6,9,8,7,40,2,4,82.7,68.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1466,Data Scientist,9,7,6,4,5,4,4,2,41,5,2,92.0,58.4,Problem_Solving,High,Problem Solving and Algorithms
+E1467,QA Engineer,5,5,6,5,6,9,4,5,40,1,3,91.3,65.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1468,DevOps Engineer,1,4,9,6,5,5,6,6,47,6,4,91.7,62.8,Python,High,Python Programming
+E1469,Business Analyst,7,4,7,6,5,8,4,7,55,4,3,93.0,68.8,SQL,High,Advanced SQL and Database Management
+E1470,Network Engineer,8,10,4,7,4,4,7,8,39,5,3,92.2,64.1,Communication,High,Professional Communication
+E1471,ML Engineer,7,7,4,7,5,5,8,4,37,5,5,92.5,64.3,Machine_Learning,High,Machine Learning Fundamentals
+E1472,Mobile App Developer,5,6,9,9,6,9,5,7,34,5,5,94.4,67.5,Python,High,Python Programming
+E1473,Business Analyst,7,8,7,8,4,5,6,4,49,2,2,88.4,67.0,Communication,Medium,Professional Communication
+E1474,Data Scientist,6,7,6,5,7,6,6,8,44,4,5,90.6,69.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E1475,Software Developer,8,9,9,4,8,4,8,7,43,1,3,97.0,72.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E1476,Business Analyst,4,6,4,5,9,5,4,5,39,2,5,83.9,64.5,Communication,High,Professional Communication
+E1477,UI/UX Designer,6,4,8,5,5,6,3,6,50,2,8,91.3,74.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1478,UI/UX Designer,6,5,8,6,8,6,8,6,35,0,1,94.8,65.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1479,Network Engineer,6,1,8,7,3,9,2,7,46,5,2,91.3,60.8,Cloud,High,Cloud Computing Fundamentals
+E1480,Mobile App Developer,6,5,7,3,7,10,4,9,48,5,2,88.7,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E1481,Mobile App Developer,7,3,6,8,6,7,8,9,52,3,7,78.6,75.2,Python,Low,Python Programming
+E1482,Business Analyst,4,4,7,7,3,5,3,7,42,2,4,94.8,64.7,SQL,High,Advanced SQL and Database Management
+E1483,Software Developer,3,8,2,4,6,6,2,8,48,3,8,85.6,69.9,Cloud,High,Cloud Computing Fundamentals
+E1484,Cloud Engineer,5,5,9,5,8,5,6,5,43,3,5,94.2,69.0,Python,Medium,Python Programming
+E1485,Mobile App Developer,4,3,8,4,4,10,3,3,37,4,4,98.0,61.1,JavaScript,High,JavaScript and Web Development
+E1486,Business Analyst,9,8,6,5,7,6,8,4,51,4,5,89.3,72.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E1487,Web Developer,5,3,7,9,9,4,3,7,31,1,6,80.0,65.9,Cloud,High,Cloud Computing Fundamentals
+E1488,Cybersecurity Analyst,8,7,8,5,5,8,7,5,23,4,3,86.0,59.3,Problem_Solving,High,Problem Solving and Algorithms
+E1489,ML Engineer,8,10,7,8,6,9,7,6,58,0,2,93.3,78.0,Machine_Learning,Low,Machine Learning Fundamentals
+E1490,System Administrator,9,7,5,3,9,5,5,8,60,3,2,94.7,71.5,Problem_Solving,High,Problem Solving and Algorithms
+E1491,UI/UX Designer,7,9,4,5,6,5,8,8,39,5,6,94.3,68.9,Communication,High,Professional Communication
+E1492,System Administrator,9,6,4,2,8,3,7,8,40,3,7,91.1,70.1,Problem_Solving,High,Problem Solving and Algorithms
+E1493,System Administrator,8,8,7,5,4,5,10,7,60,1,4,90.5,77.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1494,Cloud Engineer,4,8,6,2,6,4,2,7,55,6,4,96.3,64.8,Cloud,High,Cloud Computing Fundamentals
+E1495,Data Scientist,7,8,7,6,6,6,4,5,38,5,5,88.7,64.9,Machine_Learning,Medium,Machine Learning Fundamentals
+E1496,Cybersecurity Analyst,6,9,5,10,8,2,5,5,33,7,9,95.9,68.8,Communication,High,Professional Communication
+E1497,Data Analyst,9,5,6,7,8,6,4,5,46,5,4,84.2,65.8,SQL,High,Advanced SQL and Database Management
+E1498,Data Scientist,6,7,7,8,8,2,7,6,43,2,4,92.8,69.6,Python,Medium,Python Programming
+E1499,QA Engineer,5,4,5,5,8,7,6,7,41,2,5,93.2,68.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E1500,QA Engineer,8,8,5,5,7,7,8,6,43,4,3,89.0,66.8,Problem_Solving,High,Problem Solving and Algorithms
+E1501,Database Administrator,6,5,7,6,6,4,7,9,34,3,2,88.3,61.5,SQL,High,Advanced SQL and Database Management
+E1502,Software Developer,2,6,8,4,5,4,3,6,43,3,7,91.4,67.2,Python,High,Python Programming
+E1503,DevOps Engineer,7,4,4,1,5,8,5,4,51,3,7,81.9,68.4,Problem_Solving,High,Problem Solving and Algorithms
+E1504,Data Scientist,7,2,6,9,5,3,5,9,35,4,6,93.2,65.8,SQL,High,Advanced SQL and Database Management
+E1505,Data Scientist,7,2,5,7,10,3,6,7,42,4,2,93.9,62.6,SQL,High,Advanced SQL and Database Management
+E1506,Cloud Engineer,9,9,4,7,5,7,4,7,40,1,7,90.5,74.2,Cloud,Medium,Cloud Computing Fundamentals
+E1507,Data Scientist,4,7,7,7,6,5,6,2,41,1,7,85.9,70.3,Python,High,Python Programming
+E1508,Web Developer,6,9,7,10,7,7,6,6,35,2,7,88.4,73.8,JavaScript,Medium,JavaScript and Web Development
+E1509,ML Engineer,8,7,4,10,5,4,4,3,21,4,4,100.0,58.7,Cloud,High,Cloud Computing Fundamentals
+E1510,QA Engineer,6,8,6,8,9,6,5,7,23,5,1,82.6,55.6,Python,High,Python Programming
+E1511,Data Scientist,8,4,4,5,8,5,4,8,51,7,8,91.9,70.9,SQL,High,Advanced SQL and Database Management
+E1512,DevOps Engineer,5,6,7,3,2,4,5,5,51,1,5,87.8,67.9,Problem_Solving,High,Problem Solving and Algorithms
+E1513,Cybersecurity Analyst,3,6,10,9,9,6,8,9,32,2,7,94.5,74.6,Python,High,Python Programming
+E1514,Database Administrator,7,6,5,9,10,5,3,6,40,4,7,84.6,69.8,Cloud,High,Cloud Computing Fundamentals
+E1515,Data Analyst,7,4,4,6,4,7,3,4,51,2,6,99.0,70.9,SQL,High,Advanced SQL and Database Management
+E1516,QA Engineer,10,6,4,4,3,2,3,8,48,3,4,89.7,65.0,Git,High,Git and Version Control
+E1517,Mobile App Developer,8,7,5,3,4,8,9,4,32,3,4,88.4,62.9,Problem_Solving,High,Problem Solving and Algorithms
+E1518,QA Engineer,7,9,6,7,8,8,4,4,35,3,5,92.8,68.3,Communication,Medium,Professional Communication
+E1519,UI/UX Designer,3,6,4,4,1,4,5,5,52,5,4,85.8,60.2,Communication,High,Professional Communication
+E1520,Web Developer,6,8,4,8,6,5,4,6,48,5,7,85.0,69.8,Cloud,High,Cloud Computing Fundamentals
+E1521,Business Analyst,6,7,4,9,8,3,9,5,34,5,7,86.4,67.1,Communication,High,Professional Communication
+E1522,ML Engineer,3,6,8,9,6,6,1,4,28,2,2,85.7,57.0,Cloud,High,Cloud Computing Fundamentals
+E1523,Mobile App Developer,3,3,10,8,10,5,6,7,41,4,3,89.1,65.3,Python,High,Python Programming
+E1524,Mobile App Developer,7,6,8,9,9,4,7,6,41,5,6,87.1,70.2,Git,High,Git and Version Control
+E1525,Cybersecurity Analyst,10,3,9,7,9,10,9,8,30,4,2,100.0,67.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1526,System Administrator,9,8,6,9,4,5,8,8,45,4,4,90.2,70.5,Git,Medium,Git and Version Control
+E1527,Database Administrator,5,7,5,6,6,3,6,7,33,2,8,92.6,69.6,Communication,Medium,Professional Communication
+E1528,Business Analyst,7,7,5,4,6,7,6,4,43,4,4,87.8,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E1529,ML Engineer,4,3,6,3,6,8,5,5,59,4,8,93.3,74.2,Python,High,Python Programming
+E1530,Database Administrator,6,8,8,7,3,5,8,7,49,7,3,93.1,65.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1531,Cybersecurity Analyst,8,8,8,9,5,7,5,4,46,1,6,94.5,76.1,Cloud,Medium,Cloud Computing Fundamentals
+E1532,Mobile App Developer,5,6,6,3,3,7,4,4,44,9,5,88.8,58.1,Problem_Solving,High,Problem Solving and Algorithms
+E1533,Cloud Engineer,3,4,9,8,7,10,8,7,46,3,5,97.9,74.0,Python,High,Python Programming
+E1534,DevOps Engineer,6,6,1,7,6,8,4,3,43,4,7,83.4,66.3,Cloud,High,Cloud Computing Fundamentals
+E1535,Mobile App Developer,6,4,7,4,3,7,6,6,54,11,5,87.1,61.4,Problem_Solving,High,Problem Solving and Algorithms
+E1536,Business Analyst,5,7,7,9,4,5,4,3,36,4,5,80.4,61.8,Python,High,Python Programming
+E1537,Database Administrator,4,10,5,3,10,4,6,6,47,3,1,98.1,64.9,Problem_Solving,High,Problem Solving and Algorithms
+E1538,DevOps Engineer,5,6,5,3,3,5,5,6,41,2,1,85.8,57.7,Problem_Solving,High,Problem Solving and Algorithms
+E1539,Software Developer,6,6,2,5,6,6,8,8,39,3,4,82.7,64.0,Problem_Solving,High,Problem Solving and Algorithms
+E1540,System Administrator,4,6,6,5,4,6,3,5,51,5,3,86.2,61.5,Cloud,High,Cloud Computing Fundamentals
+E1541,Software Developer,2,6,4,7,7,6,6,4,31,9,9,89.1,61.6,Python,High,Python Programming
+E1542,Data Scientist,4,7,7,5,4,6,8,6,47,3,6,90.0,70.7,Python,High,Python Programming
+E1543,Mobile App Developer,4,8,5,6,4,5,6,6,45,4,5,93.2,66.7,Python,High,Python Programming
+E1544,Cybersecurity Analyst,1,6,6,5,6,10,8,6,40,3,4,94.4,66.5,Python,High,Python Programming
+E1545,ML Engineer,5,9,6,7,7,8,5,8,53,9,4,88.0,66.9,Python,High,Python Programming
+E1546,DevOps Engineer,5,3,5,5,10,9,7,5,52,7,2,95.9,64.2,Python,High,Python Programming
+E1547,UI/UX Designer,8,9,4,8,2,7,7,3,47,1,2,89.0,67.0,JavaScript,High,JavaScript and Web Development
+E1548,QA Engineer,8,6,5,6,4,4,4,4,45,7,6,93.9,64.0,Git,High,Git and Version Control
+E1549,Database Administrator,7,7,6,6,7,5,4,4,37,2,7,98.2,70.7,Cloud,High,Cloud Computing Fundamentals
+E1550,Database Administrator,7,7,2,5,3,8,5,6,43,4,6,96.5,67.6,Communication,High,Professional Communication
+E1551,Database Administrator,10,7,6,7,4,6,2,1,38,4,9,97.1,70.5,Cloud,High,Cloud Computing Fundamentals
+E1552,UI/UX Designer,7,4,6,5,4,3,4,6,43,6,6,89.8,62.9,Git,High,Git and Version Control
+E1553,Data Analyst,6,8,4,2,4,8,6,6,32,3,5,93.8,63.5,Problem_Solving,High,Problem Solving and Algorithms
+E1554,QA Engineer,7,6,3,7,5,5,5,4,58,3,2,93.6,66.7,Communication,High,Professional Communication
+E1555,Data Scientist,4,2,4,5,8,10,4,6,37,3,5,97.2,65.2,SQL,High,Advanced SQL and Database Management
+E1556,Web Developer,5,9,6,8,5,10,3,4,53,4,3,100.0,70.0,Cloud,High,Cloud Computing Fundamentals
+E1557,System Administrator,5,7,8,7,5,3,7,10,39,4,4,80.8,64.9,Git,High,Git and Version Control
+E1558,Software Developer,6,6,3,3,6,6,5,6,35,1,10,79.7,70.6,Problem_Solving,High,Problem Solving and Algorithms
+E1559,Software Developer,8,6,6,4,7,10,9,4,58,3,3,89.0,72.8,Problem_Solving,High,Problem Solving and Algorithms
+E1560,Business Analyst,2,5,6,2,10,4,4,8,31,2,5,88.2,62.0,Problem_Solving,High,Problem Solving and Algorithms
+E1561,Software Developer,3,3,8,5,4,1,5,7,35,5,2,97.1,55.0,Git,High,Git and Version Control
+E1562,Database Administrator,7,5,5,4,8,5,3,7,52,9,5,91.4,63.8,Cloud,High,Cloud Computing Fundamentals
+E1563,QA Engineer,3,10,6,8,6,8,4,3,60,7,8,94.4,75.2,Python,High,Python Programming
+E1564,Database Administrator,4,2,7,6,8,8,8,9,43,5,4,84.3,65.7,SQL,High,Advanced SQL and Database Management
+E1565,Business Analyst,6,7,5,5,7,6,7,8,48,3,9,84.6,76.5,Communication,Medium,Professional Communication
+E1566,Data Analyst,5,7,3,3,7,7,5,7,33,5,7,93.1,64.7,Communication,High,Professional Communication
+E1567,Data Analyst,8,7,2,6,6,10,8,5,35,5,4,93.6,64.5,Communication,High,Professional Communication
+E1568,Cloud Engineer,7,6,5,8,7,2,5,7,22,4,8,91.1,64.6,Git,High,Git and Version Control
+E1569,Cloud Engineer,2,7,6,3,8,10,9,1,44,1,3,88.8,66.6,Python,High,Python Programming
+E1570,Cybersecurity Analyst,5,6,6,7,7,10,4,8,52,0,4,98.8,76.3,Cloud,Medium,Cloud Computing Fundamentals
+E1571,Network Engineer,5,5,8,6,7,7,4,4,29,2,2,94.9,60.0,Cloud,High,Cloud Computing Fundamentals
+E1572,Mobile App Developer,7,3,5,6,5,7,2,10,39,4,2,92.9,60.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1573,Business Analyst,7,6,5,6,6,5,4,6,43,7,5,93.5,63.5,Communication,High,Professional Communication
+E1574,QA Engineer,5,9,5,6,4,6,6,6,52,5,5,85.3,68.2,Python,High,Python Programming
+E1575,Cybersecurity Analyst,6,6,9,6,7,8,7,6,41,5,6,94.9,71.0,Problem_Solving,Medium,Problem Solving and Algorithms
+E1576,Data Analyst,5,8,6,7,4,6,8,4,41,2,5,93.7,69.2,Python,Medium,Python Programming
+E1577,Data Scientist,4,6,6,7,7,5,3,8,31,5,5,90.2,61.5,Python,High,Python Programming
+E1578,Cloud Engineer,8,7,6,4,4,8,4,7,53,2,6,83.4,73.2,Cloud,High,Cloud Computing Fundamentals
+E1579,Data Analyst,4,7,5,3,6,4,3,4,32,3,3,94.0,57.0,Problem_Solving,High,Problem Solving and Algorithms
+E1580,Database Administrator,7,5,4,4,8,6,6,7,40,5,5,100.0,66.4,Problem_Solving,High,Problem Solving and Algorithms
+E1581,Data Analyst,4,8,4,5,9,6,6,6,50,6,5,81.3,66.4,Python,High,Python Programming
+E1582,Business Analyst,10,5,7,8,7,7,5,6,46,3,10,95.2,80.7,SQL,Medium,Advanced SQL and Database Management
+E1583,System Administrator,8,4,3,7,6,5,9,6,53,3,6,91.5,73.4,Git,Medium,Git and Version Control
+E1584,Data Analyst,9,8,4,5,5,10,3,6,34,3,3,82.8,62.1,Communication,High,Professional Communication
+E1585,UI/UX Designer,3,5,6,3,7,4,3,4,60,4,1,87.6,61.0,Problem_Solving,High,Problem Solving and Algorithms
+E1586,Business Analyst,7,9,5,7,7,6,7,8,35,1,2,90.0,66.7,Communication,Medium,Professional Communication
+E1587,Data Scientist,6,3,6,7,8,9,7,7,37,5,3,94.3,64.2,SQL,High,Advanced SQL and Database Management
+E1588,UI/UX Designer,4,3,8,3,5,4,8,5,50,3,5,87.7,66.8,Problem_Solving,High,Problem Solving and Algorithms
+E1589,Mobile App Developer,7,3,5,5,5,1,10,1,46,3,2,94.5,60.7,JavaScript,High,JavaScript and Web Development
+E1590,Software Developer,4,6,3,7,5,4,4,5,31,3,3,87.6,56.6,Python,High,Python Programming
+E1591,Network Engineer,3,9,8,7,5,1,8,7,38,6,7,96.4,67.6,Git,High,Git and Version Control
+E1592,UI/UX Designer,9,4,7,8,1,4,5,4,47,2,5,96.3,69.0,JavaScript,High,JavaScript and Web Development
+E1593,Software Developer,10,5,5,8,7,6,6,6,41,4,4,96.2,68.3,Git,Medium,Git and Version Control
+E1594,Database Administrator,7,7,3,9,5,7,6,8,58,5,7,89.1,75.9,Communication,High,Professional Communication
+E1595,Database Administrator,4,5,7,5,5,3,7,4,34,6,7,88.1,61.5,SQL,High,Advanced SQL and Database Management
+E1596,Software Developer,5,10,7,2,5,8,6,5,35,3,3,97.7,63.8,Problem_Solving,High,Problem Solving and Algorithms
+E1597,Web Developer,7,8,3,4,10,6,3,4,37,4,5,98.6,65.3,Cloud,High,Cloud Computing Fundamentals
+E1598,Cybersecurity Analyst,10,9,3,7,7,5,7,6,49,5,7,96.0,74.9,Communication,High,Professional Communication
+E1599,Business Analyst,6,6,3,5,5,7,4,6,35,5,4,93.1,60.0,Communication,High,Professional Communication
+E1600,DevOps Engineer,4,10,3,9,3,3,3,7,31,6,2,92.1,54.5,Cloud,High,Cloud Computing Fundamentals
+E1601,System Administrator,8,9,9,8,6,4,2,6,49,3,1,96.4,67.0,Cloud,High,Cloud Computing Fundamentals
+E1602,Database Administrator,3,8,6,7,6,6,7,8,44,4,3,96.3,66.9,Communication,Medium,Professional Communication
+E1603,Cloud Engineer,7,7,5,8,4,7,7,8,51,2,4,93.2,73.2,Cloud,Low,Cloud Computing Fundamentals
+E1604,Mobile App Developer,9,5,9,6,8,5,7,8,44,2,3,89.5,70.5,Git,Medium,Git and Version Control
+E1605,Data Analyst,7,8,1,4,5,6,6,7,44,3,7,91.5,70.1,Communication,High,Professional Communication
+E1606,Database Administrator,5,4,8,4,6,6,3,9,41,3,7,88.3,69.1,Cloud,High,Cloud Computing Fundamentals
+E1607,Database Administrator,8,7,4,7,4,5,4,7,51,3,6,91.1,71.8,Cloud,High,Cloud Computing Fundamentals
+E1608,Cybersecurity Analyst,7,8,7,5,3,6,3,3,41,2,2,82.3,60.4,Cloud,High,Cloud Computing Fundamentals
+E1609,Mobile App Developer,7,9,4,3,6,9,4,3,37,6,3,90.3,59.1,JavaScript,High,JavaScript and Web Development
+E1610,Database Administrator,9,9,8,5,5,7,4,8,20,2,3,90.0,61.7,Cloud,High,Cloud Computing Fundamentals
+E1611,System Administrator,5,7,5,7,7,3,6,3,29,3,4,87.3,59.6,Git,High,Git and Version Control
+E1612,Mobile App Developer,7,4,7,9,8,4,7,5,52,5,4,86.9,68.7,Git,High,Git and Version Control
+E1613,Data Analyst,7,7,5,6,7,7,5,9,53,2,4,91.9,73.6,Communication,Medium,Professional Communication
+E1614,Cybersecurity Analyst,5,6,6,5,4,6,6,2,51,2,6,94.1,70.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1615,Network Engineer,8,6,6,5,8,3,6,7,51,3,6,86.4,72.4,Git,High,Git and Version Control
+E1616,System Administrator,7,5,7,8,4,6,6,2,44,5,5,82.4,64.2,Cloud,Medium,Cloud Computing Fundamentals
+E1617,Database Administrator,7,3,6,5,4,6,7,5,49,5,5,93.5,66.7,SQL,High,Advanced SQL and Database Management
+E1618,Web Developer,7,4,6,7,6,8,7,4,40,3,4,94.1,66.9,JavaScript,High,JavaScript and Web Development
+E1619,Mobile App Developer,9,5,9,5,3,9,8,6,36,4,4,95.8,67.0,Problem_Solving,High,Problem Solving and Algorithms
+E1620,Mobile App Developer,4,3,6,5,8,6,3,3,41,0,4,81.6,63.5,JavaScript,High,JavaScript and Web Development
+E1621,UI/UX Designer,6,6,4,5,1,8,6,6,49,0,6,89.9,72.2,Communication,Medium,Professional Communication
+E1622,Web Developer,7,10,7,5,6,7,6,9,42,7,4,93.3,66.9,Problem_Solving,High,Problem Solving and Algorithms
+E1623,ML Engineer,5,5,6,7,7,8,4,5,23,2,4,93.6,61.3,Cloud,High,Cloud Computing Fundamentals
+E1624,Web Developer,9,6,9,6,4,4,5,6,45,3,7,89.7,72.4,Git,High,Git and Version Control
+E1625,Database Administrator,1,7,6,8,5,2,4,2,55,6,7,96.4,67.6,Cloud,High,Cloud Computing Fundamentals
+E1626,Data Analyst,7,10,8,7,6,7,7,2,43,1,1,79.7,65.4,Python,Medium,Python Programming
+E1627,UI/UX Designer,6,7,7,5,7,1,5,6,38,1,1,94.8,61.6,Git,High,Git and Version Control
+E1628,Data Scientist,4,8,5,7,6,7,6,10,20,6,7,92.2,63.2,Python,High,Python Programming
+E1629,System Administrator,6,8,5,7,10,7,4,6,48,2,5,93.5,73.7,Cloud,High,Cloud Computing Fundamentals
+E1630,System Administrator,8,3,3,3,3,4,9,6,38,1,2,90.3,60.3,Problem_Solving,High,Problem Solving and Algorithms
+E1631,DevOps Engineer,5,7,6,7,3,8,9,6,47,4,6,99.5,72.9,Python,Medium,Python Programming
+E1632,QA Engineer,6,4,7,5,7,7,6,9,36,5,3,100.0,63.8,Problem_Solving,High,Problem Solving and Algorithms
+E1633,DevOps Engineer,7,7,4,7,6,5,5,7,36,2,6,88.5,68.3,Cloud,Medium,Cloud Computing Fundamentals
+E1634,Business Analyst,4,7,6,7,4,5,5,5,53,0,2,88.7,67.8,Python,High,Python Programming
+E1635,ML Engineer,2,6,5,8,8,8,2,9,33,4,8,93.2,69.0,Python,High,Python Programming
+E1636,Web Developer,7,1,4,3,4,5,8,3,25,2,6,88.2,58.9,JavaScript,High,JavaScript and Web Development
+E1637,System Administrator,4,7,5,8,7,5,7,8,34,5,4,93.9,63.7,Python,High,Python Programming
+E1638,UI/UX Designer,5,5,8,4,3,7,4,3,33,7,6,94.4,59.2,JavaScript,High,JavaScript and Web Development
+E1639,Data Scientist,7,8,5,8,9,7,4,8,43,8,4,86.8,64.9,Python,Medium,Python Programming
+E1640,Data Analyst,6,6,8,2,3,7,2,4,60,5,6,88.3,68.9,Problem_Solving,High,Problem Solving and Algorithms
+E1641,QA Engineer,4,7,7,3,7,5,5,8,41,5,4,91.2,63.5,Problem_Solving,High,Problem Solving and Algorithms
+E1642,Cybersecurity Analyst,4,9,4,4,6,8,4,6,36,5,6,90.2,64.2,Problem_Solving,High,Problem Solving and Algorithms
+E1643,QA Engineer,6,7,6,4,4,4,4,10,34,5,4,91.9,60.8,Problem_Solving,High,Problem Solving and Algorithms
+E1644,Cloud Engineer,7,4,7,10,10,6,4,2,38,2,3,88.4,65.3,Cloud,High,Cloud Computing Fundamentals
+E1645,DevOps Engineer,10,8,5,5,7,7,7,3,40,4,6,89.0,69.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1646,QA Engineer,6,5,10,9,5,6,7,8,46,4,5,96.1,72.7,Python,Medium,Python Programming
+E1647,Network Engineer,9,7,7,3,5,5,2,8,55,4,9,89.4,76.4,Cloud,High,Cloud Computing Fundamentals
+E1648,Business Analyst,1,6,10,5,6,5,7,4,35,4,5,91.3,63.1,Python,High,Python Programming
+E1649,Mobile App Developer,7,7,8,7,6,9,9,4,57,5,7,96.9,79.0,JavaScript,High,JavaScript and Web Development
+E1650,Data Scientist,2,6,5,5,6,5,5,10,51,7,6,88.1,66.5,Python,High,Python Programming
+E1651,QA Engineer,7,6,4,10,5,8,8,3,32,3,4,90.0,64.5,Communication,High,Professional Communication
+E1652,DevOps Engineer,8,9,5,7,7,7,4,7,47,5,4,95.9,69.7,Cloud,High,Cloud Computing Fundamentals
+E1653,Network Engineer,9,6,6,5,4,7,6,3,19,6,4,82.1,53.8,Problem_Solving,High,Problem Solving and Algorithms
+E1654,Cybersecurity Analyst,4,7,8,10,7,7,8,5,46,3,4,97.3,72.4,Python,High,Python Programming
+E1655,Data Analyst,7,10,6,6,9,9,5,7,15,3,2,85.6,58.7,Communication,Medium,Professional Communication
+E1656,System Administrator,1,7,8,3,6,4,4,3,60,5,6,90.4,68.3,Python,High,Python Programming
+E1657,Cybersecurity Analyst,7,5,7,4,7,6,3,5,60,6,5,87.3,68.8,Cloud,High,Cloud Computing Fundamentals
+E1658,Mobile App Developer,8,6,5,6,1,9,6,10,53,3,2,87.7,68.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E1659,Web Developer,4,9,8,6,9,3,5,5,60,3,2,95.5,70.8,Git,High,Git and Version Control
+E1660,Business Analyst,5,7,5,6,6,2,5,9,34,6,1,92.0,55.3,Communication,High,Professional Communication
+E1661,UI/UX Designer,9,3,5,3,5,6,9,9,25,4,1,92.7,56.2,Problem_Solving,High,Problem Solving and Algorithms
+E1662,Cloud Engineer,5,7,7,5,4,6,5,9,48,0,6,94.8,75.2,Cloud,Medium,Cloud Computing Fundamentals
+E1663,ML Engineer,9,8,4,6,9,7,5,6,28,4,7,93.8,68.5,Cloud,Medium,Cloud Computing Fundamentals
+E1664,Network Engineer,4,7,6,5,10,9,6,4,49,4,5,93.8,71.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1665,ML Engineer,8,3,10,7,2,3,7,4,46,3,3,84.6,63.8,Machine_Learning,High,Machine Learning Fundamentals
+E1666,System Administrator,5,7,5,5,4,9,9,8,44,10,3,84.7,59.6,Problem_Solving,High,Problem Solving and Algorithms
+E1667,UI/UX Designer,6,4,7,5,7,4,1,8,43,6,6,89.6,64.1,Git,High,Git and Version Control
+E1668,Network Engineer,8,10,6,9,9,6,7,6,27,3,4,100.0,68.7,Communication,Medium,Professional Communication
+E1669,Cloud Engineer,4,8,7,7,7,6,7,5,47,7,8,87.4,71.1,Python,High,Python Programming
+E1670,Database Administrator,8,1,8,6,4,6,9,9,32,8,7,99.8,65.4,SQL,High,Advanced SQL and Database Management
+E1671,QA Engineer,4,7,6,6,8,4,6,5,40,3,5,96.5,67.4,Python,High,Python Programming
+E1672,System Administrator,3,7,8,7,9,4,5,7,47,2,4,86.3,69.5,Python,High,Python Programming
+E1673,Web Developer,4,7,5,6,9,5,4,6,39,5,6,95.7,66.5,Cloud,High,Cloud Computing Fundamentals
+E1674,Software Developer,6,6,9,4,6,8,5,6,50,2,4,90.7,71.1,Problem_Solving,High,Problem Solving and Algorithms
+E1675,Cloud Engineer,5,5,7,10,9,4,6,4,38,4,4,81.0,63.7,Git,High,Git and Version Control
+E1676,Cybersecurity Analyst,6,8,7,4,10,4,5,7,48,4,8,84.6,74.0,Problem_Solving,High,Problem Solving and Algorithms
+E1677,Web Developer,7,5,6,7,7,7,4,10,42,3,6,94.8,72.4,Cloud,High,Cloud Computing Fundamentals
+E1678,QA Engineer,6,3,10,7,5,4,4,5,53,1,4,83.8,69.5,Git,High,Git and Version Control
+E1679,ML Engineer,5,6,7,1,4,6,6,3,41,6,6,88.7,61.6,Machine_Learning,High,Machine Learning Fundamentals
+E1680,Cybersecurity Analyst,3,4,9,7,6,8,4,7,45,4,3,95.3,65.8,Python,High,Python Programming
+E1681,ML Engineer,3,8,9,1,9,8,5,7,58,5,7,93.7,75.8,Python,High,Python Programming
+E1682,Database Administrator,8,4,5,4,8,5,1,10,36,3,2,96.7,61.2,Cloud,High,Cloud Computing Fundamentals
+E1683,Cloud Engineer,7,3,5,6,5,7,3,4,39,3,5,93.6,64.0,Cloud,High,Cloud Computing Fundamentals
+E1684,DevOps Engineer,6,5,7,7,4,4,3,5,52,5,1,96.0,61.2,Cloud,High,Cloud Computing Fundamentals
+E1685,System Administrator,1,6,5,5,8,5,7,10,37,6,4,89.6,61.3,Python,High,Python Programming
+E1686,QA Engineer,8,4,6,4,10,9,3,6,42,3,6,95.3,71.2,Problem_Solving,High,Problem Solving and Algorithms
+E1687,QA Engineer,7,3,5,4,3,6,7,7,42,2,5,87.8,66.0,Problem_Solving,High,Problem Solving and Algorithms
+E1688,Data Analyst,6,8,7,4,7,4,6,4,56,7,5,91.6,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E1689,Mobile App Developer,5,5,6,4,9,5,4,5,50,5,4,88.7,64.8,Problem_Solving,High,Problem Solving and Algorithms
+E1690,QA Engineer,4,5,7,5,1,4,3,8,36,2,9,96.4,69.1,Python,High,Python Programming
+E1691,Data Analyst,4,4,5,3,7,6,7,8,44,5,4,87.1,63.0,Problem_Solving,High,Problem Solving and Algorithms
+E1692,Business Analyst,7,6,8,10,7,6,6,5,35,7,4,96.2,64.2,SQL,Medium,Advanced SQL and Database Management
+E1693,Cloud Engineer,5,4,6,9,4,7,6,5,52,5,6,88.9,69.8,Python,High,Python Programming
+E1694,Business Analyst,8,7,4,7,8,6,4,3,32,4,7,82.6,65.1,Communication,High,Professional Communication
+E1695,Web Developer,8,6,3,10,5,5,6,5,40,4,3,91.7,63.6,JavaScript,High,JavaScript and Web Development
+E1696,Data Scientist,3,7,8,3,5,6,4,6,43,11,8,98.6,63.5,Python,High,Python Programming
+E1697,Data Analyst,6,7,7,7,7,7,7,6,41,8,5,95.3,66.1,Python,Medium,Python Programming
+E1698,Mobile App Developer,10,8,10,4,4,10,7,6,40,3,4,94.7,71.4,Problem_Solving,High,Problem Solving and Algorithms
+E1699,Cybersecurity Analyst,3,5,4,8,6,7,7,5,42,1,7,94.5,72.4,Python,High,Python Programming
+E1700,ML Engineer,3,7,6,5,3,6,6,3,51,4,2,99.9,63.0,Python,High,Python Programming
+E1701,System Administrator,6,6,7,6,9,6,3,7,39,4,2,93.8,62.9,Cloud,High,Cloud Computing Fundamentals
+E1702,System Administrator,6,6,6,4,3,5,6,8,50,7,4,81.0,62.1,Problem_Solving,High,Problem Solving and Algorithms
+E1703,Network Engineer,6,5,6,4,4,7,1,6,50,6,5,92.0,64.0,Cloud,High,Cloud Computing Fundamentals
+E1704,ML Engineer,6,7,4,7,6,6,5,3,57,4,4,93.1,69.2,Cloud,Medium,Cloud Computing Fundamentals
+E1705,QA Engineer,6,8,6,6,6,7,7,7,30,3,5,83.8,65.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E1706,System Administrator,5,6,4,6,6,6,4,6,34,6,2,88.2,55.4,Cloud,High,Cloud Computing Fundamentals
+E1707,QA Engineer,9,10,7,3,10,8,8,5,40,6,3,97.9,67.8,Problem_Solving,High,Problem Solving and Algorithms
+E1708,Cybersecurity Analyst,7,2,8,6,8,10,4,7,54,4,5,97.1,73.8,Cloud,High,Cloud Computing Fundamentals
+E1709,Mobile App Developer,8,3,3,6,4,6,4,6,32,3,5,94.5,61.8,JavaScript,Medium,JavaScript and Web Development
+E1710,Database Administrator,9,4,6,5,8,5,9,6,45,3,5,88.9,70.6,SQL,High,Advanced SQL and Database Management
+E1711,Network Engineer,5,5,5,4,5,6,4,5,26,8,7,93.1,57.2,Cloud,High,Cloud Computing Fundamentals
+E1712,Mobile App Developer,2,9,7,5,4,5,5,7,41,4,6,83.3,65.4,Python,High,Python Programming
+E1713,Cloud Engineer,9,10,7,6,7,5,8,6,44,5,3,86.8,67.6,Git,High,Git and Version Control
+E1714,ML Engineer,7,6,3,7,7,7,6,7,44,4,6,89.3,69.9,Cloud,Medium,Cloud Computing Fundamentals
+E1715,UI/UX Designer,8,8,8,3,8,5,6,6,36,4,4,100.0,66.8,Problem_Solving,High,Problem Solving and Algorithms
+E1716,Software Developer,8,10,10,8,8,8,6,5,41,2,1,87.0,68.8,Cloud,Medium,Cloud Computing Fundamentals
+E1717,Cybersecurity Analyst,7,10,3,8,6,7,4,4,42,5,4,96.5,65.9,Communication,High,Professional Communication
+E1718,Business Analyst,7,8,7,4,8,5,7,5,45,2,5,96.5,72.3,Problem_Solving,High,Problem Solving and Algorithms
+E1719,DevOps Engineer,3,4,2,3,5,8,10,3,49,7,3,94.2,59.6,Python,High,Python Programming
+E1720,Data Scientist,4,6,6,8,1,4,7,6,48,6,8,94.4,69.5,Machine_Learning,High,Machine Learning Fundamentals
+E1721,System Administrator,5,3,7,8,5,6,9,8,36,2,4,80.4,65.4,Python,Medium,Python Programming
+E1722,Business Analyst,6,6,6,5,5,8,6,9,21,2,8,82.7,66.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E1723,Database Administrator,6,5,5,5,6,5,4,1,51,2,1,88.6,61.0,Cloud,High,Cloud Computing Fundamentals
+E1724,Database Administrator,4,3,4,5,5,6,4,5,41,8,3,86.1,53.8,SQL,High,Advanced SQL and Database Management
+E1725,Business Analyst,7,8,7,5,7,5,6,7,58,1,5,88.1,76.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1726,Cybersecurity Analyst,5,5,8,7,6,1,5,4,46,2,9,97.2,74.4,Python,Medium,Python Programming
+E1727,QA Engineer,3,6,2,6,6,5,5,5,28,5,2,97.2,53.5,Communication,High,Professional Communication
+E1728,Data Scientist,9,6,8,5,9,8,9,6,30,3,9,92.6,75.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1729,Cybersecurity Analyst,3,7,5,6,6,4,5,7,39,5,4,87.1,60.9,Python,High,Python Programming
+E1730,DevOps Engineer,2,2,2,10,2,6,3,4,36,1,1,97.1,55.6,Python,High,Python Programming
+E1731,QA Engineer,7,7,9,4,8,6,5,4,47,6,3,89.8,64.5,Problem_Solving,High,Problem Solving and Algorithms
+E1732,Cybersecurity Analyst,4,9,7,6,5,6,5,6,60,4,6,92.9,74.9,Python,High,Python Programming
+E1733,DevOps Engineer,8,6,6,4,5,6,6,4,48,2,6,93.6,71.7,Problem_Solving,High,Problem Solving and Algorithms
+E1734,ML Engineer,8,8,5,4,7,6,7,3,50,4,6,94.2,71.8,Git,Medium,Git and Version Control
+E1735,Network Engineer,7,7,5,4,10,6,5,7,41,4,2,97.0,64.5,Problem_Solving,High,Problem Solving and Algorithms
+E1736,Cybersecurity Analyst,4,3,10,4,4,5,5,7,60,6,8,89.1,72.7,Problem_Solving,High,Problem Solving and Algorithms
+E1737,UI/UX Designer,3,4,7,5,4,4,6,6,29,4,2,90.4,54.3,Git,High,Git and Version Control
+E1738,System Administrator,5,6,5,8,8,6,6,10,58,6,5,89.2,72.8,Python,Medium,Python Programming
+E1739,Mobile App Developer,5,8,6,4,6,4,1,4,37,3,2,95.5,58.3,JavaScript,High,JavaScript and Web Development
+E1740,QA Engineer,3,5,7,6,4,4,6,3,42,4,7,90.2,65.7,Python,High,Python Programming
+E1741,Software Developer,6,6,4,9,5,7,7,3,26,1,5,96.3,65.2,Python,Medium,Python Programming
+E1742,UI/UX Designer,6,8,7,4,7,4,4,7,36,4,5,87.8,64.2,Problem_Solving,High,Problem Solving and Algorithms
+E1743,Network Engineer,4,9,8,4,8,2,8,5,45,2,1,88.1,63.7,Git,High,Git and Version Control
+E1744,UI/UX Designer,5,7,5,3,5,6,7,8,43,7,8,96.1,68.9,Problem_Solving,High,Problem Solving and Algorithms
+E1745,Mobile App Developer,4,8,7,7,5,6,6,6,43,6,7,94.6,69.5,Python,High,Python Programming
+E1746,Cybersecurity Analyst,7,7,3,10,9,5,9,8,47,6,3,92.3,68.4,Communication,High,Professional Communication
+E1747,ML Engineer,6,7,6,8,6,8,5,2,27,2,4,84.0,61.6,Cloud,High,Cloud Computing Fundamentals
+E1748,Data Scientist,9,4,6,9,5,5,5,8,37,4,6,78.7,66.5,SQL,High,Advanced SQL and Database Management
+E1749,Web Developer,9,7,5,5,4,6,7,4,44,2,3,90.7,66.3,JavaScript,High,JavaScript and Web Development
+E1750,Web Developer,8,8,7,4,8,8,7,10,60,7,5,86.7,74.8,Problem_Solving,High,Problem Solving and Algorithms
+E1751,Database Administrator,8,10,7,6,4,4,2,8,46,2,4,88.7,69.1,Cloud,High,Cloud Computing Fundamentals
+E1752,Database Administrator,7,5,4,4,3,6,4,5,40,8,6,99.6,60.9,Cloud,High,Cloud Computing Fundamentals
+E1753,Cybersecurity Analyst,7,5,7,5,9,4,6,7,41,5,5,99.7,68.0,Problem_Solving,High,Problem Solving and Algorithms
+E1754,Web Developer,5,6,7,8,3,4,5,10,39,7,5,84.7,62.2,Git,High,Git and Version Control
+E1755,Mobile App Developer,3,7,4,8,3,6,6,8,44,2,3,83.9,64.4,Python,High,Python Programming
+E1756,Business Analyst,5,5,10,6,7,6,6,7,34,5,2,81.2,59.3,SQL,High,Advanced SQL and Database Management
+E1757,QA Engineer,5,9,2,7,8,4,1,8,44,3,7,83.3,68.9,Communication,High,Professional Communication
+E1758,Network Engineer,6,5,4,10,6,4,6,8,40,4,4,82.6,64.2,Communication,High,Professional Communication
+E1759,Network Engineer,6,4,5,6,7,5,8,4,49,4,4,88.4,66.3,Communication,High,Professional Communication
+E1760,UI/UX Designer,9,7,4,8,7,5,5,8,40,2,7,92.6,73.9,Communication,High,Professional Communication
+E1761,Mobile App Developer,7,5,5,4,8,2,5,7,36,2,3,97.8,63.0,Git,High,Git and Version Control
+E1762,Business Analyst,6,7,5,9,6,3,5,7,35,4,2,86.7,59.7,Communication,High,Professional Communication
+E1763,Data Analyst,6,6,6,2,6,4,6,6,46,7,9,82.5,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1764,Mobile App Developer,6,5,6,6,4,7,5,7,41,2,2,90.6,63.4,Python,Medium,Python Programming
+E1765,DevOps Engineer,4,10,5,6,8,3,6,5,29,7,2,91.1,54.9,Git,High,Git and Version Control
+E1766,Data Analyst,6,4,5,5,6,4,6,5,42,4,4,81.3,61.1,SQL,High,Advanced SQL and Database Management
+E1767,Software Developer,5,4,4,8,7,6,5,7,57,4,6,85.1,71.9,Python,Medium,Python Programming
+E1768,DevOps Engineer,10,8,6,6,1,4,7,7,33,5,8,98.2,69.2,Git,High,Git and Version Control
+E1769,UI/UX Designer,7,7,2,5,8,7,4,9,20,2,5,88.4,61.9,Communication,High,Professional Communication
+E1770,System Administrator,5,6,5,5,5,4,7,5,47,3,6,88.8,68.4,Git,High,Git and Version Control
+E1771,Data Scientist,7,8,6,6,9,6,9,5,60,4,3,97.1,74.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1772,Data Analyst,8,4,3,2,4,2,8,7,39,4,6,95.4,63.9,Problem_Solving,High,Problem Solving and Algorithms
+E1773,Web Developer,5,5,6,6,6,7,4,7,35,4,4,92.3,62.6,Cloud,High,Cloud Computing Fundamentals
+E1774,ML Engineer,3,8,8,8,7,6,8,8,33,7,8,92.3,69.3,Python,High,Python Programming
+E1775,Database Administrator,6,6,4,4,6,7,6,7,38,6,9,89.5,68.7,Problem_Solving,High,Problem Solving and Algorithms
+E1776,Data Analyst,5,5,5,8,3,8,6,7,45,6,2,100.0,62.6,SQL,High,Advanced SQL and Database Management
+E1777,Cloud Engineer,6,9,7,4,4,7,5,8,45,5,5,94.1,68.5,Problem_Solving,High,Problem Solving and Algorithms
+E1778,Cybersecurity Analyst,8,7,9,6,6,6,5,4,33,2,6,93.0,69.3,Cloud,Medium,Cloud Computing Fundamentals
+E1779,Software Developer,5,4,8,5,3,4,5,4,34,6,4,92.4,56.8,Git,High,Git and Version Control
+E1780,Data Analyst,4,3,4,5,5,7,4,8,51,8,3,93.0,60.0,SQL,High,Advanced SQL and Database Management
+E1781,Database Administrator,9,3,7,5,4,10,4,2,50,6,4,88.6,64.2,SQL,High,Advanced SQL and Database Management
+E1782,Cybersecurity Analyst,7,2,9,6,7,5,7,5,43,8,6,86.9,64.4,Problem_Solving,High,Problem Solving and Algorithms
+E1783,QA Engineer,2,6,7,7,5,5,5,7,28,7,5,84.5,56.8,Python,High,Python Programming
+E1784,Network Engineer,7,1,9,3,3,5,6,6,34,3,3,84.7,58.0,Problem_Solving,High,Problem Solving and Algorithms
+E1785,System Administrator,9,7,6,7,6,9,8,6,15,4,6,87.4,63.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1786,QA Engineer,3,7,7,6,3,4,9,9,60,5,8,90.5,76.6,Python,High,Python Programming
+E1787,Database Administrator,6,6,3,7,6,6,7,6,54,3,5,81.6,70.3,Communication,High,Professional Communication
+E1788,Data Scientist,8,10,6,7,7,8,5,8,30,1,4,87.8,69.0,Machine_Learning,Low,Machine Learning Fundamentals
+E1789,Data Analyst,4,6,8,8,7,6,4,8,38,3,1,84.2,61.1,Python,High,Python Programming
+E1790,ML Engineer,5,6,5,4,6,7,5,6,37,2,4,82.3,62.9,Python,High,Python Programming
+E1791,QA Engineer,6,10,5,5,6,6,6,6,30,5,6,91.5,64.6,Problem_Solving,High,Problem Solving and Algorithms
+E1792,DevOps Engineer,9,4,5,6,3,4,5,8,44,6,6,90.6,65.5,Git,High,Git and Version Control
+E1793,ML Engineer,8,5,5,7,6,6,10,7,36,2,6,89.8,71.1,Machine_Learning,Medium,Machine Learning Fundamentals
+E1794,System Administrator,5,8,4,6,4,5,5,6,60,3,2,90.3,67.4,Cloud,Medium,Cloud Computing Fundamentals
+E1795,Web Developer,7,5,7,9,4,7,7,4,47,2,4,76.9,68.1,JavaScript,High,JavaScript and Web Development
+E1796,ML Engineer,6,7,8,9,4,5,10,5,50,4,5,98.1,73.5,Machine_Learning,High,Machine Learning Fundamentals
+E1797,Data Scientist,7,6,6,2,4,7,8,5,41,7,1,96.0,57.3,Problem_Solving,High,Problem Solving and Algorithms
+E1798,System Administrator,4,4,4,10,4,5,6,10,30,3,3,88.9,60.4,Python,High,Python Programming
+E1799,Data Analyst,4,6,4,4,5,7,10,5,49,8,6,87.3,65.1,Python,High,Python Programming
+E1800,UI/UX Designer,5,7,6,6,3,6,10,10,42,5,4,91.0,66.8,Communication,Medium,Professional Communication
+E1801,QA Engineer,6,5,7,5,8,5,6,7,60,3,2,87.3,69.5,Problem_Solving,Medium,Problem Solving and Algorithms
+E1802,QA Engineer,7,5,5,6,6,5,10,3,44,4,8,97.2,72.8,Communication,Medium,Professional Communication
+E1803,Data Scientist,9,5,4,6,8,7,5,10,41,1,1,94.0,66.9,SQL,Medium,Advanced SQL and Database Management
+E1804,ML Engineer,6,4,7,7,5,5,7,5,36,5,1,89.4,57.0,Machine_Learning,High,Machine Learning Fundamentals
+E1805,Cybersecurity Analyst,6,5,3,5,4,7,8,7,45,5,3,90.3,62.7,Communication,High,Professional Communication
+E1806,Business Analyst,9,3,5,7,4,6,6,3,45,4,5,90.9,65.9,SQL,High,Advanced SQL and Database Management
+E1807,System Administrator,5,5,10,5,6,6,3,7,36,4,4,94.2,63.7,Cloud,High,Cloud Computing Fundamentals
+E1808,Software Developer,8,4,6,7,7,8,6,7,33,2,2,98.5,65.0,Cloud,Medium,Cloud Computing Fundamentals
+E1809,Data Scientist,10,9,5,8,8,6,8,8,53,2,6,80.5,78.9,Machine_Learning,Low,Machine Learning Fundamentals
+E1810,DevOps Engineer,6,10,4,5,5,4,4,8,43,5,6,95.1,67.7,Cloud,High,Cloud Computing Fundamentals
+E1811,Cloud Engineer,3,8,3,2,4,3,3,6,43,5,7,97.5,63.5,Problem_Solving,High,Problem Solving and Algorithms
+E1812,ML Engineer,9,6,10,5,9,6,1,7,53,9,2,92.1,63.7,Cloud,High,Cloud Computing Fundamentals
+E1813,UI/UX Designer,7,6,8,7,6,3,2,9,45,1,4,93.8,70.1,Git,High,Git and Version Control
+E1814,Cybersecurity Analyst,6,8,9,5,5,7,9,5,25,5,3,87.3,59.6,Problem_Solving,High,Problem Solving and Algorithms
+E1815,Mobile App Developer,6,6,10,4,8,3,6,7,51,4,2,83.1,65.3,Git,High,Git and Version Control
+E1816,DevOps Engineer,3,8,8,8,6,4,5,6,55,5,2,92.7,66.2,Python,High,Python Programming
+E1817,Cloud Engineer,9,6,7,6,5,5,8,6,52,4,7,89.8,75.1,Git,Medium,Git and Version Control
+E1818,Mobile App Developer,7,5,7,5,7,7,10,3,43,3,4,89.3,68.0,JavaScript,High,JavaScript and Web Development
+E1819,Data Scientist,7,8,7,2,9,8,5,5,43,4,2,94.9,64.9,Problem_Solving,High,Problem Solving and Algorithms
+E1820,Mobile App Developer,7,7,8,7,9,3,5,6,49,6,4,92.9,68.0,Git,High,Git and Version Control
+E1821,Network Engineer,8,6,5,8,7,9,5,9,44,5,3,93.9,68.2,Cloud,High,Cloud Computing Fundamentals
+E1822,DevOps Engineer,7,5,1,6,7,4,5,3,22,3,9,96.0,63.9,Git,High,Git and Version Control
+E1823,Business Analyst,7,7,9,10,3,6,6,4,40,6,7,93.0,69.5,SQL,Medium,Advanced SQL and Database Management
+E1824,QA Engineer,4,7,8,7,4,6,7,7,27,5,5,85.7,61.2,Python,High,Python Programming
+E1825,System Administrator,7,8,5,6,7,9,8,5,54,7,1,93.8,65.6,Problem_Solving,Medium,Problem Solving and Algorithms
+E1826,Network Engineer,4,9,7,7,5,6,6,7,47,3,2,80.3,65.0,Cloud,Medium,Cloud Computing Fundamentals
+E1827,Software Developer,8,5,6,4,8,4,7,10,37,3,5,88.8,67.9,Problem_Solving,High,Problem Solving and Algorithms
+E1828,Database Administrator,4,6,4,8,8,4,10,7,39,2,3,85.0,65.6,Communication,High,Professional Communication
+E1829,Database Administrator,6,7,6,6,7,7,6,10,60,6,6,91.3,75.8,Cloud,Medium,Cloud Computing Fundamentals
+E1830,Database Administrator,6,6,6,9,7,7,6,8,44,2,2,91.4,68.4,SQL,Medium,Advanced SQL and Database Management
+E1831,DevOps Engineer,7,5,10,4,3,6,7,8,19,3,8,100.0,67.2,Problem_Solving,High,Problem Solving and Algorithms
+E1832,System Administrator,7,9,4,8,6,7,5,7,43,3,7,91.0,73.7,Cloud,Medium,Cloud Computing Fundamentals
+E1833,Data Analyst,6,5,5,5,5,6,6,1,26,6,3,94.0,53.3,SQL,High,Advanced SQL and Database Management
+E1834,Database Administrator,5,3,6,3,7,8,5,6,22,6,3,91.8,53.4,SQL,High,Advanced SQL and Database Management
+E1835,Cloud Engineer,1,6,4,6,6,5,7,5,35,4,6,75.5,60.5,Python,High,Python Programming
+E1836,Business Analyst,8,5,10,9,7,5,7,4,30,1,5,88.6,68.9,SQL,Medium,Advanced SQL and Database Management
+E1837,Cloud Engineer,4,7,4,3,5,8,6,6,43,4,5,94.9,65.9,Problem_Solving,High,Problem Solving and Algorithms
+E1838,Mobile App Developer,6,6,3,3,5,5,5,6,39,3,2,91.9,58.8,Problem_Solving,High,Problem Solving and Algorithms
+E1839,Mobile App Developer,8,6,6,5,7,2,10,6,30,4,1,92.5,58.2,Git,High,Git and Version Control
+E1840,Data Scientist,2,7,6,6,6,5,7,3,42,5,7,92.8,66.8,Python,High,Python Programming
+E1841,UI/UX Designer,6,3,6,6,6,5,3,5,34,9,4,85.5,53.7,JavaScript,High,JavaScript and Web Development
+E1842,ML Engineer,4,5,6,6,8,4,6,1,39,2,7,93.4,68.0,Python,High,Python Programming
+E1843,Software Developer,7,4,6,6,7,6,9,4,35,6,5,97.8,64.3,Problem_Solving,Medium,Problem Solving and Algorithms
+E1844,Cloud Engineer,6,5,8,6,8,4,4,4,43,4,6,99.4,68.9,Cloud,High,Cloud Computing Fundamentals
+E1845,ML Engineer,8,7,4,8,4,6,6,3,43,1,3,82.5,65.3,Machine_Learning,High,Machine Learning Fundamentals
+E1846,Mobile App Developer,5,4,3,7,6,7,6,5,46,1,6,97.3,71.7,JavaScript,Medium,JavaScript and Web Development
+E1847,Software Developer,7,7,4,8,9,6,2,2,43,3,3,89.2,63.9,Cloud,High,Cloud Computing Fundamentals
+E1848,Database Administrator,6,4,6,7,4,8,4,3,42,1,3,87.9,64.1,SQL,High,Advanced SQL and Database Management
+E1849,Data Analyst,3,3,9,7,7,8,4,5,49,0,4,83.6,70.0,SQL,High,Advanced SQL and Database Management
+E1850,Data Analyst,4,7,10,7,5,4,8,4,49,3,2,92.4,66.6,Python,High,Python Programming
+E1851,Software Developer,4,5,7,6,5,5,10,5,46,10,9,94.5,68.6,Python,High,Python Programming
+E1852,DevOps Engineer,6,8,5,6,3,10,10,4,53,10,3,94.9,64.2,Python,High,Python Programming
+E1853,UI/UX Designer,8,5,3,6,8,3,7,10,47,4,1,97.9,64.7,Communication,High,Professional Communication
+E1854,Database Administrator,7,5,5,4,4,6,6,7,41,5,5,100.0,65.4,Problem_Solving,High,Problem Solving and Algorithms
+E1855,QA Engineer,7,6,6,8,5,5,6,4,40,7,4,88.3,61.1,Git,High,Git and Version Control
+E1856,System Administrator,9,9,4,3,8,8,7,5,34,4,8,87.4,70.6,Problem_Solving,High,Problem Solving and Algorithms
+E1857,Web Developer,2,5,5,6,3,7,10,4,43,2,7,94.4,70.4,JavaScript,High,JavaScript and Web Development
+E1858,Data Analyst,6,6,6,1,4,4,8,6,42,5,4,98.5,62.7,Problem_Solving,High,Problem Solving and Algorithms
+E1859,UI/UX Designer,8,5,4,5,10,3,5,8,33,4,3,80.6,59.6,Git,High,Git and Version Control
+E1860,Business Analyst,7,10,7,6,5,6,8,8,36,4,5,83.3,67.9,Problem_Solving,Medium,Problem Solving and Algorithms
+E1861,System Administrator,9,4,8,4,6,5,5,5,36,6,4,82.2,59.5,Problem_Solving,High,Problem Solving and Algorithms
+E1862,Business Analyst,3,7,8,7,7,5,3,3,60,2,3,84.9,69.0,Python,High,Python Programming
+E1863,Cloud Engineer,3,4,8,5,8,5,9,7,37,5,4,91.8,63.5,Python,High,Python Programming
+E1864,UI/UX Designer,8,7,7,5,6,9,6,4,39,6,6,100.0,68.8,JavaScript,High,JavaScript and Web Development
+E1865,Business Analyst,5,5,7,6,3,8,3,7,43,6,7,93.7,67.1,SQL,High,Advanced SQL and Database Management
+E1866,Web Developer,7,5,7,6,5,6,7,6,41,3,4,87.0,66.2,JavaScript,Medium,JavaScript and Web Development
+E1867,Database Administrator,5,6,5,2,5,8,10,4,44,4,9,96.8,73.4,Problem_Solving,High,Problem Solving and Algorithms
+E1868,Business Analyst,8,5,5,7,4,8,8,4,30,2,5,90.0,65.4,Communication,Medium,Professional Communication
+E1869,Web Developer,7,7,5,4,6,5,10,3,41,2,5,99.3,69.6,JavaScript,High,JavaScript and Web Development
+E1870,Database Administrator,6,4,3,6,5,5,5,4,52,3,7,94.6,70.6,Communication,High,Professional Communication
+E1871,Network Engineer,1,4,5,7,7,4,9,5,34,4,2,90.6,57.3,Git,High,Git and Version Control
+E1872,Network Engineer,5,9,7,6,6,4,9,8,49,1,3,98.2,73.2,Git,Medium,Git and Version Control
+E1873,Database Administrator,6,3,6,2,9,6,6,10,42,3,1,86.5,61.5,Problem_Solving,High,Problem Solving and Algorithms
+E1874,Software Developer,5,6,7,5,6,2,3,6,32,2,2,89.7,57.6,Git,High,Git and Version Control
+E1875,Cybersecurity Analyst,4,10,6,8,7,9,6,5,44,5,4,96.1,69.1,Python,High,Python Programming
+E1876,DevOps Engineer,8,6,9,5,5,8,5,8,48,2,2,85.7,68.5,Cloud,Medium,Cloud Computing Fundamentals
+E1877,Network Engineer,5,8,8,5,3,8,4,9,45,4,4,97.6,68.5,Cloud,High,Cloud Computing Fundamentals
+E1878,DevOps Engineer,7,5,3,4,8,2,5,6,38,3,5,91.0,63.3,Git,High,Git and Version Control
+E1879,Network Engineer,5,4,6,10,3,4,7,6,30,2,4,90.6,62.3,Git,High,Git and Version Control
+E1880,Mobile App Developer,7,5,6,6,9,7,6,7,42,1,6,90.4,73.7,Problem_Solving,Medium,Problem Solving and Algorithms
+E1881,DevOps Engineer,7,8,8,7,4,7,9,7,43,5,1,86.4,63.7,Git,Medium,Git and Version Control
+E1882,Mobile App Developer,8,10,7,6,6,8,9,4,36,2,1,93.0,65.8,JavaScript,High,JavaScript and Web Development
+E1883,Data Scientist,7,6,8,6,6,3,5,2,51,5,2,97.3,63.4,Machine_Learning,Medium,Machine Learning Fundamentals
+E1884,DevOps Engineer,4,7,9,5,10,6,7,7,35,2,1,93.7,64.3,Python,High,Python Programming
+E1885,QA Engineer,4,4,6,8,6,9,5,5,46,5,3,94.5,64.6,Python,High,Python Programming
+E1886,Cybersecurity Analyst,5,7,7,5,6,8,6,6,28,3,6,86.0,65.1,Problem_Solving,High,Problem Solving and Algorithms
+E1887,QA Engineer,3,7,4,6,3,7,5,9,29,3,6,92.2,63.7,Python,High,Python Programming
+E1888,Cybersecurity Analyst,4,5,6,6,8,5,5,8,24,6,3,91.1,55.7,Python,High,Python Programming
+E1889,Cloud Engineer,6,4,5,5,9,5,5,9,38,7,3,86.9,59.2,Cloud,High,Cloud Computing Fundamentals
+E1890,Database Administrator,4,8,7,3,7,3,7,7,33,6,5,89.9,61.1,Problem_Solving,High,Problem Solving and Algorithms
+E1891,Data Scientist,8,4,5,5,7,8,3,4,38,3,6,90.5,66.5,SQL,High,Advanced SQL and Database Management
+E1892,Mobile App Developer,5,4,5,8,4,9,8,8,52,5,5,96.4,71.6,Python,Medium,Python Programming
+E1893,Cybersecurity Analyst,4,4,8,6,7,1,6,5,29,4,4,96.0,59.0,Python,High,Python Programming
+E1894,QA Engineer,4,3,2,5,6,5,5,3,47,1,3,99.3,63.5,Communication,High,Professional Communication
+E1895,Business Analyst,9,5,4,7,7,5,6,7,43,4,5,81.0,66.9,Communication,High,Professional Communication
+E1896,Cloud Engineer,6,1,3,7,7,5,3,7,27,4,1,93.7,52.6,Cloud,High,Cloud Computing Fundamentals
+E1897,Data Analyst,5,5,8,6,6,7,6,4,48,1,3,89.3,68.5,SQL,Medium,Advanced SQL and Database Management
+E1898,UI/UX Designer,3,7,7,5,7,3,6,5,24,4,3,82.7,54.7,Git,High,Git and Version Control
+E1899,Cybersecurity Analyst,7,5,5,7,3,8,3,8,46,5,8,90.8,71.1,Cloud,High,Cloud Computing Fundamentals
+E1900,Data Scientist,6,2,6,6,5,4,5,4,37,2,3,94.1,60.6,SQL,High,Advanced SQL and Database Management
+E1901,Business Analyst,5,6,4,8,4,6,8,4,34,0,4,93.3,66.0,Communication,High,Professional Communication
+E1902,Mobile App Developer,6,6,7,7,8,5,5,7,56,7,1,90.6,64.1,Git,High,Git and Version Control
+E1903,Software Developer,10,6,8,6,3,4,7,10,54,3,5,88.2,74.4,Git,High,Git and Version Control
+E1904,Cybersecurity Analyst,6,5,5,5,5,5,4,9,48,1,7,98.2,74.5,Cloud,Medium,Cloud Computing Fundamentals
+E1905,Cloud Engineer,7,2,5,6,9,7,3,7,34,4,3,91.2,60.6,Cloud,High,Cloud Computing Fundamentals
+E1906,Network Engineer,3,4,5,6,3,5,8,7,52,2,4,92.5,68.1,Communication,Medium,Professional Communication
+E1907,Data Scientist,5,5,5,7,6,7,7,8,41,7,7,88.6,67.3,Python,High,Python Programming
+E1908,DevOps Engineer,5,5,6,7,7,6,4,6,48,2,3,87.0,66.7,Cloud,High,Cloud Computing Fundamentals
+E1909,Network Engineer,3,7,6,4,4,2,9,8,30,3,6,88.1,63.0,Git,High,Git and Version Control
+E1910,DevOps Engineer,8,7,6,3,6,6,10,7,30,5,1,90.8,58.3,Problem_Solving,High,Problem Solving and Algorithms
+E1911,Database Administrator,7,7,10,7,6,8,9,10,36,9,5,97.5,68.1,SQL,Medium,Advanced SQL and Database Management
+E1912,System Administrator,5,4,8,7,7,5,4,8,57,4,1,92.2,66.3,Cloud,High,Cloud Computing Fundamentals
+E1913,QA Engineer,6,10,7,7,8,4,8,7,36,2,4,87.1,69.0,Git,High,Git and Version Control
+E1914,Software Developer,4,5,6,7,6,3,6,9,44,7,7,89.3,66.7,Git,High,Git and Version Control
+E1915,Mobile App Developer,6,7,5,9,4,7,4,6,27,5,5,91.2,61.2,JavaScript,Medium,JavaScript and Web Development
+E1916,Data Scientist,8,2,9,3,7,7,6,5,45,3,1,81.9,61.3,SQL,High,Advanced SQL and Database Management
+E1917,Cloud Engineer,8,9,6,6,8,6,8,7,43,5,3,87.8,67.4,Problem_Solving,Medium,Problem Solving and Algorithms
+E1918,Network Engineer,4,7,7,5,2,6,8,8,51,4,4,94.8,68.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1919,ML Engineer,6,6,7,7,7,4,7,8,35,5,5,85.3,64.7,Git,High,Git and Version Control
+E1920,Mobile App Developer,6,5,6,6,6,7,9,4,42,4,6,87.2,68.5,JavaScript,High,JavaScript and Web Development
+E1921,Data Analyst,8,7,7,9,7,5,4,8,45,3,8,87.2,76.1,SQL,Low,Advanced SQL and Database Management
+E1922,Data Scientist,8,4,7,10,6,7,7,4,35,7,3,89.0,60.7,SQL,High,Advanced SQL and Database Management
+E1923,UI/UX Designer,8,5,4,6,7,7,10,5,36,3,6,88.5,69.0,Communication,High,Professional Communication
+E1924,Mobile App Developer,2,4,3,5,7,2,6,5,38,3,1,95.7,55.4,Python,High,Python Programming
+E1925,Business Analyst,6,5,4,5,1,4,4,5,21,4,5,91.0,54.0,Communication,High,Professional Communication
+E1926,Database Administrator,8,6,5,6,9,5,4,4,16,6,2,93.0,51.8,Cloud,High,Cloud Computing Fundamentals
+E1927,Cloud Engineer,8,7,7,7,5,8,7,6,42,3,6,89.0,72.4,Cloud,Low,Cloud Computing Fundamentals
+E1928,Business Analyst,6,2,7,6,5,5,4,4,38,4,3,88.9,58.6,SQL,High,Advanced SQL and Database Management
+E1929,Data Scientist,8,8,4,6,6,6,5,6,26,5,5,82.9,60.0,Machine_Learning,High,Machine Learning Fundamentals
+E1930,UI/UX Designer,7,6,7,2,8,8,6,10,48,2,6,90.9,75.3,Problem_Solving,High,Problem Solving and Algorithms
+E1931,Software Developer,5,7,5,6,5,6,3,3,37,3,6,97.8,65.5,Cloud,High,Cloud Computing Fundamentals
+E1932,System Administrator,7,7,7,6,6,9,10,7,37,6,5,87.5,67.8,Problem_Solving,Medium,Problem Solving and Algorithms
+E1933,Cybersecurity Analyst,8,6,9,8,6,6,6,10,47,4,4,95.9,72.9,Cloud,Medium,Cloud Computing Fundamentals
+E1934,Web Developer,4,6,5,5,9,3,6,6,36,3,9,89.3,70.1,Git,High,Git and Version Control
+E1935,Database Administrator,7,7,5,4,6,8,8,6,41,6,3,94.5,63.7,Problem_Solving,High,Problem Solving and Algorithms
+E1936,UI/UX Designer,5,6,7,1,5,5,3,9,39,5,3,89.6,58.9,Problem_Solving,High,Problem Solving and Algorithms
+E1937,Network Engineer,5,8,3,6,6,7,5,4,23,4,5,98.2,60.1,Communication,High,Professional Communication
+E1938,QA Engineer,8,7,4,6,4,6,6,4,41,4,4,98.1,65.1,Communication,High,Professional Communication
+E1939,UI/UX Designer,6,6,9,3,4,7,7,7,48,6,5,98.7,68.7,Problem_Solving,High,Problem Solving and Algorithms
+E1940,Mobile App Developer,6,2,7,5,6,5,2,7,47,4,8,89.8,69.6,Git,Medium,Git and Version Control
+E1941,Database Administrator,7,7,6,3,6,4,9,6,31,7,2,87.9,55.5,Problem_Solving,High,Problem Solving and Algorithms
+E1942,Cloud Engineer,8,6,8,6,8,7,4,8,29,3,6,93.7,68.8,Cloud,High,Cloud Computing Fundamentals
+E1943,Software Developer,6,9,3,4,7,6,4,2,48,3,6,84.4,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1944,Cybersecurity Analyst,4,7,7,5,8,1,5,7,50,4,4,95.6,67.3,Python,High,Python Programming
+E1945,System Administrator,5,9,7,8,6,7,4,7,40,0,2,99.0,69.4,Cloud,High,Cloud Computing Fundamentals
+E1946,ML Engineer,1,8,4,8,9,8,5,8,57,3,4,88.2,72.5,Python,High,Python Programming
+E1947,Software Developer,7,2,7,8,2,7,9,9,37,5,6,90.2,67.2,Python,Medium,Python Programming
+E1948,Software Developer,7,3,5,5,7,4,5,6,47,1,5,86.5,68.5,Git,High,Git and Version Control
+E1949,Software Developer,5,6,5,5,5,7,5,6,43,2,3,91.6,64.8,Python,Medium,Python Programming
+E1950,Cybersecurity Analyst,7,5,6,8,6,5,5,3,37,3,7,93.1,68.5,Cloud,Medium,Cloud Computing Fundamentals
+E1951,Web Developer,4,6,9,5,6,8,9,6,60,3,1,96.3,71.1,Problem_Solving,Medium,Problem Solving and Algorithms
+E1952,UI/UX Designer,6,8,8,9,3,3,6,6,39,1,8,89.0,73.8,Git,High,Git and Version Control
+E1953,Mobile App Developer,9,6,4,7,8,3,7,6,47,7,5,81.6,65.3,Git,High,Git and Version Control
+E1954,Business Analyst,1,7,8,9,8,6,5,3,43,6,7,90.5,68.0,Python,High,Python Programming
+E1955,UI/UX Designer,8,4,3,5,9,5,2,6,24,4,2,84.2,53.0,Communication,High,Professional Communication
+E1956,Web Developer,8,2,5,8,6,8,9,8,50,5,2,88.6,66.6,JavaScript,Low,JavaScript and Web Development
+E1957,QA Engineer,6,7,9,4,5,6,4,8,41,3,5,86.7,67.6,Problem_Solving,High,Problem Solving and Algorithms
+E1958,Cloud Engineer,6,4,8,4,5,9,7,3,41,1,4,97.5,68.4,Problem_Solving,High,Problem Solving and Algorithms
+E1959,Cloud Engineer,6,8,4,10,6,4,7,9,32,1,4,96.1,68.7,Git,High,Git and Version Control
+E1960,System Administrator,7,7,6,6,3,8,8,6,53,3,3,91.4,70.2,Problem_Solving,Medium,Problem Solving and Algorithms
+E1961,Web Developer,6,6,2,4,6,6,7,7,26,3,6,96.3,63.4,Problem_Solving,High,Problem Solving and Algorithms
+E1962,Database Administrator,6,5,7,5,8,7,4,7,29,5,4,85.9,60.0,Cloud,High,Cloud Computing Fundamentals
+E1963,Mobile App Developer,7,3,6,8,6,4,5,3,50,9,7,81.3,63.7,JavaScript,High,JavaScript and Web Development
+E1964,QA Engineer,4,5,8,6,4,3,5,6,49,1,2,96.2,65.7,Git,High,Git and Version Control
+E1965,Data Scientist,6,3,8,6,10,5,8,5,59,2,6,87.9,77.2,SQL,High,Advanced SQL and Database Management
+E1966,Cloud Engineer,8,3,8,9,8,8,7,8,39,1,1,94.8,68.5,Cloud,Low,Cloud Computing Fundamentals
+E1967,Database Administrator,3,9,5,4,9,8,4,5,44,5,4,93.2,65.2,Cloud,High,Cloud Computing Fundamentals
+E1968,System Administrator,8,6,6,5,7,7,6,4,51,6,7,87.3,71.0,Problem_Solving,High,Problem Solving and Algorithms
+E1969,System Administrator,5,5,7,5,5,2,3,6,52,4,4,100.0,66.0,Git,High,Git and Version Control
+E1970,System Administrator,5,7,10,8,6,8,6,4,37,7,4,87.6,63.1,Python,High,Python Programming
+E1971,Network Engineer,6,8,5,7,8,5,8,9,36,7,5,93.5,66.0,Communication,High,Professional Communication
+E1972,System Administrator,9,3,7,3,10,4,6,6,35,3,4,92.3,64.5,Problem_Solving,High,Problem Solving and Algorithms
+E1973,DevOps Engineer,5,4,6,7,4,5,9,5,37,3,5,93.7,65.6,Git,High,Git and Version Control
+E1974,Data Analyst,5,6,6,10,6,5,8,3,41,1,4,93.6,69.1,Python,Medium,Python Programming
+E1975,QA Engineer,7,3,8,10,6,5,8,5,34,0,5,87.1,69.6,Git,Medium,Git and Version Control
+E1976,Software Developer,9,7,7,3,7,4,10,6,40,1,8,97.0,77.1,Problem_Solving,High,Problem Solving and Algorithms
+E1977,Network Engineer,6,7,4,8,6,4,8,6,42,1,1,90.6,64.5,Communication,High,Professional Communication
+E1978,Cloud Engineer,9,6,9,4,8,5,6,7,40,3,2,100.0,67.0,Problem_Solving,High,Problem Solving and Algorithms
+E1979,Data Scientist,6,8,9,8,6,7,7,6,52,5,3,100.0,71.8,Python,Medium,Python Programming
+E1980,ML Engineer,8,3,7,7,4,7,7,6,45,8,7,87.1,67.0,Machine_Learning,High,Machine Learning Fundamentals
+E1981,Business Analyst,6,3,7,10,7,6,6,7,56,4,4,94.6,72.6,SQL,High,Advanced SQL and Database Management
+E1982,QA Engineer,7,5,6,3,6,6,8,6,38,5,3,95.8,62.1,Problem_Solving,High,Problem Solving and Algorithms
+E1983,Web Developer,7,8,4,2,6,8,5,6,59,4,3,88.1,68.5,Problem_Solving,High,Problem Solving and Algorithms
+E1984,DevOps Engineer,9,3,6,9,4,3,4,10,46,1,5,87.8,71.0,Git,High,Git and Version Control
+E1985,Software Developer,6,7,1,6,6,7,7,6,41,3,2,89.2,62.2,Python,Medium,Python Programming
+E1986,Data Scientist,3,8,7,6,6,8,8,7,38,5,5,87.5,66.5,Python,High,Python Programming
+E1987,Software Developer,5,6,4,6,5,5,4,5,35,5,4,96.1,59.6,Cloud,High,Cloud Computing Fundamentals
+E1988,ML Engineer,4,7,5,5,7,5,6,9,34,2,8,93.1,71.3,Python,High,Python Programming
+E1989,System Administrator,3,9,5,7,7,5,3,8,53,5,6,93.3,71.2,Cloud,High,Cloud Computing Fundamentals
+E1990,Business Analyst,7,7,4,8,6,5,3,7,32,5,6,86.2,63.2,Communication,High,Professional Communication
+E1991,Cybersecurity Analyst,9,7,5,3,8,6,5,5,53,4,7,78.1,71.9,Problem_Solving,High,Problem Solving and Algorithms
+E1992,Database Administrator,7,4,10,3,6,8,9,6,44,5,6,90.4,70.4,Problem_Solving,High,Problem Solving and Algorithms
+E1993,Cloud Engineer,4,6,7,6,4,10,5,7,49,3,1,93.9,65.4,Python,High,Python Programming
+E1994,QA Engineer,1,4,6,8,4,10,7,4,37,9,4,96.1,58.0,Python,High,Python Programming
+E1995,Web Developer,7,6,6,4,4,7,4,2,41,4,7,85.3,65.5,JavaScript,High,JavaScript and Web Development
+E1996,Data Analyst,6,5,1,3,8,6,3,5,43,7,2,88.1,54.7,Communication,High,Professional Communication
+E1997,Cloud Engineer,8,5,6,4,10,9,6,10,47,7,4,99.5,70.0,Problem_Solving,High,Problem Solving and Algorithms
+E1998,Mobile App Developer,9,6,5,7,8,4,8,6,39,4,4,97.5,67.8,Git,High,Git and Version Control
+E1999,Software Developer,2,7,5,5,5,6,4,7,29,5,3,89.7,55.6,Python,High,Python Programming
+E2000,Network Engineer,5,7,6,4,5,6,10,6,35,5,4,93.7,63.2,Problem_Solving,High,Problem Solving and Algorithms
